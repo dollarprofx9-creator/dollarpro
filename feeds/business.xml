@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>I Run a Marketing Agency. Here’s Where Founders Go Wrong When They Copy Big Brands.</title>
+<link>https://www.entrepreneur.com/building-a-business/i-run-a-marketing-agency-heres-where-founders-go-wrong-when-they-copy-big-brands</link>
+<guid isPermaLink="false">9edb3260028fec59cf76fccd95e80d6c373204df3526d37e34a5c7ba674f0c34</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
+<description>Chasing a competitor's ad campaign skips the work that actually made it succeed: getting the positioning, messaging and channels right first.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/marketing-agency-1126-g-2283382624.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/marketing-agency-1126-g-2283382624.jpg" medium="image"/>
+</item>
+<item>
 <title>How to Set Up AI Agents That Work Toward a Million-Dollar Business Goal Instead of Following Prompts</title>
 <link>https://www.entrepreneur.com/building-a-business/the-ai-setup-so-powerful-you-give-it-a-million-dollar-goal-instead-of-a-prompt</link>
 <guid isPermaLink="false">183edb2ed4af930e480e6f988e98df39beddcdcc2b1c1b86749cf734781c12b7</guid>
@@ -101,16 +112,5 @@
 <description>How to use AI to make your team more capable, not smaller.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/use-ai-to-retain-talent-1126_g2301019139.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/use-ai-to-retain-talent-1126_g2301019139.jpg" medium="image"/>
-</item>
-<item>
-<title>Hurt By Inflation? Here Are 13 Real-World Ways To Cut Costs In Your Business</title>
-<link>https://www.entrepreneur.com/business-news/hurt-by-inflation-here-are-13-real-world-ways-to-cut-costs-in-your-business</link>
-<guid isPermaLink="false">1248acd7e9358d0a52d625f6eb7a8ccbdc8ab08da0cce2c66ba7d0056e6bc7d1</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate>
-<description>With inflation still running hot, these simple moves can trim your business costs without slowing you down.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/cut-costs-inflation-1126_g2268988732.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/cut-costs-inflation-1126_g2268988732.jpg" medium="image"/>
 </item>
 </channel></rss>
