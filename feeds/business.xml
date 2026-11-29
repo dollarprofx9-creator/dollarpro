@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Your Team Keeps Asking You For Answers. Here’s How to Help Them Make Their Own Decisions.</title>
+<link>https://www.entrepreneur.com/building-a-business/your-team-keeps-asking-you-for-answers-heres-how-to-help-them-make-their-own-decisions</link>
+<guid isPermaLink="false">7a53f9d1cd5b1aaf4b3e5e4c10e215c6e3b9905a254ead4eb10ddd10dca65a0d</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+<description>As you grow, leadership becomes less about having the answers and more about knowing when your team needs direction, support or guidance.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/team-keeps-asking-questions-1126-g-910835782.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/team-keeps-asking-questions-1126-g-910835782.jpg" medium="image"/>
+</item>
+<item>
 <title>I Run a Marketing Agency. Here’s Where Founders Go Wrong When They Copy Big Brands.</title>
 <link>https://www.entrepreneur.com/building-a-business/i-run-a-marketing-agency-heres-where-founders-go-wrong-when-they-copy-big-brands</link>
 <guid isPermaLink="false">9edb3260028fec59cf76fccd95e80d6c373204df3526d37e34a5c7ba674f0c34</guid>
@@ -101,16 +112,5 @@
 <description>Open-weight models finally give businesses a real choice between running AI on their own servers or renting it from the cloud.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-servers-1126-g-2301015302.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-servers-1126-g-2301015302.jpg" medium="image"/>
-</item>
-<item>
-<title>Stop Using AI as an Excuse for Layoffs. Here’s How to Use AI to Retain Talent Instead</title>
-<link>https://www.entrepreneur.com/business-news/stop-using-ai-as-an-excuse-for-layoffs-heres-how-to-use-ai-to-retain-talent-instead</link>
-<guid isPermaLink="false">127c098224193080a12d79ac8a9fa936f7517c25d752aaa96a99495ae932bdf1</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<description>How to use AI to make your team more capable, not smaller.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/use-ai-to-retain-talent-1126_g2301019139.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/use-ai-to-retain-talent-1126_g2301019139.jpg" medium="image"/>
 </item>
 </channel></rss>
