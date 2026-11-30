@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>I Want to Build a Company My Kids Would Be Proud to Inherit. Here are The 5 Tests I Use Before Saying Yes to Any Opportunity.</title>
+<link>https://www.entrepreneur.com/business-news/i-want-to-build-a-company-my-kids-would-be-proud-to-inherit-here-are-the-5-tests-i-use-before-saying-yes-to-any-opportunity</link>
+<guid isPermaLink="false">2ee774fc67fad954241fb4511d665d5cd7cb0df5760a7f3e75ae4d8d46c66d7c</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+<description>A tech founder shares the five tests he uses to decide which opportunities are worth taking.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/build-co-kids-proud-to-inherit-1126-g-557135047.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/build-co-kids-proud-to-inherit-1126-g-557135047.jpg" medium="image"/>
+</item>
+<item>
 <title>Your Team Keeps Asking You For Answers. Here’s How to Help Them Make Their Own Decisions.</title>
 <link>https://www.entrepreneur.com/building-a-business/your-team-keeps-asking-you-for-answers-heres-how-to-help-them-make-their-own-decisions</link>
 <guid isPermaLink="false">7a53f9d1cd5b1aaf4b3e5e4c10e215c6e3b9905a254ead4eb10ddd10dca65a0d</guid>
@@ -101,16 +112,5 @@
 <description>AI delivers the greatest business impact when it's implemented strategically to eliminate repetitive administrative work, reduce burnout and free employees to focus on high-value, relationship-driven tasks.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-clean-up-administrative-waste-1126_g2293398842.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-clean-up-administrative-waste-1126_g2293398842.jpg" medium="image"/>
-</item>
-<item>
-<title>Should You Run Your Own AI or Pay a Provider? Here’s How to Decide.</title>
-<link>https://www.entrepreneur.com/business-news/should-you-run-your-own-ai-or-pay-a-provider-heres-how-to-decide</link>
-<guid isPermaLink="false">43b89141bfebefbfca0cb64923b051006b5ccc05c41f7a7de8912bac95883a03</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-<description>Open-weight models finally give businesses a real choice between running AI on their own servers or renting it from the cloud.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-servers-1126-g-2301015302.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/ai-servers-1126-g-2301015302.jpg" medium="image"/>
 </item>
 </channel></rss>
