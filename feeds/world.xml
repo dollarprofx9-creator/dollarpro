@@ -4,103 +4,521 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Spain's Sanchez resigns as Socialist Party leader after election loss</title>
-<link>https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss</link>
-<guid isPermaLink="false">3ca4befa83295ba0caaa6131e51903c9cd8637bee57957a5964413a62346a5a0</guid>
-<source>France 24</source>
+<title>Haloti Ngata, Super Bowl champion for the Ravens, dies at 42</title>
+<link>https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies</link>
+<guid isPermaLink="false">6bfb7f78178f05904a2caa91cde0f52c5563739c1316ae541f3624fdf230ccf9</guid>
+<source>NPR News</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:53:54 +0000</pubDate>
-<description>⁠Spain's caretaker ​Prime Minister Pedro Sanchez stepped down on Monday as ​secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a ​televised address. "Today, ‌I am taking the first ⁠step so that this great party, this century-old party that has survived ‌dictatorships, exile and defeats far harsher than this one, ⁠can rise to its feet once again, as it always has, and embark on a new ​beginning," he said.</description>
-<enclosure url="https://s.france24.com/media/display/6c3bfc74-ecca-11f1-8fe2-2196f73d5710/w:1024/p:16x9/EN-20261130-140523-141003-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/6c3bfc74-ecca-11f1-8fe2-2196f73d5710/w:1024/p:16x9/EN-20261130-140523-141003-CS-01.jpg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 06:26:56 +0000</pubDate>
+<description>The Ravens announced Ngata's death Monday night. The defensive tackle who made two All-Pro teams and helped the 2012 Ravens to a Super Bowl title was 42. No cause of death was revealed.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3951x2664+0+0/resize/3951x2664!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fcf%2F4103fa0c42b89acaf6981bf05e00%2Fap26335195868057.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3951x2664+0+0/resize/3951x2664!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fcf%2F4103fa0c42b89acaf6981bf05e00%2Fap26335195868057.jpg" medium="image"/>
 </item>
 <item>
-<title>Powerful 6.8 earthquake rocks southern Mexico</title>
-<link>https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360</link>
-<guid isPermaLink="false">0a71408f45bee202e62461ddd1da57a7afef49f8cb8fdfd321e9e2aa4dec4840</guid>
+<title>Canadian government detects suspected AI-assisted cyberattack</title>
+<link>https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack</link>
+<guid isPermaLink="false">b2ec42689083bea9d6cd57ab356b45c68fd15e26f92f20a7863dcd5fab79b66a</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 06:21:51 +0000</pubDate>
+<description>The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg" medium="image"/>
+</item>
+<item>
+<title>North Korea's Kim Jong Un arrives in China for first state visit with Xi Jinping</title>
+<link>https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping</link>
+<guid isPermaLink="false">7992a1400c6453242a662245bcecd76472af777cd0865cdcc3e0dd9041fcff81</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 04:49:15 +0000</pubDate>
+<description>North Korean leader Kim Jong Un arrived in Beijing on Tuesday for a first state visit to meet with President Xi Jinping, following US President Donald Trump's unsuccessful pursuit of talks with Kim during a November summit in China. The meeting will take place as China emerges as a potential intermediary for the North Korean leader and Trump.</description>
+<enclosure url="https://s.france24.com/media/display/8f24c32e-ed42-11f1-ac4f-2196f73d5710/w:1024/p:16x9/849b21f6884be5ea93b431fc7c274b090326cc04.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/8f24c32e-ed42-11f1-ac4f-2196f73d5710/w:1024/p:16x9/849b21f6884be5ea93b431fc7c274b090326cc04.jpg" medium="image"/>
+</item>
+<item>
+<title>&lt;a href="https://news.sky.com/story/politics-latest-downing-street-not-ruling-out-dwp-could-be-malicious-cyber-attack-12593360?postid=12951703#liveblog-body"&gt;Labour accused of 'educational vandalism' amid exams overhaul&lt;/a&gt;</title>
+<link>https://news.sky.com/story/labour-accused-of-educational-vandalism-amid-exams-overhaul-13618601</link>
+<guid isPermaLink="false">cd1803e3890c837c02b6b51725a1a2bd6a765ed8b90d58224e226b415abc8d03</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 04:21:00 +0000</pubDate>
+<description>PA file pic</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-gcses-exam_7396415.jpg?20261104031211" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-gcses-exam_7396415.jpg?20261104031211" medium="image"/>
+</item>
+<item>
+<title>Vance and El-Sayed meet on Capitol Hill after months of campaign jabs</title>
+<link>https://abcnews.com/Politics/vance-el-sayed-meet-capitol-hill-after-months/story?id=138550086</link>
+<guid isPermaLink="false">4f507e71348faee43f33c6c36ef52219b60ad37c5b95f9d9ea6168b5720a1f07</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:49:37 +0000</pubDate>
-<description>A powerful 6.8 magnitude earthquake has rocked southern Mexico, according to the United States Geological Survey</description>
-<enclosure url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 04:13:37 +0000</pubDate>
+<description>After months of trading jabs during the midterm election cycle, Vice President JD Vance and Senator-elect Abdul El-Sayed met Monday on Capitol Hill.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/GettyImages-2301790139_1796089396304_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/GettyImages-2301790139_1796089396304_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>'In Plural Form': Bravinsan's Tamil-language love letter to his roots</title>
-<link>https://www.france24.com/en/tv-shows/arts24/20261130-in-plural-form-bravinsan-s-tamil-language-love-letter-to-his-roots</link>
-<guid isPermaLink="false">96237cbcc1603b687655c54df5c89fcd245c947eea741c2d1ec29af27edd74a5</guid>
+<title>Judge halts firing squad execution of mass killer</title>
+<link>https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595</link>
+<guid isPermaLink="false">70a2a281b7a9c44e2ad09f041e8073f3fb8cc81d5f3958639e6d005b29a32bbe</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 04:05:00 +0000</pubDate>
+<description>The planned firing squad execution of an ex-US army psychiatrist who killed 13 people on a military base has been temporarily halted by a federal judge - just days before it was due to take place.</description>
+<enclosure url="https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261009002435" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261009002435" medium="image"/>
+</item>
+<item>
+<title>Live: Zelensky discusses 'concrete' security guarantees with top NATO commander</title>
+<link>https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes</link>
+<guid isPermaLink="false">93a4e5b8cf5b8bd0b256088b9d23dd96f1ef010d4cea0831899eb6a105214a29</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:33:00 +0000</pubDate>
-<description>In this arts24 music show, Jennifer Ben Brahim chats with multi-cultural and multi-hyphenate artist Bravinsan. The composer, pianist, producer and songwriter blends neoclassical and electronic influences with the atmospheric textures of film and television scores; something he knows all too well, having composed for film and TV, such as "Singapura" on Canal+. He has just released his debut solo EP, "In Plural Form", his most personal project to date.</description>
-<enclosure url="https://s.france24.com/media/display/91e4d78c-ecc7-11f1-8694-f9cf020caef6/w:1024/p:16x9/CULTURE30-11-2026-11-00-ING26-CLEAN-A-frame-72550.jpeg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/91e4d78c-ecc7-11f1-8694-f9cf020caef6/w:1024/p:16x9/CULTURE30-11-2026-11-00-ING26-CLEAN-A-frame-72550.jpeg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 03:15:25 +0000</pubDate>
+<description>Ukrainian President Volodymyr Zelensky said Monday he discussed "concrete options" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensky has stressed that any peace deal must include security guarantees from partners including the United States and European allies. Follow our liveblog for the latest updates.</description>
+<enclosure url="https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg" medium="image"/>
 </item>
 <item>
-<title>Melania Trump covers White House in blooms for Christmas, and a hologram tree</title>
-<link>https://abcnews.com/US/wireStory/melania-trump-covers-white-house-blooms-christmas-hologram-138531561</link>
-<guid isPermaLink="false">d2ddac0b2c1382e5c879f48633e74a31b9176c8d0da2cd82d79c1318179eb246</guid>
+<title>Why Last Christmas by Wham! could help save a life</title>
+<link>https://news.sky.com/story/why-last-christmas-by-wham-could-help-save-a-life-13618600</link>
+<guid isPermaLink="false">05358a221667c6f069df347ef595078ec2e911967f3a3d6ed4f31ad7c3fc7399</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 03:13:00 +0000</pubDate>
+<description>Last Christmas by Wham! could save a life, health experts say.</description>
+<enclosure url="https://e3.365dm.com/21/01/1920x1080/skynews-wham-george-michael_5224120.jpg?20250423123417" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/21/01/1920x1080/skynews-wham-george-michael_5224120.jpg?20250423123417" medium="image"/>
+</item>
+<item>
+<title>Streeting unveiling reforms to make the UK 'warfighting ready'</title>
+<link>https://news.sky.com/story/defence-secretary-unveiling-reforms-to-make-the-uk-warfighting-ready-13618599</link>
+<guid isPermaLink="false">06c843686c0a1ded13ea2019146a207f61458d5df8b10d0d80cdd68e81a92222</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 01:27:00 +0000</pubDate>
+<description>Defence Secretary Wes Streeting is set to announce reforms aimed at making the country's defence industry "warfighting ready".</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-army-uk-military-reserves_7416867.jpg?20261126091201" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-army-uk-military-reserves_7416867.jpg?20261126091201" medium="image"/>
+</item>
+<item>
+<title>Macron tells Trump 'not to interfere' in French presidential election</title>
+<link>https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election</link>
+<guid isPermaLink="false">da86e96c5214c25c283f2e17a25c3d5bc1aaf375886cd514d7908a32f1431bcf</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Tue, 01 Dec 2026 01:02:45 +0000</pubDate>
+<description>French President Emmanuel Macron on Monday urged US President Donald Trump not to interfere in France’s presidential election, in which far-right leader Marine Le Pen is the frontrunner. Macron told Politico that respecting other countries’ elections was essential. Opinion polls suggest Le Pen could face hard-left candidate Jean-Luc Mélenchon in a runoff.</description>
+<enclosure url="https://s.france24.com/media/display/6c8d2bbe-ed1d-11f1-a690-f9cf020caef6/w:1024/p:16x9/beda7eb65819212b48d77a6c8f022d6bb3c205e6.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/6c8d2bbe-ed1d-11f1-a690-f9cf020caef6/w:1024/p:16x9/beda7eb65819212b48d77a6c8f022d6bb3c205e6.jpg" medium="image"/>
+</item>
+<item>
+<title>Federal judge blocks execution of Fort Hood shooter Nidal Hasan</title>
+<link>https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586</link>
+<guid isPermaLink="false">e108c69d15e3db03c1722cf85f7b6c586a29b4e59be2a74c77f86e02410679fd</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:26:23 +0000</pubDate>
-<description>First lady Melania Trump has unveiled her White House Christmas decorations and she’s using blooms, fruit topiaries and a hologram tree to help celebrate the season</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_fde461c90507a37757dc1c4a2fdb8b03_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_fde461c90507a37757dc1c4a2fdb8b03_16x9_1600.jpg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 00:45:45 +0000</pubDate>
+<description>Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/hasan-ap-er-261008_1791492476826_hpMain_3_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/hasan-ap-er-261008_1791492476826_hpMain_3_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Ex-Philippines leader Duterte pleads not guilty at start of ICC trial</title>
-<link>https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial</link>
-<guid isPermaLink="false">2925d03349fd1bddcba04fcb192a6a33bfc137562d0783a8621066b3963d89b8</guid>
+<title>EU pushes back on proposed US curbs on chip sales to China</title>
+<link>https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china</link>
+<guid isPermaLink="false">01eafcbf663b1b4d008b752b6583158505096645a16558baca9b03e7b9ec85c6</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:05:25 +0000</pubDate>
-<description>Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his "war on drugs". France 24's Fernande Van Tets has the latest from The Hague.</description>
-<enclosure url="https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1024/p:16x9/EN-20261130-131810-132027-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1024/p:16x9/EN-20261130-131810-132027-CS.jpg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 00:18:47 +0000</pubDate>
+<description>The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies.</description>
+<enclosure url="https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg" medium="image"/>
 </item>
 <item>
-<title>Paris appeals court upholds Sarkozy's conspiracy conviction</title>
-<link>https://www.france24.com/en/video/20261130-paris-appeals-court-upholds-sarkozy-s-conspiracy-conviction</link>
-<guid isPermaLink="false">81a29282f3f13d09fded012632f3c476e8261b40150143408a35517e656bd90c</guid>
-<source>France 24</source>
+<title>Kim Jong Un arrives in Beijing for first state visit to China</title>
+<link>https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596</link>
+<guid isPermaLink="false">84fd45e343a9293c6ebf770480bbb9e17ebc7b0a4c500fba706ceccc6467ec9b</guid>
+<source>Sky News Home</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:03:56 +0000</pubDate>
-<description>A Paris appeals court on Monday upheld former French President Nicolas ​Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, but found him not guilty of corruption due to presidential immunity at the time. While presiding ​judge Olivier ‌Géron ruled out sending Sarkozy and his co-conspirators to ⁠prison immediately, he still faces the possibility of being jailed at a further date. France 24's Claire Paccalin reports from the Paris appeals court.</description>
-<enclosure url="https://s.france24.com/media/display/5024ada6-ecc5-11f1-a0c7-f3f429403790/w:1024/p:16x9/EN-20261130-140227-140519-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/5024ada6-ecc5-11f1-a0c7-f3f429403790/w:1024/p:16x9/EN-20261130-140227-140519-CS.jpg" medium="image"/>
+<pubDate>Tue, 01 Dec 2026 00:05:00 +0000</pubDate>
+<description>North Korean leader Kim Jong Un has arrived in China for his first state visit to the country.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-china-kim-jong-un_7421010.jpg?20261201064549" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-china-kim-jong-un_7421010.jpg?20261201064549" medium="image"/>
 </item>
 <item>
-<title>Spain's left ‘utterly distraught’ as far right poised to enter government</title>
-<link>https://www.france24.com/en/video/20261130-spain-s-left-utterly-distraught-as-far-right-set-to-return-to-power</link>
-<guid isPermaLink="false">c44f1e2e51e38eca128e58f75fd75130f052d60243a8428d35d55052d87d0eb7</guid>
+<title>Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution</title>
+<link>https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution</link>
+<guid isPermaLink="false">2ca9d76e8fc3913c7875b3295d9de8d462f8d875114546f93285a39abd63c9e0</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 14:02:13 +0000</pubDate>
-<description>France 24's Antonia Kerrigan reports from Madrid following the victory by right-wing and far-right parties in the country's election. She says that Socialist Party supporters were left "utterly distraught" by the defeat as it will see the far-right return to power for the first time since Franco's regime.</description>
-<enclosure url="https://s.france24.com/media/display/a93ebd34-ecc3-11f1-bc51-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-130258-130644-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a93ebd34-ecc3-11f1-bc51-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-130258-130644-CS.jpg" medium="image"/>
+<pubDate>Mon, 30 Nov 2026 23:54:46 +0000</pubDate>
+<description>A federal judge on Monday temporarily halted Thursday's planned firing squad execution of Nidal Hasan, the former US Army psychiatrist convicted of killing 13 people at Fort Hood, Texas, in 2009. District Judge Anthony Mattivi paused the execution of Hasan, 56, to allow him to challenge his death sentence.</description>
+<enclosure url="https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg" medium="image"/>
 </item>
 <item>
-<title>Israel's Eisenkot, Netanyahu find no agreement at coalition talks</title>
-<link>https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks</link>
-<guid isPermaLink="false">01f7d3b567fce6c41cc27c5d6791c3bdb3051c9df98770553957d0d901670557</guid>
+<title>Iranian woman blogger sentenced to death over missile strike photo</title>
+<link>https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo</link>
+<guid isPermaLink="false">cee0ca56549d9db8ec94965985d6e1149bac887f91377da6d5c154d3e50fef7b</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 13:59:17 +0000</pubDate>
-<description>Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a ​governing coalition with parties ‌seeking to oust the veteran premier following an inconclusive October 27 election, political analysts have said.</description>
-<enclosure url="https://s.france24.com/media/display/e671835e-ecbd-11f1-b54e-2196f73d5710/w:1024/p:16x9/EN-20261130-120847-121030-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/e671835e-ecbd-11f1-b54e-2196f73d5710/w:1024/p:16x9/EN-20261130-120847-121030-CS.jpg" medium="image"/>
+<pubDate>Mon, 30 Nov 2026 22:47:11 +0000</pubDate>
+<description>An Iranian woman who documented economic hardships in video blogs faces imminent execution after Iran’s Supreme Court upheld her death sentence for sharing a photograph of a missile-impact site with foreign-based Iranian media, rights groups said on Monday. Sevda Ebrahimi, 32, was convicted in September of “corruption on earth”.</description>
+<enclosure url="https://s.france24.com/media/display/5e073b4a-ef8e-11ef-82d5-005056bf30b7/w:1024/p:16x9/peine-mort-iran.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/5e073b4a-ef8e-11ef-82d5-005056bf30b7/w:1024/p:16x9/peine-mort-iran.jpg" medium="image"/>
 </item>
 <item>
-<title>Wilson Ngoni: 'Painting is my way of showing the world how beautiful Botswana is'</title>
-<link>https://www.france24.com/en/tv-shows/perspective/20261130-wilson-ngoni-painting-is-my-way-of-showing-the-world-how-beautiful-botswana-is</link>
-<guid isPermaLink="false">44116a8f74729e81150f7293824206c35c765be9d45999f639db1b6502c633ed</guid>
+<title>Vox repatriation scheme may create some tension in PP coalition talks, expert says</title>
+<link>https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says</link>
+<guid isPermaLink="false">3f868e2b77eec871af0b1a75b345072975abe83b90d861aa1c304aa25713a546</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 30 Nov 2026 13:55:56 +0000</pubDate>
-<description>A painter who's been described as Botswana's best-known contemporary artist and even the Botswana Picasso has told FRANCE 24 that art is his way of showing the world how beautiful his country is. Wilson Ngoni is in France for a residency at La Halle Tropisme in Montpellier. He says painting is his way of saying thank you to his forefathers, his leaders and his parents, who managed to preserve the environment. He spoke to us in Perspective.</description>
-<enclosure url="https://s.france24.com/media/display/a8c74eec-ecc4-11f1-aca6-2196f73d5710/w:1024/p:16x9/capture-0755b5d6.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a8c74eec-ecc4-11f1-aca6-2196f73d5710/w:1024/p:16x9/capture-0755b5d6.jpg" medium="image"/>
+<pubDate>Mon, 30 Nov 2026 22:40:29 +0000</pubDate>
+<description>Negotiations are around the corner for Spain's centre-right People's party and far right Vox. Immigration and tighter border controls are seen dominating the talks: while Vox is pushing for mass deportations, the PP has taken a more cautious approach. FRANCE 24's Sharon Gaffney speaks with Javier Carbonell, policy analyst at the European Policy Centre. He explains that both parties "are very tough on migration, but Vox wants to go a step further, and the step further implies constitutional changes and legal problems and that will be an issue that probably separates and produces some tension".</description>
+<enclosure url="https://s.france24.com/media/display/459449d0-ed0d-11f1-9ac4-2196f73d5710/w:1024/p:16x9/EN-20261130-223111-224235-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/459449d0-ed0d-11f1-9ac4-2196f73d5710/w:1024/p:16x9/EN-20261130-223111-224235-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>'We talk to them' puppet makers bring Christmas windows to life</title>
+<link>https://www.france24.com/en/tv-shows/business/20261130-we-talk-to-them-puppet-makers-bring-christmas-windows-to-life</link>
+<guid isPermaLink="false">399385aa91bcd6efd073862c606a8e39576e5bd7e901b2ade361bc253d3f4727</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 22:09:49 +0000</pubDate>
+<description>December is upon us, and that means the Christmas season is underway. One family of puppeteers has carried on the tradition of animated shop windows for five generations, and this year brings a handcrafted show to Paris' iconic Boulevard Haussmann.But first, as Jensen Huang prepares to face a grilling on Capitol Hill, Nvidia has announced new measures to tighten export controls on its AI chips and plans to hire a chief compliance officer.</description>
+<enclosure url="https://s.france24.com/media/display/7f495f34-ed09-11f1-8862-1991d4929b54/w:1024/p:16x9/VIDID9227ZQ-EN-Christmas-comes-to-life-in-handcrafted-Paris.png" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7f495f34-ed09-11f1-8862-1991d4929b54/w:1024/p:16x9/VIDID9227ZQ-EN-Christmas-comes-to-life-in-handcrafted-Paris.png" medium="image"/>
+</item>
+<item>
+<title>What we know: Spanish journalist assaulted by Israeli settler in the West Bank</title>
+<link>https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank</link>
+<guid isPermaLink="false">84b9c1403b98986ca3accd4c6154fa7727fc6940f584d20ab39b5fdabf976f0b</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:57:37 +0000</pubDate>
+<description>Israeli police have opened two investigations after three European journalists were assaulted by Israeli settlers near Jericho in the occupied West Bank. Viral footage shows Spanish journalist Laura de Chiclana being violently shoved as Israeli soldiers appear not to intervene. The attacks come amid record levels of settler violence, raising concerns over press freedom and the safety of journalists documenting violence against Palestinians, as Vedika Bahl explains in Truth or Fake.</description>
+<enclosure url="https://s.france24.com/media/display/cf791406-ed07-11f1-8aaa-2196f73d5710/w:1024/p:16x9/Anglais-2026-11-30T19-43-45-744Z.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/cf791406-ed07-11f1-8aaa-2196f73d5710/w:1024/p:16x9/Anglais-2026-11-30T19-43-45-744Z.jpg" medium="image"/>
+</item>
+<item>
+<title>Tate brothers' bid for release rejected by US judge</title>
+<link>https://news.sky.com/story/tate-brothers-bid-for-release-rejected-by-us-judge-over-fears-they-may-flee-13618587</link>
+<guid isPermaLink="false">96f0986db57065605c7dc54a6d34cb77e1fef992d460a8dc24566e244d8ab8de</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:49:00 +0000</pubDate>
+<description>A US judge has ruled influencers Andrew and Tristan Tate must remain behind bars as they fight extradition to the UK to face rape and sex trafficking charges.</description>
+<enclosure url="https://e3.365dm.com/26/07/1920x1080/skynews-andrew-tate-next-to-his_7301913.jpg?20260719230319" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/07/1920x1080/skynews-andrew-tate-next-to-his_7301913.jpg?20260719230319" medium="image"/>
+</item>
+<item>
+<title>Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says</title>
+<link>https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says</link>
+<guid isPermaLink="false">2191fe5b4dec59f571d42bb6174fc9bcd199432456efa42c1f7452c959485b8a</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:40:37 +0000</pubDate>
+<description>FRANCE 24's Jennie Shin speaks with Tara Varma, Managing Director of the Strategic Foresight Programme at the German Marshall Fund, about the main French presidential candidates' position on Ukraine. She says that "between Marine Le Pen, who's polling approximately at 38% and Jean-Luc Mélenchon between 12% and 18%, almost a majority of French voters would vote in favour of a much more pro-Russian position, less support for Ukraine, definitely less financial aid to Ukraine, and what I fear is a domino effect. Where she to come to power and implement these positions, there would be a number of other European member states who would want to basically follow on her path".</description>
+<enclosure url="https://s.france24.com/media/display/b24896f6-ed00-11f1-a1a4-f9cf020caef6/w:1024/p:16x9/EN-20261130-213108-213936-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/b24896f6-ed00-11f1-a1a4-f9cf020caef6/w:1024/p:16x9/EN-20261130-213108-213936-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>German Chancellor Merz warns Ukraine against expanding the war with Russia</title>
+<link>https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia</link>
+<guid isPermaLink="false">1ab134c256b7dd8658b6ee8d7c510356c50ec6ac439ac6f7004a0e3a04cd8bde</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:39:44 +0000</pubDate>
+<description>German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. While reaffirming Germany’s military support for Ukraine, Merz stressed the need to prevent further escalation and bring the war to an end as soon as possible.</description>
+<enclosure url="https://s.france24.com/media/display/a0da927a-ed05-11f1-8e57-2196f73d5710/w:1024/p:16x9/AP26334352666729.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/a0da927a-ed05-11f1-8e57-2196f73d5710/w:1024/p:16x9/AP26334352666729.jpg" medium="image"/>
+</item>
+<item>
+<title>Controversial former LA coroner Thomas Noguchi dies at 99</title>
+<link>https://abcnews.com/Entertainment/wireStory/thomas-noguchi-coroner-probed-deaths-marilyn-monroe-rfk-138543763</link>
+<guid isPermaLink="false">35bcbac2d4d11e4c57669e6b115307e25cf3721ad5481a9b4f4c76fc35f36058</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:30:19 +0000</pubDate>
+<description>Noguchi was known for high-profile autopsies of Marilyn Monroe and other stars.</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_d96d534f53a96e3c92be59d9de9f9982_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_d96d534f53a96e3c92be59d9de9f9982_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Ebola deaths in DR Congo top 6,000</title>
+<link>https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000</link>
+<guid isPermaLink="false">ae9c6b2d5e2e4dcfaa29ca8c93c020f8769a8d6126b3fba61d696db8f9d8775c</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:25:48 +0000</pubDate>
+<description>In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly week for Niger’s military, with dozens of soldiers having been killed in extremist attacks across the country. And Gambians will be heading to the polls this weekend to elect their next president.</description>
+<enclosure url="https://s.france24.com/media/display/2b8d6d9a-ed04-11f1-94d7-7f8fe5b7a3f8/w:1024/p:16x9/DL00006235-VOD-00023677.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/2b8d6d9a-ed04-11f1-94d7-7f8fe5b7a3f8/w:1024/p:16x9/DL00006235-VOD-00023677.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns</title>
+<link>https://abcnews.com/video/138542894</link>
+<guid isPermaLink="false">0b984bef271605c5820713e97ca402e58f1ad9611edfb24bddcdf1773221b46a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 21:02:09 +0000</pubDate>
+<description>The Economist’s Shashank Joshi examines Nvidia CEO Jensen Huang’s meeting with lawmakers as bipartisan criticism grows over his return.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/261130_abcnl_3p_joshi_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/261130_abcnl_3p_joshi_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza</title>
+<link>https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza</link>
+<guid isPermaLink="false">8a7d550cc3c810efecff825efd326e9fc013565ad15d879d8ec4208b6664ddc0</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:59:57 +0000</pubDate>
+<description>Senior officials from the Board of Peace briefed US President Donald Trump in Washington on Monday on the latest developments in Gaza, following Israel’s decision to allow the first deployment of an international stabilisation force in the Palestinian territory. The move marks a step forward in the US-backed ceasefire plan, which remains stalled over Hamas’s disarmament, the creation of a transitional administration and Gaza’s reconstruction.</description>
+<enclosure url="https://s.france24.com/media/display/dd1a9bc8-ecfa-11f1-8f0d-1991d4929b54/w:1024/p:16x9/AP26146232383911.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/dd1a9bc8-ecfa-11f1-8f0d-1991d4929b54/w:1024/p:16x9/AP26146232383911.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Real-life ‘Truman show’ sparks controversy</title>
+<link>https://abcnews.com/video/138542180</link>
+<guid isPermaLink="false">61f11c1618e489fa73bc7038e19e0c8e40f95637094fe94fa8bd34120d08c0ad</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:47:09 +0000</pubDate>
+<description>Danish comedian Rasmus Wallbridge was told he was making a movie, but unknowingly became the star of a hidden-camera reality show.</description>
+<enclosure url="https://s.abcnews.com/images/International/261130_abcnl_2p_wallbridge_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/261130_abcnl_2p_wallbridge_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Former Syrian general wanted for crimes against humanity arrested in Lebanon</title>
+<link>https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice</link>
+<guid isPermaLink="false">82f293d16a2fe6b9e7bf1cad8a0511ab31f2a88372bcae8d5e0c365a96c6875a</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:46:16 +0000</pubDate>
+<description>Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6276x3942+0+0/resize/6276x3942!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F33%2Fd7e5bc5646e0bd0322bac6e3c769%2Fbassam.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6276x3942+0+0/resize/6276x3942!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F33%2Fd7e5bc5646e0bd0322bac6e3c769%2Fbassam.jpg" medium="image"/>
+</item>
+<item>
+<title>These identical twins are making history, with one replacing the other in Congress</title>
+<link>https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins</link>
+<guid isPermaLink="false">f8b3d5a39b7d95aee0d3eb986173d8ed56b8a1d8f9756ae3809427e38890daca</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:45:23 +0000</pubDate>
+<description>In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/4002x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/4002x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG" medium="image"/>
+</item>
+<item>
+<title>Fired women's basketball coach takes Title IX case to the Supreme Court</title>
+<link>https://abcnews.com/US/wireStory/womens-basketball-coach-fired-georgia-tech-takes-title-138527880</link>
+<guid isPermaLink="false">a0cb47e92fe9ed780583025273fa4633d828c1ab0a3e332ee728260ef07d2c1d</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:42:30 +0000</pubDate>
+<description>The Supreme Court seems divided over whether a former women’s college basketball coach can sue under Title IX, the law prohibiting sex-based discrimination in education</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_4ba511c608a591496ba42e54ecb22638_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_4ba511c608a591496ba42e54ecb22638_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>European far-right leaders cheer Spain's swing away from socialists</title>
+<link>https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists</link>
+<guid isPermaLink="false">b2dafea51171f6e3da0ffd87f83ede18f3c2d8f23a5300367e422f7e9c51c754</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:35:23 +0000</pubDate>
+<description>Italian Prime Minister Giorgia Meloni on Monday hailed the success of the right and far-right in Spain's election, saying it would strengthen ties with Italy. Meloni was one of several far-right leaders congratulating Popular Party leader Alberto Nunez Feijoo and Santiago Abascal, head of the far-right Vox party, for Sunday night's results. FRANCE 24's Dave Keating reports from Brussels.</description>
+<enclosure url="https://s.france24.com/media/display/6bbcbd2e-ecfc-11f1-9384-2196f73d5710/w:1024/p:16x9/EN-20261130-210337-210738-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/6bbcbd2e-ecfc-11f1-9384-2196f73d5710/w:1024/p:16x9/EN-20261130-210337-210738-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Spain after Sanchez: How far will Europe swing to the right?</title>
+<link>https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right</link>
+<guid isPermaLink="false">acb8c3f07320e281ae5775a5949c194105d505a16039b85204bea2e0d0081fd4</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:34:42 +0000</pubDate>
+<description>Will the pendulum swing in Spain reverberate through the entire continent? Out with the Socialist-led coalition of Pedro Sanchez, in with the conservatives who are on board to form a government with the far-right, a first since the end of the Franco dictatorship a half-century ago.</description>
+<enclosure url="https://s.france24.com/media/display/ef327462-ecef-11f1-9317-2196f73d5710/w:1024/p:16x9/2026-11-30T184016Z-679340585-RC2IYOAQ9HDI-RTRMADP-3-SPAIN-ELECTION-PROTEST.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/ef327462-ecef-11f1-9317-2196f73d5710/w:1024/p:16x9/2026-11-30T184016Z-679340585-RC2IYOAQ9HDI-RTRMADP-3-SPAIN-ELECTION-PROTEST.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic has found a theoretical way to crack advanced encryption</title>
+<link>https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption</link>
+<guid isPermaLink="false">c1bdb1a9bfd64def5216ac98ad555d7d9887e0aa408b075e548360f5b1a2b6ed</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 20:10:35 +0000</pubDate>
+<description>Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fa5%2F6f950459473bb52ab423428ce6eb%2Fgettyimages-2307043789.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fa5%2F6f950459473bb52ab423428ce6eb%2Fgettyimages-2307043789.jpg" medium="image"/>
+</item>
+<item>
+<title>French mother of five gets 16 years for role as Islamic State propagandist</title>
+<link>https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist</link>
+<guid isPermaLink="false">b267f9a1d4fba3132403ad78f0f0653f1ebd3b9df798313b30c231624c35c591</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 19:57:09 +0000</pubDate>
+<description>A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison. Emilie König, 41, is on the UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. On Monday, the Paris Assize Court sentenced her to 16 years in prison, with a two-thirds minimum term to be served before eligibility for release. The court stressed the need to "sanction the seriousness of the conduct," but also took into account the defendant's "very difficult life trajectory, marked by considerable violence and abandonment" as well as "the evolution of her behaviour" while in jail. FRANCE 24's Luke Shrago reports from Paris.</description>
+<enclosure url="https://s.france24.com/media/display/e9e04d6a-ecf7-11f1-881c-1991d4929b54/w:1024/p:16x9/EN-20261130-203746-204113-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e9e04d6a-ecf7-11f1-881c-1991d4929b54/w:1024/p:16x9/EN-20261130-203746-204113-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Chile arrests 14 French athletes over geoglyph trespassing</title>
+<link>https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing</link>
+<guid isPermaLink="false">eebebcfcc3d3141d5f569fac58d38045dcaf97f5d460a24bd58e847c90cdc425</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 19:49:33 +0000</pubDate>
+<description>Fourteen French long-distance runners have been arrested in Chile for allegedly trespassing at a protected archaeological site, local authorities said. The group, which took part in a race through Chile's Atacama Desert, was arrested Saturday evening after a video showed them atop a hill near the 600-year-old Giant of Tarapaca geoglyph. FRANCE 24's Carys Garland reports.</description>
+<enclosure url="https://s.france24.com/media/display/2d484c44-ecf6-11f1-bd6e-f9cf020caef6/w:1024/p:16x9/EN-20261130-201847-202013-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/2d484c44-ecf6-11f1-bd6e-f9cf020caef6/w:1024/p:16x9/EN-20261130-201847-202013-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says</title>
+<link>https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says</link>
+<guid isPermaLink="false">5ae8c69f817d4606478666dd4d68483bdc795529ed38e7f4efe42d3084818f4b</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 19:46:30 +0000</pubDate>
+<description>A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan dictator Muammar Gaddafi for his 2007 election campaign. Families of the victims of the UTA Flight 772 bombing were present for the verdict. Among other accusations, Nicolas Sarkozy is charged of having sought illicit funding for his successful 2007 presidential campaign in exchange for reviewing the legal status of a high-ranking regime official, Abdallah Senoussi. Senoussi was sentenced to life imprisonment in France for the terrorist bombing which killed 170 people in Niger in 1989. FRANCE 24's Jennie Shin speaks with Guillaume Denoix de Saint Marc, president of the victims' association for the attack. He explains that Sarkozy "as president should have defended the French victims of a terrorist attack, but he didn't. He did the opposite, he tried to release the mastermind of the terrorist attack, w</description>
+<enclosure url="https://s.france24.com/media/display/9fca6e7e-ecf5-11f1-8b36-f9cf020caef6/w:1024/p:16x9/EN-20261130-200114-201037-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9fca6e7e-ecf5-11f1-8b36-f9cf020caef6/w:1024/p:16x9/EN-20261130-200114-201037-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Post Office Horizon investigation now focusing on 15 suspects</title>
+<link>https://news.sky.com/story/more-suspects-in-post-office-horizon-scandal-police-investigation-13618542</link>
+<guid isPermaLink="false">01d93f08c81a23a097fc0db7a46f69ded4d4afe982f4a47ddfa17d6126198cf3</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 19:02:00 +0000</pubDate>
+<description>The criminal investigation into the Post Office Horizon scandal is now focusing on 15 suspects, police have revealed.</description>
+<enclosure url="https://e3.365dm.com/26/05/1920x1080/skynews-post-office-horizon_7259032.jpg?20260526162219" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/05/1920x1080/skynews-post-office-horizon_7259032.jpg?20260526162219" medium="image"/>
+</item>
+<item>
+<title>French IS group propagandist Emilie König handed 16-year prison sentence</title>
+<link>https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig</link>
+<guid isPermaLink="false">d0ba43bd88239f255ffa944a313982aaf5caa1b6dbd3abc6ed6d4410bb5fa670</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 18:22:19 +0000</pubDate>
+<description>French national Emilie König, 41, was sentenced on Monday to 16 years in prison for spreading Islamic State group propaganda and recruiting women to join the jihadist group in Syria. She travelled to Syria in 2013, where she spent nearly a decade before being repatriated to France in 2022.</description>
+<enclosure url="https://s.france24.com/media/display/02135648-ea8c-11f1-a691-174dac1c1bf0/w:1024/p:16x9/412d19f96e2dd5c65b8dc3f8693304bf08e83d4a.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/02135648-ea8c-11f1-a691-174dac1c1bf0/w:1024/p:16x9/412d19f96e2dd5c65b8dc3f8693304bf08e83d4a.jpg" medium="image"/>
+</item>
+<item>
+<title>Verdict due in trial of Emilie Konig, one of France’s most prominent female jihadists</title>
+<link>https://www.france24.com/en/video/20261130-verdict-due-in-trial-of-emilie-konig-one-of-france-s-most-prominent-female-jihadists</link>
+<guid isPermaLink="false">e7d132303af08a5bc0a0fc587f8be885652977ccb1b3ef5a25ecf07d55199c28</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 18:07:26 +0000</pubDate>
+<description>Emilie Konig trial reaches its final day today, Monday 30 November 2026, in Paris, with the verdict expected later today. König became one of France's most prominent female jihadists after travelling to Syria in 2013 to join Islamic State. The court must determine whether her claimed transformation should influence her sentence, while assessing her responsibility for her past activities.</description>
+<enclosure url="https://s.france24.com/media/display/e681abd2-ecd9-11f1-8e09-2196f73d5710/w:1024/p:16x9/EN-20261130-170721-170909-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e681abd2-ecd9-11f1-8e09-2196f73d5710/w:1024/p:16x9/EN-20261130-170721-170909-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?</title>
+<link>https://www.france24.com/en/video/20261130-sarkozy-guilty-of-criminal-conspiracy-what-does-ruling-mean-for-former-french-president</link>
+<guid isPermaLink="false">d5e07bc1bbe68ff4feec4fb5b89d93bfb5dc10e4ddde26480ac6eb257a7a4c7a</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 18:06:23 +0000</pubDate>
+<description>A Paris appeals court on Monday upheld former President Nicolas Sarkozy's criminal for conspiring to raise campaign funds from Libya, ​handing him a five-year ‌jail sentence that his lawyer said he would contest in France's top court. France 24's Marc Perelman takes a look at what the verdict means for France's ex-leader and where his legal case can go from here.</description>
+<enclosure url="https://s.france24.com/media/display/7408f0d8-ecd9-11f1-8981-f9cf020caef6/w:1024/p:16x9/EN-20261130-170220-170641-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7408f0d8-ecd9-11f1-8981-f9cf020caef6/w:1024/p:16x9/EN-20261130-170220-170641-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court</title>
+<link>https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court</link>
+<guid isPermaLink="false">e8fb418747b1a4791b65239bfc730fca1a9ad42cfa93b4b503af0fd3127d33af</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 17:17:31 +0000</pubDate>
+<description>Former French president Nicolas Sarkozy on Monday lost his appeal against a five-year prison sentence over alleged Libyan campaign financing, but remains free pending a final challenge to France’s highest court.</description>
+<enclosure url="https://s.france24.com/media/display/116aceda-ece1-11f1-9ef4-1991d4929b54/w:1024/p:16x9/AP26331446611177.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/116aceda-ece1-11f1-9ef4-1991d4929b54/w:1024/p:16x9/AP26331446611177.jpg" medium="image"/>
+</item>
+<item>
+<title>What does a Senate majority leader actually do anyway?</title>
+<link>https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen</link>
+<guid isPermaLink="false">bc2a9bd1e44ef3e33e8fdb044aab0620643f8de5d1ace59d7c55fa7ff51e9a27</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 17:00:38 +0000</pubDate>
+<description>As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2320+0+0/resize/3000x2320!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2Fec%2Fd36858b449cca6b91d3a97fc60f6%2Fgettyimages-96577210.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2320+0+0/resize/3000x2320!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2Fec%2Fd36858b449cca6b91d3a97fc60f6%2Fgettyimages-96577210.jpg" medium="image"/>
+</item>
+<item>
+<title>Paris appeals court sentences Sarkozy to five years in jail</title>
+<link>https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail</link>
+<guid isPermaLink="false">430c694e65ffcef6c21d547cc51e9e2ed28d670447ee496e91affb0166d972eb</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 16:49:28 +0000</pubDate>
+<description>The Paris ​Court of ​Appeals on Monday sentenced former French president Nicolas ​Sarkozy ‌to five years ⁠in jail – though ‌he will not start ⁠his sentence immediately. The court upheld his conviction ​for criminal ‌conspiracy over attempts to raise campaign funds ‌from Libya.</description>
+<enclosure url="https://s.france24.com/media/display/ec24443e-ecdc-11f1-a6b2-7f8fe5b7a3f8/w:1024/p:16x9/minisarko.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/ec24443e-ecdc-11f1-a6b2-7f8fe5b7a3f8/w:1024/p:16x9/minisarko.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Earthquakes rattle California</title>
+<link>https://abcnews.com/video/138528069</link>
+<guid isPermaLink="false">39cebed0b2828eab93470dc673e56d8d687e2ee74e2a7775b957b6b47cf64d40</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 16:35:13 +0000</pubDate>
+<description>Southern California also remains on edge following a swarm of earthquakes over the holiday weekend. A powerful quake also struck off the coast of Alaska on Sunday.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261130_gma_ault_earthquake1_0706_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261130_gma_ault_earthquake1_0706_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot</title>
+<link>https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot</link>
+<guid isPermaLink="false">cb2cf2ce943445b7fdf606d33e90b9ca8832471d9f65219fc06c5ddd6eb0e6f6</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 15:52:50 +0000</pubDate>
+<description>In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Baker Mayfield makes fan's Make-A-Wish dream come true</title>
+<link>https://abcnews.com/video/138529762</link>
+<guid isPermaLink="false">fa04daa09641c05c8f2be342584fb7a45c6fde49c2076ab9f73f1ec56452e3b7</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 15:37:11 +0000</pubDate>
+<description>Mayfield, quarterback for the Tampa Bay Buccaneers, made a dream come true for Thatcher Severin, who was diagnosed with a type of leukemia at age 7.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261130_gma_mayfield_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261130_gma_mayfield_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>France's ex-president Sarkozy loses appeal over jail term for Libya conspiracy</title>
+<link>https://news.sky.com/story/frances-ex-president-nicolas-sarkozy-loses-appeal-over-jail-term-for-libya-conspiracy-13618421</link>
+<guid isPermaLink="false">b6ed93868ce0ae608ea3da75225b69c495444eeecfe99b3ba71fc9597731cb2c</guid>
+<source>Sky News World</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 15:01:00 +0000</pubDate>
+<description>Former French president Nicolas Sarkozy has lost an appeal over his criminal conspiracy conviction.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-sarkozy-france_7420672.jpg?20261130160939" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-sarkozy-france_7420672.jpg?20261130160939" medium="image"/>
+</item>
+<item>
+<title>WATCH: Cyber Monday expected to be biggest online shopping day of the year</title>
+<link>https://abcnews.com/video/138529150</link>
+<guid isPermaLink="false">98626b79fd1ebfeb187f78dcd4f4a58c2350dffb78ca9a6f1cc44021e94146ca</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 30 Nov 2026 14:19:55 +0000</pubDate>
+<description>Adobe says consumers are expected to spend more than $15 billion, and “GMA” has the biggest discounts and tips for planning the rest of your holiday shopping.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261130_gma_worley_cybermonday3_0741_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261130_gma_worley_cybermonday3_0741_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Medicaid recipients face uncertainty over new work requirements</title>
@@ -114,61 +532,6 @@
 <media:content url="https://s.abcnews.com/images/US/wirestory_55d65d38017b9db7b87d500406fe68cd_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Flights resume at Edinburgh Airport after easyJet plane stuck on runway with 'missing front tyre'</title>
-<link>https://news.sky.com/story/edinburgh-airport-suspends-all-operations-due-to-easyjet-plane-incident-13618365</link>
-<guid isPermaLink="false">139031416cf8901b2cf174ea7af9efe1086aa51f56cc2d8a939ce6050842d877</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 12:52:00 +0000</pubDate>
-<description>Flights have now resumed at Edinburgh airport after an easyJet aircraft landed following an issue with its landing gear, which was later seen missing a front tyre.</description>
-<enclosure url="https://e3.365dm.com/26/05/1920x1080/skynews-edinburgh-airport-scotland_7253032.jpg?20261130132717" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/05/1920x1080/skynews-edinburgh-airport-scotland_7253032.jpg?20261130132717" medium="image"/>
-</item>
-<item>
-<title>Spain’s election winner: Feijoo, moderate conservative or far-right ally?</title>
-<link>https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally</link>
-<guid isPermaLink="false">a4d09b824f1cbda2efca123debc28797269791a56e59d5d50963d00eb6cd2008</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 12:45:41 +0000</pubDate>
-<description>Spain's conservative People's Party (PP) is expected to begin forming a coalition with the far-right Vox party after a victory in Sunday's ​election that is reverberating across Europe. PP leader Alberto Nuñez Feijoo said in a post on X that he would soon form "a government for all" Spaniards. So who exactly is Feijoo, who may become Spain’s next prime minister?</description>
-<enclosure url="https://s.france24.com/media/display/40676b94-ecb9-11f1-9ae5-f9cf020caef6/w:1024/p:16x9/minifeijoo.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/40676b94-ecb9-11f1-9ae5-f9cf020caef6/w:1024/p:16x9/minifeijoo.jpg" medium="image"/>
-</item>
-<item>
-<title>Florianópolis, Brazil's 'little Moscow': The many faces of the Russian diaspora</title>
-<link>https://www.france24.com/en/tv-shows/focus/20261130-florian%C3%B3polis-brazil-s-little-moscow-the-many-faces-of-the-russian-diaspora</link>
-<guid isPermaLink="false">4a52f8579b5cf6380f983c51e5c4dbe51ab74e76699f9aa36907f3ebf8791503</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 12:30:55 +0000</pubDate>
-<description>The southern Brazilian city of Florianópolis is home to the country’s largest Russian diaspora. Arrivals have accelerated since the start of the war in Ukraine. Russian families are drawn to a "European-style" quality of life and, above all, by how easy it is to obtain Brazilian citizenship. But these new arrivals also worry Brazil's security services, who dismantled a vast Russian spy network in 2025. FRANCE 24's Marine Resse, Mélanie Blondeau and Jan Onoszko report.</description>
-<enclosure url="https://s.france24.com/media/display/078c5f32-ecb9-11f1-aa42-f9cf020caef6/w:1024/p:16x9/capture-8659d3f1.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/078c5f32-ecb9-11f1-aa42-f9cf020caef6/w:1024/p:16x9/capture-8659d3f1.jpg" medium="image"/>
-</item>
-<item>
-<title>Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.</title>
-<link>https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy</link>
-<guid isPermaLink="false">c9e46262a57a855f6dc78bf5c1239db66c0e92b9e2dcbe80ffe28874a7000b00</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 12:29:59 +0000</pubDate>
-<description>The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb4%2Fad%2Fdedb83fe400c9089e867d15b50bf%2Fap26273805228229.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb4%2Fad%2Fdedb83fe400c9089e867d15b50bf%2Fap26273805228229.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Women set skydiving record on Thanksgiving Day</title>
-<link>https://abcnews.com/video/138526937</link>
-<guid isPermaLink="false">0b3c4c5344cb232fcb8e75e07dc449c7cee2b30f78296f574aeba00f6f5eb6e9</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 12:26:05 +0000</pubDate>
-<description>ABC News' Danny New has the story of how women from 12 countries gathered in Arizona to become the most women upright skydiving in formation.</description>
-<enclosure url="https://s.abcnews.com/images/Travel/261130_gmafl_skydiving_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Travel/261130_gmafl_skydiving_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Iran live updates: CENTCOM claims strike on Iranian minelaying drone</title>
 <link>https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913</link>
 <guid isPermaLink="false">d789a6ce72ffc6413075731cd816db820351d15a3a82ce3c75963688ff253c48</guid>
@@ -180,18 +543,7 @@
 <media:content url="https://s.abcnews.com/images/International/CENTCOM-strike-DB-261130_1796031958205_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Pregnant prisoner captured after escape in New Mexico, officials say</title>
-<link>https://abcnews.com/US/pregnant-prisoner-captured-after-escape-new-mexico-officials/story?id=138525805</link>
-<guid isPermaLink="false">2e2cdcdcafbf0c8cffa10d64d2bbcd22b5a7f51095243dbfa75b5e5e4e776ff0</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:59:01 +0000</pubDate>
-<description>Rebecca Taylor allegedly bolted following a neonatal medical appointment.</description>
-<enclosure url="https://s.abcnews.com/images/US/Taylor-1-ht-er-261126_1795706025171_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/Taylor-1-ht-er-261126_1795706025171_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>UK to spend further £2.2bn on army's Ajax armoured vehicle - as review finds serious safety failures</title>
+<title>UK to pump another £2.2bn into Ajax tank scheme that made troops sick</title>
 <link>https://news.sky.com/story/armys-ajax-armoured-vehicle-had-serious-safety-concerns-review-finds-as-further-22bn-committed-13618343</link>
 <guid isPermaLink="false">113bb2415d5202b7034c3fe528d104c1193d3190a432e332213da1208b8520ec</guid>
 <source>Sky News Home</source>
@@ -202,186 +554,10 @@
 <media:content url="https://e3.365dm.com/25/11/1920x1080/skynews-ajax-tanks-british-army_7073345.png?20251126212948" medium="image"/>
 </item>
 <item>
-<title>Defence: EU deploys its financial firepower</title>
-<link>https://www.france24.com/en/europe/20261130-defence-eu-deploys-its-financial-firepower</link>
-<guid isPermaLink="false">d0da3e0da63006803361dd8abcc0b687e6a05a1fd135e835f87dd21468aad397</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:47:00 +0000</pubDate>
-<description>Faced with rising geopolitical tensions, Europe is stepping up efforts to strengthen its defence capabilities. At the heart of this strategy is the SAFE programme, launched in 2025, which provides €150 billion in loans at preferential rates to EU member states to help modernise their military equipment. Alongside this, the national defence "escape clause" allows eligible countries to temporarily deviate from their budgetary adjustment paths in order to finance additional defence spending.</description>
-<enclosure url="https://s.france24.com/media/display/c995b5f0-e9a9-11f1-9176-174dac1c1bf0/w:1024/p:16x9/photo-dg-ecfin-chars-sur-la-route.png" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c995b5f0-e9a9-11f1-9176-174dac1c1bf0/w:1024/p:16x9/photo-dg-ecfin-chars-sur-la-route.png" medium="image"/>
-</item>
-<item>
-<title>How Vox’s far-right leader Abascal became a key figure in Spanish politics</title>
-<link>https://www.france24.com/en/video/20261130-how-vox-s-far-right-leader-abascal-became-a-key-figure-in-spanish-politics</link>
-<guid isPermaLink="false">842190e9673fbac0b9d1983bbd96978f6003ecd408a3e255b2a74b0d50fa2570</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:43:11 +0000</pubDate>
-<description>After winning Spain's election on Sunday, an incoming Peoples Party administration will depend on on the far-right Vox Party and its leader Santiago Abascal to form a government. Anti-immigration and ambiguous on his country’s legacy in the face of years of Franco’s dictatorship, Abascal has become a key figure in Spanish political life.</description>
-<enclosure url="https://s.france24.com/media/display/c1a763e2-ecb1-11f1-ba1f-f9cf020caef6/w:1024/p:16x9/EN-20261130-111033-111231-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c1a763e2-ecb1-11f1-ba1f-f9cf020caef6/w:1024/p:16x9/EN-20261130-111033-111231-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Deaths in Congo’s Ebola outbreak reach 6,000</title>
-<link>https://www.france24.com/en/video/20261130-deaths-in-congo-s-ebola-outbreak-reach-6-000</link>
-<guid isPermaLink="false">034b89055fddbda22d74a2b350204b509da75f5d92782e43aca1c676531920ac</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:42:03 +0000</pubDate>
-<description>At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the latest government data posted Sunday. The data from Congo’s Ministry of Health showed that 12,254 people have contracted Ebola since the outbreak was declared in mid-May. At least 6,025 of those have died.</description>
-<enclosure url="https://s.france24.com/media/display/91a0f4b0-ecb1-11f1-a386-f9cf020caef6/w:1024/p:16x9/EN-20261130-111250-111435-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/91a0f4b0-ecb1-11f1-a386-f9cf020caef6/w:1024/p:16x9/EN-20261130-111250-111435-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>A look back at Duterte’s ‘war on drugs’ as ICC trial begins</title>
-<link>https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins</link>
-<guid isPermaLink="false">98e64bed4885c57ca8ea7fe054392d4daefab483e79ae1a7139fc91faff99a2d</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:40:41 +0000</pubDate>
-<description>The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users and dealers, which prosecutors will argue amount to crimes against humanity. His lawyers argue that his poor health prevents him from participating fully. France 24 takes a look back at the allegations facing Duterte stemming from his brutal “war on drugs”.</description>
-<enclosure url="https://s.france24.com/media/display/6092ede8-ecb0-11f1-8b6a-f3f429403790/w:1024/p:16x9/EN-20261130-110224-110430-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/6092ede8-ecb0-11f1-8b6a-f3f429403790/w:1024/p:16x9/EN-20261130-110224-110430-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>SpaceX says report Iran used Starlink to attack US forces is 'patently false'</title>
-<link>https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false</link>
-<guid isPermaLink="false">75f01038e21c2b8574789530a12c6858dd10b101a19f2583b15011e305246e61</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:37:09 +0000</pubDate>
-<description>SpaceX on Sunday rejected a Washington Post report that Iran used Starlink satellite internet services in ​attacks on US ‌forces after the United States and Israel launched strikes against Iran, claiming the story was "patently ⁠false." The Washington Post reported on Saturday that SpaceX CEO Elon Musk became ⁠enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran's efforts against US forces, citing two people familiar with internal company discussions.</description>
-<enclosure url="https://s.france24.com/media/display/329ba2ce-ecae-11f1-8d42-2196f73d5710/w:1024/p:16x9/EN-20261130-104318-104500-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/329ba2ce-ecae-11f1-8d42-2196f73d5710/w:1024/p:16x9/EN-20261130-104318-104500-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>More ⁠than 1,700 migrants rescued or arrive ⁠on Crete</title>
-<link>https://www.france24.com/en/video/20261130-more-than-1-700-migrants-rescued-or-arrive-on-crete</link>
-<guid isPermaLink="false">0d377ad22581af1d7af61d7087c6a79dd5f07d7d6dabe622d5fc10a1e2f97a69</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:35:51 +0000</pubDate>
-<description>Greece said on Sunday that the past 48 hours have been "the most difficult" of the year for migrant ​arrivals after ‌more than 1,000 people were rescued from boats off Crete and hundreds more reached the ⁠island over the weekend. Authorities rescued about 245 people aboard four boats on Sunday, the Greek coast guard said.</description>
-<enclosure url="https://s.france24.com/media/display/794ef1ea-ecad-11f1-8c7f-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-104058-104247-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/794ef1ea-ecad-11f1-8c7f-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-104058-104247-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Amber flood warning for parts of Wales and yellow alerts across UK</title>
-<link>https://news.sky.com/story/uk-weather-amber-warning-issued-for-southern-parts-of-wales-as-yellow-alerts-for-rain-in-place-across-uk-13618237</link>
-<guid isPermaLink="false">97a7292f35635ee03f030d18399ad0d0bc13769c288857a94dcfb05ddbeb255f</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate>
-<description>An amber weather warning has been issued for heavy rain in southern Wales, with yellow warnings already in place for other parts of the UK.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-umbrella-rain-wind_7420480.jpg?20261130121618" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-umbrella-rain-wind_7420480.jpg?20261130121618" medium="image"/>
-</item>
-<item>
-<title>From Trump to Meloni, far-right leaders congratulate Spain's Feijoo on election win</title>
-<link>https://www.france24.com/en/video/20261130-from-trump-to-meloni-far-right-leaders-congratulate-spain-s-feijoo-on-election-win</link>
-<guid isPermaLink="false">bf0e9dd74dfa1062e8c0ddfe4d11f5032d7c206dc7bda5fd40b5ebcde47f1b25</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:08:12 +0000</pubDate>
-<description>In the wake of Sunday's snap election in Spain, right-wing and far right figures in Europe and beyond have been hailing the conservative Popular Party's (PP) victory. PP leader Alberto Nuñez Feijoo defeated socialist Prime Minister Pedro Sanchez, but will need support fromt far-right parties to form a majority government.</description>
-<enclosure url="https://s.france24.com/media/display/c94325a6-ecab-11f1-89db-2196f73d5710/w:1024/p:16x9/EN-20261130-103211-103357-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c94325a6-ecab-11f1-89db-2196f73d5710/w:1024/p:16x9/EN-20261130-103211-103357-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Sarkozy appeals trial: What are the allegations facing former French president?</title>
-<link>https://www.france24.com/en/video/20261130-sarkozy-appeals-trial-what-are-the-allegations-facing-former-french-president</link>
-<guid isPermaLink="false">93a6bce9b118d68c58f57d4f83a1add929386b7f6922c8a3b4683368fec2a9d8</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:05:39 +0000</pubDate>
-<description>A Paris court rules Monday on former French president Nicholas Sarkozy's appeal over alleged illegal Lybian campaign financing in 2007. Sarkozy, who denies wrongdoing, was freed after 20 days in jail last year pending appeal and faces a possible return to prison if the ruling goes agaisnt him. Delano D'Souza has more.</description>
-<enclosure url="https://s.france24.com/media/display/332f79b0-ecac-11f1-b25f-1991d4929b54/w:1024/p:16x9/EN-20261130-103433-103644-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/332f79b0-ecac-11f1-b25f-1991d4929b54/w:1024/p:16x9/EN-20261130-103433-103644-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>More than 100 aftershocks recorded following California earthquake</title>
-<link>https://news.sky.com/story/more-than-100-aftershocks-recorded-following-earthquake-in-southern-california-13618321</link>
-<guid isPermaLink="false">aff87fa4b996bae8d50b4e9384c2dfe01502cdb6db7a7411267307ab7a05cf9f</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 11:01:00 +0000</pubDate>
-<description>More than 100 aftershocks have been recorded after a powerful earthquake struck near Los Angeles on Saturday.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-california-earthquake_7420454.jpg?20261130134933" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-california-earthquake_7420454.jpg?20261130134933" medium="image"/>
-</item>
-<item>
-<title>Ex-Philippine leader Duterte goes on trial for crimes against humanity</title>
-<link>https://www.france24.com/en/video/20261130-ex-philippine-leader-duterte-goes-on-trial-for-crimes-against-humanity</link>
-<guid isPermaLink="false">6cd10b97181b3116bc5f50e2d8f7a3b1b77f70ae6d3867cc0fb2313fff413249</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:57:15 +0000</pubDate>
-<description>In this week's Asia View, France 24's Jan Camezind Broomby and Kethevane Gorjestani take a look at the trial of former Philippine leader Rodrigo Duterte which began on Monday at the International Criminal Court in The Hague, with Duterte charged with crimes against humanity stemming from his "war on drugs". Prosecutors say Duterte, who could face life in prison if found ​guilty, created, funded ‌and armed death squads responsible for thousands of extrajudicial killings.</description>
-<enclosure url="https://s.france24.com/media/display/3cd2a3b0-eca8-11f1-a90e-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-100935-102139-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3cd2a3b0-eca8-11f1-a90e-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-100935-102139-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Human traffickers increasingly target girls online, UN report finds</title>
-<link>https://www.france24.com/en/europe/20261130-human-traffickers-increasingly-target-girls-online-un-report-finds</link>
-<guid isPermaLink="false">08b98ec7a5ae94950182c7ee086127c39e8cdabdc44d887f9b03fa40b567e3be</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:55:11 +0000</pubDate>
-<description>Criminal networks and human traffickers are increasingly using social media, messaging apps and other digital platforms to recruit girls to be trafficked for sexual exploitation, according to a UN report published on Monday. The report also points to the use of artificial intelligence and deepfake technology to manipulate victims.</description>
-<enclosure url="https://s.france24.com/media/display/3052d314-e9fe-11f1-861d-77d069279b82/w:1024/p:16x9/AP24157775501044.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3052d314-e9fe-11f1-861d-77d069279b82/w:1024/p:16x9/AP24157775501044.jpg" medium="image"/>
-</item>
-<item>
-<title>Court to rule on Sarkozy's appeal with jail possible</title>
-<link>https://www.france24.com/en/video/20261130-court-to-rule-on-sarkozy-s-appeal-with-jail-possible</link>
-<guid isPermaLink="false">94db02140c6d38a6f649af99842bc128b658c92ba32450d9c52c803fcbc9afbe</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:47:53 +0000</pubDate>
-<description>⁠Former French President ​Nicolas Sarkozy faces the prospect of a return to prison on ​Monday, when a Paris appeals court will rule on a prior conviction for criminal conspiracy over attempts to raise campaign funds from Libya. France 24's Claire Paccalin has the latest.</description>
-<enclosure url="https://s.france24.com/media/display/e702c554-eca8-11f1-84a6-2196f73d5710/w:1024/p:16x9/EN-20261130-102141-102356-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/e702c554-eca8-11f1-84a6-2196f73d5710/w:1024/p:16x9/EN-20261130-102141-102356-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Hearts fan charged over alleged racist gesture during Celtic match</title>
-<link>https://news.sky.com/story/hearts-fan-charged-over-alleged-racist-gesture-towards-yang-hyun-jun-during-celtic-match-13618313</link>
-<guid isPermaLink="false">0b75e5714196845145eeede7380c45a5689d2939f61c56bd1fb7fe1b0f391237</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:43:00 +0000</pubDate>
-<description>A Hearts fan has been arrested and charged following an alleged racist gesture towards a Celtic player during Sunday's Scottish Premiership clash.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-yang-hyun-jun-celtic_7420440.jpg?20261130112343" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-yang-hyun-jun-celtic_7420440.jpg?20261130112343" medium="image"/>
-</item>
-<item>
-<title>Spain's conservatives inherit fast-growing economy, vow to fix housing crisis</title>
-<link>https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis</link>
-<guid isPermaLink="false">5fe0eeac72b669ccf12716305515ba3e55dd62a8d5484be91f5ed6143c5d003d</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:38:48 +0000</pubDate>
-<description>Spain's conservative Popular Party, also known as the People's Party, is set to lead the country's new government after winning the most seats in Sunday's snap election. The party, led by Alberto Núñez Feijóo, inherits one of the eurozone's fastest-growing economies. It plans to slash taxes and build 1 million homes to fix the country's housing shortage. Also in this edition: SpaceX and Elon Musk deny reports that Iran used their Starlink system to target US forces, putting the company's federal contracts under heavy scrutiny.</description>
-<enclosure url="https://s.france24.com/media/display/343466a0-eca6-11f1-ab78-2196f73d5710/w:1024/p:16x9/capture-4a03c262.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/343466a0-eca6-11f1-ab78-2196f73d5710/w:1024/p:16x9/capture-4a03c262.jpg" medium="image"/>
-</item>
-<item>
-<title>Spain: Pedro Sanchez concedes defeat after right-wing coalition wins election</title>
-<link>https://www.france24.com/en/video/20261130-spain-pedro-sanchez-concedes-defeat-after-right-wing-coalition-wins-election</link>
-<guid isPermaLink="false">7025e91541ae7cbd8d3429996ef50dc391759147f897ce1170510fad38d4c4f4</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:35:46 +0000</pubDate>
-<description>"Today is a sad day for our country," said outgoing Prime Minister Pedro Sanchez, whose Socialist Party was defeated by the right and the far right in Sunday's snap election. "Unfortunately, the progressive bloc was not strong enough," he acknowledged before offering a message of hope to his supporters.</description>
-<enclosure url="https://s.france24.com/media/display/f6eaac4c-eca4-11f1-84dc-f3f429403790/w:1024/p:16x9/EN-SOT-Sanchez-Elex-10.png" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/f6eaac4c-eca4-11f1-84dc-f3f429403790/w:1024/p:16x9/EN-SOT-Sanchez-Elex-10.png" medium="image"/>
-</item>
-<item>
 <title>Ex-Philippines president pleads not guilty to crimes against humanity</title>
 <link>https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300</link>
 <guid isPermaLink="false">028117b87cfb29eac01d54e39d69951da994062f909363cb1338b47df3d7ae8c</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Mon, 30 Nov 2026 10:02:00 +0000</pubDate>
 <description>Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader.</description>
@@ -389,92 +565,15 @@
 <media:content url="https://e3.365dm.com/26/09/1920x1080/skynews-rodrigo-duterte-hague_7353480.jpg?20260916100845" medium="image"/>
 </item>
 <item>
-<title>Democrats won big in Texas. Could they loosen the state's strict bans on abortion?</title>
-<link>https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson</link>
-<guid isPermaLink="false">8194a8eb5a50fcc0a6f777868cf2fae8bea0bf63857147bc80d23a789c0340f7</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-<description>Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F45%2Fc995c0f34848a8feea05857f2855%2F20261103-gina-hinojosa-election-mm-19-1.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F45%2Fc995c0f34848a8feea05857f2855%2F20261103-gina-hinojosa-election-mm-19-1.jpg" medium="image"/>
-</item>
-<item>
-<title>A simple sleep hack could improve your health</title>
-<link>https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health</link>
-<guid isPermaLink="false">e16d65f4e02dd5f477f8ed6204cafd8acaf0ef50fa6977ff835578c99518fa2c</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-<description>A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F60%2Fa4ac3b9d444486574f1ee15f19b3%2Fgettyimages-2164573683.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F60%2Fa4ac3b9d444486574f1ee15f19b3%2Fgettyimages-2164573683.jpg" medium="image"/>
-</item>
-<item>
-<title>Who will clean up when AI data centers become obsolete?</title>
-<link>https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt</link>
-<guid isPermaLink="false">05ae9e6ae67cf7df4c107ffb2a5da6fba60382e4c7bba539e143c9d8731e5e71</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-<description>Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/4032x2268!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2F76%2Fd714afcd4881b6170ebe18edc74e%2Fgettyimages-2292054951.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/4032x2268!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2F76%2Fd714afcd4881b6170ebe18edc74e%2Fgettyimages-2292054951.jpg" medium="image"/>
-</item>
-<item>
-<title>Can Duterte's 'drug war' trial restore faith in international justice?</title>
-<link>https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice</link>
-<guid isPermaLink="false">212dff5df3ec50561f3e954029c3dab82ac3c39700b07f54215cc7187e41a2ab</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-<description>Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fc0%2Fd4e79e494d13937f4d3866f92c9c%2Fduterte-trial.jpeg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fc0%2Fd4e79e494d13937f4d3866f92c9c%2Fduterte-trial.jpeg" medium="image"/>
-</item>
-<item>
-<title>School buses, hazmats, would no longer have to stop at many railroad crossings, under DOT proposal</title>
-<link>https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot</link>
-<guid isPermaLink="false">42fa6062acffcb18b009758aae3293cfb4cec3cc9fe4eb8c8512d02405c5ac62</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 09:37:22 +0000</pubDate>
-<description>The requirement for school buses and other vehicles to stop at railroad crossings has been in effect since the 1930s</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3704x2558+0+0/resize/3704x2558!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Ffb%2Ffff14c104dc48b01fd02e3a86e0b%2F2011-02-25t000000z-1989158278-mt1zuma0004n0lhg-rtrmadp-3-zuma.JPG" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3704x2558+0+0/resize/3704x2558!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Ffb%2Ffff14c104dc48b01fd02e3a86e0b%2F2011-02-25t000000z-1989158278-mt1zuma0004n0lhg-rtrmadp-3-zuma.JPG" medium="image"/>
-</item>
-<item>
-<title>China's Xi Jinping to host North Korea's Kim Jong Un in state visit</title>
-<link>https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit</link>
-<guid isPermaLink="false">a70c0ae3cb799d61078663b815647bcd8b69c38d404c82808c7ce80146de5392</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 08:40:34 +0000</pubDate>
-<description>North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1965+0+0/resize/2965x1965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F64%2F6d42fb7c4798b28476ed77a257d3%2Fap26330009741123.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1965+0+0/resize/2965x1965!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F64%2F6d42fb7c4798b28476ed77a257d3%2Fap26330009741123.jpg" medium="image"/>
-</item>
-<item>
-<title>Two men plead guilty to burglary after breaking into William and Kate's Norfolk home</title>
+<title>Two illegal immigrants 'so sorry' after breaking into William and Kate's country mansion</title>
 <link>https://news.sky.com/story/two-men-plead-guilty-to-burglary-after-breaking-into-william-and-kates-norfolk-home-13616380</link>
 <guid isPermaLink="false">af9447a9384087a3aeab0f1891394e4c8a6aa43ebce128bc56a4878738d6fac5</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Mon, 30 Nov 2026 06:11:00 +0000</pubDate>
-<description>Two men who broke into the Prince and Princess of Wales's country mansion have pleaded guilty to burglary.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-anmer-hall-sandringham_7415197.jpg?20261124113651" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-anmer-hall-sandringham_7415197.jpg?20261124113651" medium="image"/>
-</item>
-<item>
-<title>Landlords must tackle social housing 'risks' faster under new rules</title>
-<link>https://news.sky.com/story/landlords-must-tackle-significant-risks-in-social-housing-more-quickly-under-new-rules-13618231</link>
-<guid isPermaLink="false">73ffc2a105feeaa787c66250b0baf061408c98d94543d3287064854844f80e84</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Mon, 30 Nov 2026 04:26:00 +0000</pubDate>
-<description>Landlords will have to act more quickly to tackle "significant risks" in social housing, including excess cold and heat.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-mould-housing_7420264.jpg?20261130044906" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-mould-housing_7420264.jpg?20261130044906" medium="image"/>
+<description>Two men have admitted breaking into the Prince and Princess of Wales's country mansion and stealing six pairs of cufflinks and a clock.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-arilen-ndoci-mirgen-doku_7416258.jpg?20261125143517" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-arilen-ndoci-mirgen-doku_7416258.jpg?20261125143517" medium="image"/>
 </item>
 <item>
 <title>WATCH: Princess Catherine opens up like never before</title>
@@ -486,17 +585,6 @@
 <description>Her new documentary is an emotional and deeply personal account of her cancer journey.</description>
 <enclosure url="https://s.abcnews.com/images/WNT/261129_wn_moore_royals6_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/WNT/261129_wn_moore_royals6_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>DWP to deploy extra staff to operate helplines after cyber attack locked out millions</title>
-<link>https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122</link>
-<guid isPermaLink="false">4d5ce57c12e690b87c7ff9fd6bf4b24327d3c3beafa9262163b4dcffd2c8e081</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 29 Nov 2026 18:31:00 +0000</pubDate>
-<description>The Department for Work and Pensions (DWP) has said it is still "working to bring services back online as safely as possible" after a cyber attack.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046" medium="image"/>
 </item>
 <item>
 <title>SpaceX rejects report Starlink was used by Iran against US forces</title>
@@ -530,17 +618,6 @@
 <description>Advent marks the beginning of a new church year, and the faithful begin their preparations for the celebration of Christmas.</description>
 <enclosure url="https://s.abcnews.com/images/International/261129_abcnl_10a_jones_advent_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/International/261129_abcnl_10a_jones_advent_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Earthquake hits Los Angeles</title>
-<link>https://abcnews.com/video/138512097</link>
-<guid isPermaLink="false">8f68aa35b47a672101968b0d06f7cade3e44f64405ec5e0b72d1ceecab25cf5f</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sun, 29 Nov 2026 15:17:32 +0000</pubDate>
-<description>Los Angeles was hit on Saturday by a magnitude 5 earthquake and several aftershocks, as officials warn of more to possibly come.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261129_gma_lee_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261129_gma_lee_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: The benefits of puppy yoga</title>
@@ -598,17 +675,6 @@
 <media:content url="https://s.abcnews.com/images/Nightline/261127_ntl_ugly_pants_exchange_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya</title>
-<link>https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434</link>
-<guid isPermaLink="false">cc1c0c1c995cf3aa458a902f6debf442dd17c6550198cc245b7748e5b0fdb4e1</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sat, 28 Nov 2026 10:01:00 +0000</pubDate>
-<description>The Italian prime minister has warned Ukraine not to allow its conflict with Russia to spill over into the Mediterranean after Kyiv attacked two Russian ships in Libya.</description>
-<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122" medium="image"/>
-</item>
-<item>
 <title>Doctors Without Borders 'outraged' after staff killed in Gaza</title>
 <link>https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394</link>
 <guid isPermaLink="false">dd57147905ca01db1d6e9709ab8c3c9c5a7539b29db27214bdf37a820b8444a3</guid>
@@ -653,17 +719,6 @@
 <media:content url="https://s.abcnews.com/images/International/wirestory_d891149b4cbd6521b83096a32bd5e53d_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Sales for Biden memoir fall far short of books by Obama, Clinton</title>
-<link>https://abcnews.com/US/wireStory/sales-biden-memoir-fall-short-books-obama-clinton-138481837</link>
-<guid isPermaLink="false">7d02e05a64133a20f1639505a3aa974b0c2facdf9a69b4678a167f14efd1523a</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 27 Nov 2026 16:26:28 +0000</pubDate>
-<description>Former President Joe Biden’s memoir “Promise Me, America” has sold around 21,000 copies during its first week on sale, according to Circana, a firm which tracks the physical book sales market</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_be240fbad570702200e0963d8fd43059_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_be240fbad570702200e0963d8fd43059_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Republicans rethink tariffs, giving Democrats an opening to challenge Trump</title>
 <link>https://abcnews.com/Business/wireStory/republicans-rethink-tariffs-giving-democrats-opening-challenge-trump-138479009</link>
 <guid isPermaLink="false">91b4ec99dc60427d67dd33d554179137f2c11b5cce59f58ef1046c50074f23d3</guid>
@@ -695,39 +750,6 @@
 <description>ABC News' Danny New has the story of Delaney Anbardan, a young soccer player in Southern California who has continued pursuing the sport while navigating progressive hearing loss.</description>
 <enclosure url="https://s.abcnews.com/images/US/261127_gmafl_hearing_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/261127_gmafl_hearing_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Viral Thanksgiving story set to be adapted for small screen</title>
-<link>https://abcnews.com/video/138468539</link>
-<guid isPermaLink="false">adb1753c47ead5afd58b8af43778a63ce67bdf48ee91998d144bad85cf847501</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 26 Nov 2026 18:51:53 +0000</pubDate>
-<description>Jamal Hinton and Wanda Dench's viral story of a wrong text that led to a decadelong Thanksgiving tradition is set to become a Lifetime production. Will Ganss shares the buzziest stories in Pop News.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261126_gma3_pop_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261126_gma3_pop_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Man uses balloon art to pay off $400K in student loans</title>
-<link>https://abcnews.com/video/138464693</link>
-<guid isPermaLink="false">e3de42e61d63a46f09b908bd3daea066924a687e216e9da5fe0671c567de6356</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 26 Nov 2026 11:02:14 +0000</pubDate>
-<description>ABC News' Danny New talks to a doctor in New York who's using his balloon twisting talents to help him pay off his student loan debt.</description>
-<enclosure url="https://s.abcnews.com/images/US/261126_gmafl_balloon_art_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261126_gmafl_balloon_art_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump admin proposes new tariffs on China, EU and 12 other trading partners</title>
-<link>https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698</link>
-<guid isPermaLink="false">8b2a1afc48b5844b9da09a37b1ffe14b4f79f8a828fa5b696c28c0695db34d38</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 25 Nov 2026 20:23:09 +0000</pubDate>
-<description>A senior admin official said the countries were informed of proposed tariffs.</description>
-<enclosure url="https://s.abcnews.com/images/US/donald-trump-13-gty-gmh-261124_1795551430660_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/donald-trump-13-gty-gmh-261124_1795551430660_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>LIVE: ABC News Live</title>
