@@ -4,15 +4,92 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Chef assaulted on New York City subway platform declared dead: Brooklyn DA</title>
-<link>https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549</link>
-<guid isPermaLink="false">b0550a08e834f4192d77996005049c0c92e8c2b1df5e2636aa6457468a98967b</guid>
+<title>'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony</title>
+<link>https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086</link>
+<guid isPermaLink="false">86913f31c384b97a25f5ac2c511f49db9beb8b5c1380095b379465b45fdace74</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Fri, 04 Dec 2026 22:27:44 +0000</pubDate>
-<description>The Chinese immigrant chef who was viciously assaulted on a Brooklyn subway platform last week was declared dead Friday, the Brooklyn District Attorney's office said.</description>
-<enclosure url="https://s.abcnews.com/images/US/liang-ht-jt-261202_1796233948467_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/liang-ht-jt-261202_1796233948467_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Sat, 05 Dec 2026 04:08:38 +0000</pubDate>
+<description>The closed-door interview came two days before his public testimony.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Nvidia's Huang said 'I do not recall' 138 times when questioned by the House</title>
+<link>https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony</link>
+<guid isPermaLink="false">5103007a18d53ab39790a1e1a7c0a9556a530930de06362a1c6dbfdc3fbbbfa0</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 05 Dec 2026 03:49:54 +0000</pubDate>
+<description>U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg" medium="image"/>
+</item>
+<item>
+<title>Iran live updates: F-16 went down in Strait of Hormuz, pilot rescued, sources say</title>
+<link>https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913</link>
+<guid isPermaLink="false">d789a6ce72ffc6413075731cd816db820351d15a3a82ce3c75963688ff253c48</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 05 Dec 2026 03:43:44 +0000</pubDate>
+<description>President Donald Trump announced "major combat operations" against Iran on Feb. 28.</description>
+<enclosure url="https://s.abcnews.com/images/International/10120437_1796425847203_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/10120437_1796425847203_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump renames California national forest after John Wayne days after airport removal</title>
+<link>https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997</link>
+<guid isPermaLink="false">0ee385bf53bb3060285330dedd46ee43d99816bcd964b4f2fbf90408c328127c</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 05 Dec 2026 02:45:01 +0000</pubDate>
+<description>President Donald Trump is renaming a national forest in California to honor actor John Wayne</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_8c4479c95543b32f3268c86968526cca_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_8c4479c95543b32f3268c86968526cca_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Top Rubio aide becomes the latest senior official to leave US State Department</title>
+<link>https://abcnews.com/US/wireStory/top-rubio-aide-latest-senior-official-leave-us-138678059</link>
+<guid isPermaLink="false">f7f877b489d6c2b01159954500f37415104e4da6622f9e7aa2cb1354fd45bc9a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 04 Dec 2026 22:46:12 +0000</pubDate>
+<description>A top aide to Secretary of State Marco Rubio has announced his resignation, becoming the latest in a string of senior officials who have left the State Department in the past two months</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_0e321f30c9475d1b424b1f928dd02933_2x1_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_0e321f30c9475d1b424b1f928dd02933_2x1_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Former DHS Secretary Kristi Noem's divorce from husband of 34 years finalized</title>
+<link>https://abcnews.com/Politics/wireStory/former-homeland-security-secretary-kristi-noems-divorce-husband-138678859</link>
+<guid isPermaLink="false">b6f615d73156513ff0abda7acc095183518672ef35df4cba8fdc7dbdb78855b1</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 04 Dec 2026 22:44:26 +0000</pubDate>
+<description>Former Homeland Security Secretary Kristi Noem's divorce from her husband of 34 years was finalized Thursday</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_2108ee9cc0ee3f8c6f50b877e4a45118_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_2108ee9cc0ee3f8c6f50b877e4a45118_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, &amp; Beijing’s ‘Dictator Diplomacy’</title>
+<link>https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy</link>
+<guid isPermaLink="false">6ca9eaa1a57779de062f4e160d4dd67067ca8bfe477c6c916ee451dacd814f01</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Fri, 04 Dec 2026 22:36:44 +0000</pubDate>
+<description>Welcome to the World This Week with Gavin Lee. In a week where another European border closes with Russia and Moscow summons the French and British ambasadors; President Macron assesses his presidency and his one regret; Spain’s new leader in waiting outlines his plans for a new era, if the radical right agree; And why was North Korean dictator Kim Jong Un really given the red carpet treatment in Beijing this week?</description>
+<enclosure url="https://s.france24.com/media/display/275a713e-efb9-11f1-8584-3d6b480227b1/w:1024/p:16x9/AP26323638982244.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/275a713e-efb9-11f1-8584-3d6b480227b1/w:1024/p:16x9/AP26323638982244.jpg" medium="image"/>
+</item>
+<item>
+<title>Reform mayor quits party</title>
+<link>https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144</link>
+<guid isPermaLink="false">b7b38e9d48954bf6c7450be8cf881cdfe3f21e675121af9c1702eba122db17e0</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Fri, 04 Dec 2026 22:33:00 +0000</pubDate>
+<description>An Olympic boxing champion elected mayor of Hull and East Yorkshire has quit Reform UK and will sit as an independent.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301" medium="image"/>
 </item>
 <item>
 <title>WATCH: The risks of so-called 'doomscrolling'</title>
@@ -26,15 +103,26 @@
 <media:content url="https://s.abcnews.com/images/Health/261204_abcnl_4p_patel_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>School bus driver faces drunk driving, child abuse charges following crash</title>
-<link>https://abcnews.com/US/michigan-school-bus-driver-faces-drunk-driving-child/story?id=138667656</link>
-<guid isPermaLink="false">2c4ebb6d8727aa94c09989e243868780eb6b79b15bba6e796ab7dcea878a5ecf</guid>
+<title>Abiy Ahmed set to become president after lawmakers back major constitutional change</title>
+<link>https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change</link>
+<guid isPermaLink="false">e2a57a51cbdaa87b9783700c8191d8ff2e86aba05ec3ba2820eb134dff9e13b2</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Fri, 04 Dec 2026 22:03:42 +0000</pubDate>
+<description>First, Ethiopian lawmakers change the country's 1995 constitution - moving from a parliamentary system to presidential one - permitting PM Abiy Ahmed to remain in power as the country's first president. Then, Ugandan human rights activist Praise Aloikin Opoloje remains missing. 10 days since she was reportedly detained at Entebbe airport. Her lawyers are taking legal action, demanding she be brought before the courts quote "dead or alive". And, Niger expells over a thousand people from its Arab communities to neighbouring Chad. Our correspondent Harold Girard met with some of these deportees at the border.</description>
+<enclosure url="https://s.france24.com/media/display/540dbafc-f026-11f1-8f75-3d6b480227b1/w:1024/p:16x9/DL00006204-VOD-00023681-01.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/540dbafc-f026-11f1-8f75-3d6b480227b1/w:1024/p:16x9/DL00006204-VOD-00023681-01.jpg" medium="image"/>
+</item>
+<item>
+<title>Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents</title>
+<link>https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253</link>
+<guid isPermaLink="false">67391789a58f4fade97317e4ef01d37203804246b1fd0c3b7a285d3ce6c1fafb</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Fri, 04 Dec 2026 22:05:29 +0000</pubDate>
-<description>The Grand Blanc Community Schools bus driver was captured on surveillance footage leaving the roadway and ramming into a parked vehicle and two mailboxes.</description>
-<enclosure url="https://s.abcnews.com/images/US/drunk-bus-driver-ht-jt-261204_1796401949607_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/drunk-bus-driver-ht-jt-261204_1796401949607_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Fri, 04 Dec 2026 21:27:26 +0000</pubDate>
+<description>President Trump's former national security adviser, John Bolton, has been sentenced to six months in prison for unlawfully retaining classified information.</description>
+<enclosure url="https://s.abcnews.com/images/US/john-bolton-4-rt-gmh-261204_1796392622761_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/john-bolton-4-rt-gmh-261204_1796392622761_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Trump signs permitting bill: How it could reshape the energy landscape</title>
@@ -57,17 +145,6 @@
 <description>A small plane painted with a heart and a peace symbol flew over Havana on Friday, dropping packets of instant mashed potatoes and leaflets calling for the "independence" of Cubans, prompting President Miguel Diaz-Canel to denounce a "flagrant violation" of Cuban airspace. A US official denied any government involvement.</description>
 <enclosure url="https://s.france24.com/media/display/2a59450e-f027-11f1-9aa0-3d6b480227b1/w:1024/p:16x9/2026-12-04T190137Z-1771265399-RC271PAMQB8O-RTRMADP-3-CUBA-FLIGHT.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/2a59450e-f027-11f1-9aa0-3d6b480227b1/w:1024/p:16x9/2026-12-04T190137Z-1771265399-RC271PAMQB8O-RTRMADP-3-CUBA-FLIGHT.jpg" medium="image"/>
-</item>
-<item>
-<title>Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan</title>
-<link>https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379</link>
-<guid isPermaLink="false">a5a6127c364533415a7dda4f52fc3bdf0e908205f4045b298739b9eb6c86ded6</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 21:09:26 +0000</pubDate>
-<description>The court denied Hasan's 11th-hour request offering no dissents or explanations.</description>
-<enclosure url="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Donald Trump posthumously pardons singer Billie Holiday</title>
@@ -147,26 +224,15 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg" medium="image"/>
 </item>
 <item>
-<title>Fort Hood killer to face firing squad tomorrow as US Supreme Court declines to intervene</title>
+<title>Execution of Fort Hood killer to go ahead today - after US Supreme Court declines to intervene</title>
 <link>https://news.sky.com/story/firing-squad-execution-of-mass-killer-nidal-hasan-set-to-go-ahead-tomorrow-after-us-supreme-court-declines-to-stop-it-13620076</link>
 <guid isPermaLink="false">6a020c1bc508302f51724b6d4dcd1a41fefbad8b20e181c6c403e16499c070f0</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Fri, 04 Dec 2026 19:18:00 +0000</pubDate>
-<description>The US Supreme Court has declined to halt the firing squad execution of a former army major and psychiatrist who killed 13 people on a military base.</description>
-<enclosure url="https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261204210102" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261204210102" medium="image"/>
-</item>
-<item>
-<title>Trump stands by Huang after testimony, says Lutnick has 'nothing to hide'</title>
-<link>https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085</link>
-<guid isPermaLink="false">e58566d0f41d0ae654caf8337bdb8d2ae67d627beda7b5e87eaa6f85ce602879</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 18:50:57 +0000</pubDate>
-<description>Trump said Lutnick "looks forward" to testifying before lawmakers on Dec. 17.</description>
-<enclosure url="https://s.abcnews.com/images/US/donald-trump-8-gty-gmh-261204_1796395846356_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/donald-trump-8-gty-gmh-261204_1796395846356_hpMain_16x9_1600.jpg" medium="image"/>
+<description>The execution of a former army major and psychiatrist who killed 13 people on a military base is set to go ahead today after the US Supreme Court declined to halt the firing squad.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-nidal-hasan-usa_7424697.jpg?20261205033445" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-nidal-hasan-usa_7424697.jpg?20261205033445" medium="image"/>
 </item>
 <item>
 <title>France deports Swedish climate academic Andreas Malm over October 7 comments</title>
@@ -181,12 +247,12 @@
 </item>
 <item>
 <title>Nvidia's share price plunges</title>
-<link>https://news.sky.com/story/nvidia-share-price-plunges-8-amid-speculation-tech-giant-will-delay-financial-report-13620046</link>
-<guid isPermaLink="false">2133fabea8dd2dae0d7febafaf7595ffd1605b8cd3891673c5d70e946125eeab</guid>
+<link>https://news.sky.com/story/nvidia-share-price-plunges-8-as-tech-giant-will-delay-financial-report-13620046</link>
+<guid isPermaLink="false">66573318fbd64b0c3ced1193b60e97f64a904528d6c642b23fe816cc46cb264b</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Fri, 04 Dec 2026 17:48:00 +0000</pubDate>
-<description>Nvidia's share price plunged around 8% on Friday following reports that its quarterly financial filing was expected to be delayed.</description>
+<description>Nvidia's share price plunged around 8% on Friday following reports that its quarterly financial filing was set to be delayed.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang-nividia_7424450.jpg?20261204181004" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang-nividia_7424450.jpg?20261204181004" medium="image"/>
 </item>
@@ -436,7 +502,7 @@
 <title>Three men arrested in UK as part of major international people smuggling investigation</title>
 <link>https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980</link>
 <guid isPermaLink="false">0f65127a248082514f0e8333bd0378e7a1e53a3ca4420d47b5063e626516684a</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
 <description>Three men have been arrested in the UK as part of a major international people smuggling investigation.</description>
@@ -477,28 +543,6 @@
 <media:content url="https://s.france24.com/media/display/143ec3f0-efed-11f1-bd7b-39135063a4e7/w:1024/p:16x9/EN-20261204-133511-133829-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>France 24 at 20: Reporter James Andre shares his most memorable moment</title>
-<link>https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment</link>
-<guid isPermaLink="false">08ef10ce8cb08b76c06baf3d6680183aabc6fe2e9e60e4159499ef8d7245e57c</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 14:49:37 +0000</pubDate>
-<description>To mark France 24's 20th anniversary, senior reporter James Andre shares one of his most memorable moments - searching for a missing wedding ring in the midst of a war zone.</description>
-<enclosure url="https://s.france24.com/media/display/d68f45b6-eff1-11f1-aebd-6f4f4903fd92/w:1024/p:16x9/Thumb-James-Andr%C3%A9-1.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/d68f45b6-eff1-11f1-aebd-6f4f4903fd92/w:1024/p:16x9/Thumb-James-Andr%C3%A9-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Tech and government urge action amid AI cybersecurity and encryption concerns</title>
-<link>https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949</link>
-<guid isPermaLink="false">4719c9183ea9d573f3538f9705395bff0479676eaef1ec3f0416f70ad83f6f37</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 14:45:14 +0000</pubDate>
-<description>Anthropic said it shared research on AI models with the U.S. government.</description>
-<enclosure url="https://s.abcnews.com/images/Business/nsa-2-rt-gmh-261203_1796306093115_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Business/nsa-2-rt-gmh-261203_1796306093115_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Husband in drug rape case denies 'duping' other men into sex acts with his unconscious wife</title>
 <link>https://news.sky.com/story/husband-in-drug-rape-case-denies-duping-other-men-into-sex-acts-with-his-unconscious-wife-13619977</link>
 <guid isPermaLink="false">88476d80146d920e08254e09c96a52b3c740f280bd3f05c440a8b3ac0517f3ae</guid>
@@ -508,17 +552,6 @@
 <description>A man who drugged and raped his wife without her knowledge has denied that he "duped" strangers into sex acts with her while she was unconscious, a court has heard.</description>
 <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-robert-stewart-jonathan-kirk_7395670.jpg?20261103114639" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-robert-stewart-jonathan-kirk_7395670.jpg?20261103114639" medium="image"/>
-</item>
-<item>
-<title>Pressure mounts on CNews, France's version of Fox News</title>
-<link>https://www.france24.com/en/tv-shows/scoop/20261204-pressure-mounts-on-cnews-france-s-version-of-fox-news</link>
-<guid isPermaLink="false">1671f30f55af0e2a0c06c7e9ad6bdf67b29e1ec69396681bfcf6fc8cdfb81669</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 14:31:28 +0000</pubDate>
-<description>This week on FRANCE 24's media show Scoop we look at French news channel CNews. The privately owned media is often compared to Fox News, and its billionaire owner Vincent Bolloré has been accused of using his media empire to push right and far-right narratives. Calls are growing louder in France for CNews to be suspended or shut down altogether. Our guest is Arnaud Froger from Reporters Without Borders.</description>
-<enclosure url="https://s.france24.com/media/display/19b458e4-efe9-11f1-be9c-39135063a4e7/w:1024/p:16x9/capture-85c5f50e.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/19b458e4-efe9-11f1-be9c-39135063a4e7/w:1024/p:16x9/capture-85c5f50e.jpg" medium="image"/>
 </item>
 <item>
 <title>East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags</title>
@@ -552,17 +585,6 @@
 <description>The Nvidia CEO was grilled about chip smuggling and his Chinese mistress.</description>
 <enclosure url="https://s.abcnews.com/images/US/jensen-huang-44-rt-gmh-261203_1796322340563_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/jensen-huang-44-rt-gmh-261203_1796322340563_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'</title>
-<link>https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick</link>
-<guid isPermaLink="false">b3da1b591b289970aa6393542b04345abc2acce0503ca6aa6be2f35679b5de96</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 11:42:37 +0000</pubDate>
-<description>Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and "did nothing about it."</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg" medium="image"/>
 </item>
 <item>
 <title>Man charged with more than 100 child sexual abuse offences</title>
@@ -631,15 +653,15 @@
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-elon-musk-usa_7401276.jpg?20261108174105" medium="image"/>
 </item>
 <item>
-<title>Democrat Jake Johnson wins Minnesota US House district following recount</title>
-<link>https://abcnews.com/Politics/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652833</link>
-<guid isPermaLink="false">06efabd7ef7f5050149a05a19f4756058c09703bfb6bb01617a6339dc73e513f</guid>
-<source>ABC News Top Stories</source>
+<title>US fighter jet goes down over Strait of Hormuz</title>
+<link>https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876</link>
+<guid isPermaLink="false">cdf5da08df5bd61ec79a36d63fd3af633123088d6cd9f07d129d2b2a278a5924</guid>
+<source>Sky News Home</source>
 <category>world</category>
-<pubDate>Fri, 04 Dec 2026 02:26:26 +0000</pubDate>
-<description>Democrat Jake Johnson has been elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_82cf2d0c9ab5acfe11a800e54cb0e369_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_82cf2d0c9ab5acfe11a800e54cb0e369_16x9_1600.jpg" medium="image"/>
+<pubDate>Fri, 04 Dec 2026 00:01:00 +0000</pubDate>
+<description>A US fighter jet has gone down over the Strait of Hormuz during a routine patrol.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-usa-jet_7424684.jpg?20261204234341" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-usa-jet_7424684.jpg?20261204234341" medium="image"/>
 </item>
 <item>
 <title>Trump grants 63 pardons, commutations -- including Clean Air Act violators</title>
