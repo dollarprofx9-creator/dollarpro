@@ -4,37 +4,653 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>USWNT vs. Mexico live updates: Ashley Sanchez bolsters U.S. lead in Concacaf W Championship third-place match</title>
-<link>https://www.nytimes.com/athletic/live-blogs/uswnt-vs-mexico-live-updates-concacaf-w-championship-score-result/OeUBtLbsxfpH</link>
-<guid isPermaLink="false">fe933efc35836cad0682ce13349b245053f3606dcc68c2700da4a408b0b4cec9</guid>
+<title>NBA Cup score, live updates: Celtics rally past Pistons, Grizzlies vs. Trail Blazers coming up in quarterfinals</title>
+<link>https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-celtics-pistons-grizzlies-trail-blazers/vkXy14fKWcLP</link>
+<guid isPermaLink="false">820f86b64a4c5ab68aa7dc0e2e152076772ce16bcbc1de9058543a21ca98eb99</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:55:14 +0000</pubDate>
-<description>Follow live updates from Houston as the USWNT and Mexico go head-to-head.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/OeUBtLbsxfpH_lWsqQimAKBmA_1440x959.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/OeUBtLbsxfpH_lWsqQimAKBmA_1440x959.jpg" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 03:12:07 +0000</pubDate>
+<description>Follow live coverage as the NBA Cup quarterfinals conclude with an intriguing doubleheader.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_8bv4oI3UB0AS_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_8bv4oI3UB0AS_1440x960.jpg" medium="image"/>
 </item>
 <item>
-<title>Texas vs. Georgia score, live updates: Longhorns get on board with first-quarter field goal</title>
+<title>UCLA vs. Indiana score, live updates: Hoosiers lead Bruins early in third quarter</title>
+<link>https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva</link>
+<guid isPermaLink="false">ee72e95423607c413adc03c2cc752e457005314ace136f8694a9d56ebf50abec</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:10:26 +0000</pubDate>
+<description>Follow our live coverage of the Big Ten Championship Game between UCLA and Indiana.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/h5Cb5PbdDrva_CdWVvZkzNawf_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/h5Cb5PbdDrva_CdWVvZkzNawf_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>Arch Manning shows unmistakable toughness - and warts - in Texas football loss to Georgia</title>
+<link>https://sports.yahoo.com/college-football/articles/arch-manning-shows-unmistakable-toughness-031021799.html</link>
+<guid isPermaLink="false">498f54c7e99a71593a89a3e16ac8ed8a9b9a7c366d315cfbccf54adfa142adae</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:10:21 +0000</pubDate>
+<description>Saturday's SEC championship game was closer than Georgia's final 34-17 score looked, but regardless, the Longhorns now wait to see if they'll host a CFP game.</description>
+<enclosure url="https://media.zenfs.com/en/austin_american_statesman_hearst_articles_361/d807895d888df48178263bcb63cb719b.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/austin_american_statesman_hearst_articles_361/d807895d888df48178263bcb63cb719b.jpg" medium="image"/>
+</item>
+<item>
+<title>Benavidez vs Cieslak: Live blog and round-by-round, 8 pm ET</title>
+<link>https://sports.yahoo.com/boxing/articles/benavidez-vs-cieslak-live-blog-090000429.html</link>
+<guid isPermaLink="false">f8077c06cbefcd2bb86e1eac8832f0fe9a42ac861118a00912e45fe3f7e319f0</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:07:02 +0000</pubDate>
+<description>David Benavidez returns against Michal Cieslak and more tonight from Arizona!</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/3632c0e948e8df20294bd3fe9bbe86be.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/3632c0e948e8df20294bd3fe9bbe86be.jpg" medium="image"/>
+</item>
+<item>
+<title>Carles Gil dramatically sends New England Revolution into Conference Final</title>
+<link>https://sports.yahoo.com/soccer/articles/carles-gil-dramatically-sends-england-030700305.html</link>
+<guid isPermaLink="false">4b55538db93d597a27d2f24eda7dc64088e35d15ee58da65a53d247dbe23e0d6</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:07:00 +0000</pubDate>
+<description>By Dylan ButlerCarles Gil did it again.The former Landon Donovan MLS MVP booked the New England Revolution's (No. 3) spot in the Eastern Conference Final via an 89th-minute penalty kick in a 2-1 win o...</description>
+<enclosure url="https://media.zenfs.com/en/major_league_soccer_188/fe4910eafc1597c9207158f4fd2ecedd.png_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/major_league_soccer_188/fe4910eafc1597c9207158f4fd2ecedd.png_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Todd McLellan Makes Painful Admission About Detroit Red Wings</title>
+<link>https://sports.yahoo.com/nhl/articles/todd-mclellan-makes-painful-admission-030530859.html</link>
+<guid isPermaLink="false">b83900863058e8957ce84da08dd0dbb9f2da5039832df4aff7518eed954e7b5f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:05:30 +0000</pubDate>
+<description>Todd McLellan did not sugarcoat the Detroit Red Wings' problems following their fourth consecutive loss.</description>
+<enclosure url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/8b63364daec8e665390247cec6ebe62a.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/8b63364daec8e665390247cec6ebe62a.jpg" medium="image"/>
+</item>
+<item>
+<title>SEC Standings update as December non-conference games heat up</title>
+<link>https://sports.yahoo.com/mens-college-basketball/articles/sec-standings-december-non-conference-030329106.html</link>
+<guid isPermaLink="false">557a87f314029eb7e15f23a468ec2b1b4bbd3d4d02840c4fdded073efb441d55</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:03:29 +0000</pubDate>
+<description>Where each SEC team is currently ranked with a little over a third of the season being over.</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/85f6c1322969ee348efe4dd9f6c247fe.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/85f6c1322969ee348efe4dd9f6c247fe.jpg" medium="image"/>
+</item>
+<item>
+<title>Bulldogs are SEC champs again! Order our commemorative page print</title>
+<link>https://sports.yahoo.com/college-football/articles/bulldogs-sec-champs-again-order-030018560.html</link>
+<guid isPermaLink="false">4bc8f00829929e379d3b19e8fc2b57e5d4decae9009423d4d75cf2a964e729e8</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:00:18 +0000</pubDate>
+<description>The Georgia Bulldogs won the last SEC championship game by 17 points over Texas. Celebrate with exclusive Banner-Herald commemorative page print.</description>
+<enclosure url="https://media.zenfs.com/en/athens-banner-herald/0387e3daa201e74013bd97843fcea6b0.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/athens-banner-herald/0387e3daa201e74013bd97843fcea6b0.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Gonzaga vs UCLA: Live stream NCAA Men’s College Basketball, TV channel</title>
+<link>https://sports.yahoo.com/mens-college-basketball/articles/watch-gonzaga-vs-ucla-live-030000439.html</link>
+<guid isPermaLink="false">317e88fec29afc36498642310816d6e811955fa71f59a19fc0f0e533ee119316</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:00:00 +0000</pubDate>
+<description>The Gonzaga Bulldogs and No. 14 UCLA Bruins renew their West Coast rivalry Saturday night in the Acura West Coast Hoops Showdown at Honda Center in Anaheim, California. How to Watch Gonzaga vs UCLA Gonzaga enters with a 6-2 record…</description>
+<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/d8f91bc858dae91b7b1e1def500b8174.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/d8f91bc858dae91b7b1e1def500b8174.jpg" medium="image"/>
+</item>
+<item>
+<title>He beat Rafael Nadal at Wimbledon but never made it past the third round of a Grand Slam in his career</title>
+<link>https://sports.yahoo.com/tennis/articles/beat-rafael-nadal-wimbledon-never-030000610.html</link>
+<guid isPermaLink="false">d34eaff86e825963d14fe3aef5d094d5269885c901a2fbb7ed421a1208f73b11</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:00:00 +0000</pubDate>
+<description>If there was one word to describe the ‘Big Three’ era featuring Roger Federer, Rafael Nadal and Novak Djokovic, it would certainly be consistent. The...</description>
+<enclosure url="https://media.zenfs.com/en/the_tennis_gazette_871/e1f6dfbd92af42deea61eb6274eff33a.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_tennis_gazette_871/e1f6dfbd92af42deea61eb6274eff33a.jpg" medium="image"/>
+</item>
+<item>
+<title>Purple Row After Dark: Saturday, December 5, 2026, discussion thread</title>
+<link>https://sports.yahoo.com/mlb/articles/purple-row-dark-saturday-december-030000099.html</link>
+<guid isPermaLink="false">71449c04f7030271e00c23eade2059df1dc789494a6d5dc33c6716f22b35b8e7</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 03:00:00 +0000</pubDate>
+<description>A space for discussing the day’s news — Rockies-centric or otherwise.</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/a8dfda592ba40fdd14a5514199363e4b.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/a8dfda592ba40fdd14a5514199363e4b.jpg" medium="image"/>
+</item>
+<item>
+<title>UCLA gets roasted over poor fan turnout at Big Ten championship game</title>
+<link>https://sports.yahoo.com/college-football/articles/ucla-gets-roasted-over-poor-025801803.html</link>
+<guid isPermaLink="false">ae6a7af77f25f3ed3f488fedb562f86f8383d06bbe105326066265bfeea75697</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:58:01 +0000</pubDate>
+<description>The No. 14-ranked UCLA Bruins are putting up a good fight against the No. 11-ranked Indiana Hoosiers in the Big Ten Championship Game right now.</description>
+<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/c6815a58c4462eb33a794720afed34fa.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/c6815a58c4462eb33a794720afed34fa.jpg" medium="image"/>
+</item>
+<item>
+<title>After years of title-game heartbreak, Tumwater finally lands its knockout blow</title>
+<link>https://sports.yahoo.com/high-school-sports/articles/years-title-game-heartbreak-tumwater-025800317.html</link>
+<guid isPermaLink="false">6da317923b17067eb2baf3a0a45dd33ffa84822ca5357a0e5cfe8455c76bf3eb</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:58:00 +0000</pubDate>
+<description>Three straight title-game losses couldn’t break them. See how a morning “Rocky” montage fueled Tumwater’s knockout 2A championship win.</description>
+<enclosure url="https://media.zenfs.com/en/tacoma_news_tribune_mcclatchy_articles_153/745ea69ae92692b5f20290e602dd3066.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/tacoma_news_tribune_mcclatchy_articles_153/745ea69ae92692b5f20290e602dd3066.jpg" medium="image"/>
+</item>
+<item>
+<title>From the Hickory Lane driveway to 'Alford Court': New Castle honors its first basketball family</title>
+<link>https://sports.yahoo.com/high-school-sports/articles/hickory-lane-driveway-alford-court-025725407.html</link>
+<guid isPermaLink="false">8bc9da4782bd804ee3cba25cc65e0241f6e1af6384397b4a13b15bd83c94db00</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:57:25 +0000</pubDate>
+<description>'There are so many good memories here,' said Sam Alford. It was emotional for the Alford family as New Castle named its basketball court the 'Alford Court'</description>
+<enclosure url="https://media.zenfs.com/en/indystar-the-indianapolis-star/f84f23119ee01390584098dbb6ff754f.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/indystar-the-indianapolis-star/f84f23119ee01390584098dbb6ff754f.jpg" medium="image"/>
+</item>
+<item>
+<title>Rece Davis Sends Warning to Kalen DeBoer Amid Michigan Speculation</title>
+<link>https://sports.yahoo.com/college-football/articles/rece-davis-sends-warning-kalen-025547606.html</link>
+<guid isPermaLink="false">097133671312aae9cb96abedf89c040f936da564612e0eb7c741a9c35773bcd3</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:55:47 +0000</pubDate>
+<description>Rece Davis believes Kalen DeBoer could face serious consequences if he entertains Michigan's potential coaching opportunity.</description>
+<enclosure url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/34b38420f32c8e8db635ac24bf1c6b99.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/34b38420f32c8e8db635ac24bf1c6b99.jpg" medium="image"/>
+</item>
+<item>
+<title>How Georgia football took care of business in SEC Championship vs. Texas</title>
+<link>https://sports.yahoo.com/college-football/articles/georgia-football-took-care-business-025316061.html</link>
+<guid isPermaLink="false">20cca2710a6ac6f9249ee63b68e9f145287adf3ff1a6eca2a2cae89a4b73ffed</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:53:16 +0000</pubDate>
+<description>Coach Kirby Smart won his fifth SEC Championship as Georgia Bulldogs head coach with a 34-17 win over the Texas Longhorns at Mercedes-Benz Stadium in Atlanta, prompting him to channel his inner Steph Curry for a celebration . The Bulldogs survived a Herculean effort from Arch Manning including a gravity-defying touchdown run in a late first half […] The post How Georgia football took care of business in SEC Championship vs. Texas appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/233c65740b0b899ea9cf36ccf2c7551e.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/233c65740b0b899ea9cf36ccf2c7551e.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Live AEW Collision Results and Highlights: Mercedes Mone vs. AZM, Adam Copeland’s Retirement Ceremony, And More (12/05/2026)</title>
+<link>https://sports.yahoo.com/wrestling/articles/live-aew-collision-results-highlights-224557786.html</link>
+<guid isPermaLink="false">fcd32f112f7616b1e9b8c4bbf55059aa8386039922c5f159150131ff0d291e64</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:52:54 +0000</pubDate>
+<description>After a three-hour special episode on Wednesday, All Elite Wrestling is back with AEW Collision. The show airs live from […]</description>
+<enclosure url="https://media.zenfs.com/en/sportsnaut_articles_397/18c979b14302d36a054649998fe8de93.png" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sportsnaut_articles_397/18c979b14302d36a054649998fe8de93.png" medium="image"/>
+</item>
+<item>
+<title>Columbus Crew's season ends in controversial loss to New England Revolution</title>
+<link>https://sports.yahoo.com/soccer/articles/columbus-crews-season-ends-controversial-025242656.html</link>
+<guid isPermaLink="false">3c9e74c6e487635366cd068bda92b3ebef4fd8dba778fc6f007a50a1f15f3be2</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:52:42 +0000</pubDate>
+<description>The Columbus Crew saw their playoff run end with a 2-1 loss to the New England Revolution after a debatable hand ball ruling late in the game.</description>
+<enclosure url="https://media.zenfs.com/en/the-columbus-dispatch/3e53e2ce9ef737540b0a97a6a1106903.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the-columbus-dispatch/3e53e2ce9ef737540b0a97a6a1106903.jpg" medium="image"/>
+</item>
+<item>
+<title>Predicting the SEC’s College Football Playoff Seedings After Georgia’s Conference Title Victory</title>
+<link>https://sports.yahoo.com/college-football/articles/predicting-sec-college-football-playoff-025236469.html</link>
+<guid isPermaLink="false">751a87e2852fed8d5bb2414e5ff3682a9364ea05f05fa4e23449fa9fbad9e795</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:52:36 +0000</pubDate>
+<description>The final SEC Championship game delivered. Once again, Kirby Smart and the Georgia Bulldogs are the SEC’s kings, winning the conference title for the third straight season. The Bulldogs beat Arch Manning and the Texas Longhorns 34-17, largely controlling the game except for a Texas run early in the fourth quarter. Georgia QB Gunner Stockton was brilliant, posting 298 yards of total offense, 1 passing…</description>
+<enclosure url="https://media.zenfs.com/en/sec_country_157/f1d9e45042d919673ffaf9b89d0b0800.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sec_country_157/f1d9e45042d919673ffaf9b89d0b0800.jpg" medium="image"/>
+</item>
+<item>
+<title>Coco Gauff practices with ex-ATP legend in Miami</title>
+<link>https://sports.yahoo.com/tennis/articles/coco-gauff-practices-ex-atp-025020420.html</link>
+<guid isPermaLink="false">59318421b2eb334d3a499b609b0b3e366f21b5108254963653de72e24987765c</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:50:20 +0000</pubDate>
+<description>Gauff posed with Gael Monfils for a photo after their practice session</description>
+<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/d88bc43ae2f86e67731460f98397ae79.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/d88bc43ae2f86e67731460f98397ae79.jpg" medium="image"/>
+</item>
+<item>
+<title>Benavidez vs. Cieslak Highlights, Streaming Updates TONIGHT!</title>
+<link>https://sports.yahoo.com/boxing/articles/benavidez-vs-cieslak-highlights-streaming-230000843.html</link>
+<guid isPermaLink="false">dd89b86afd3b061f86ff4e9f6f2c723837e1f04abf2ee8aa67392086ca5886cd</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:49:19 +0000</pubDate>
+<description>David Benavidez will make his much-anticipated return to the ring this Saturday (Dec. 5, 2026) as he is set to defend his WBA, WBC and WBO cruiserweight belts against interim WBC cruiserweight champion, Michal Cieslak, inside Desert Diamond Arena in Glendale, Arizona live on DAZN PPV in a title unification match. Benavidez has been dominating […]</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/8c06fd2d4f18e869969ff59db417d427.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/8c06fd2d4f18e869969ff59db417d427.jpg" medium="image"/>
+</item>
+<item>
+<title>UCLA’s Sammy Omosigho makes Big Ten Championship history with Josh Hoover strip sack TD</title>
+<link>https://sports.yahoo.com/college-football/articles/ucla-sammy-omosigho-makes-big-024834539.html</link>
+<guid isPermaLink="false">3b1de7421a3867ae1003b6c8d8bfbc1d1de23888385ac2b4acee76256fd515d2</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:48:34 +0000</pubDate>
+<description>UCLA football entered Lucas Oil Stadium facing a sea of red. And as a massive underdog against Curt Cignetti and Indiana . But Bruins linebacker Sammy Omosigho silenced the Indianapolis crowd quick. Plus delivered Big Ten Championship Game history in the process. Omosigho exploded through the left side of IU’s offensive line. Quarterback Josh […] The post UCLA’s Sammy Omosigho makes Big Ten Championship history with Josh Hoover strip sack TD appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/bb9058e053493670cce8c8658f5b63bc.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/bb9058e053493670cce8c8658f5b63bc.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Analysis: No. 21 BYU dominates Big Ten foe Northwestern in 34-point victory</title>
+<link>https://sports.yahoo.com/mens-college-basketball/articles/analysis-no-21-byu-dominates-024825466.html</link>
+<guid isPermaLink="false">6f3226dc54e59be2cf7fe6eb31130b99b31c602661f8377802568308ba7dbbb6</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:48:25 +0000</pubDate>
+<description>The Cougars hit 13 3-pointers and held the Wildcats to 37% shooting for their eighth win of the young season.</description>
+<enclosure url="https://media.zenfs.com/en/deseret_news_992/6a62df243c8e1fcadb55a6b41ac599e1.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/deseret_news_992/6a62df243c8e1fcadb55a6b41ac599e1.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Purdue soccer's record breaking season concludes at Wake Forest</title>
+<link>https://sports.yahoo.com/soccer/articles/purdue-soccers-record-breaking-season-024722031.html</link>
+<guid isPermaLink="false">b7d3513e583a541b9c1fbd36a90894f5f587563ff2491e035ee6d8107f72dd19</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:47:22 +0000</pubDate>
+<description>Purdue struck first in the Elite Eight against Wake Forest. But the Demon Deacons stormed back, ending the Boilers' record-breaking season.</description>
+<enclosure url="https://media.zenfs.com/en/journal-courier/c59b9c4047a21074cdce83b38a4bda7e.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/journal-courier/c59b9c4047a21074cdce83b38a4bda7e.jpg" medium="image"/>
+</item>
+<item>
+<title>Bengals elevate quarterback from practice squad to active roster</title>
+<link>https://sports.yahoo.com/nfl/articles/bengals-elevate-quarterback-practice-squad-024711332.html</link>
+<guid isPermaLink="false">73158a5fae564470f0ff8816f6cfb1755dd5ff257e777ee0e76284f31612ab9b</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:47:11 +0000</pubDate>
+<description>The Cincinnati Bengals elevated quarterback Sean Clifford from the practice squad to the active roster ahead of their NFL Week 13 game against the Browns in Cleveland.</description>
+<enclosure url="https://media.zenfs.com/en/cincinnati-com-the-enquirer/c300e81347582b07364eb1d594c45e90.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/cincinnati-com-the-enquirer/c300e81347582b07364eb1d594c45e90.jpg" medium="image"/>
+</item>
+<item>
+<title>ESPN mentions Will Stein as Michigan Football head coach candidate</title>
+<link>https://sports.yahoo.com/college-football/articles/espn-mentions-stein-michigan-football-024634930.html</link>
+<guid isPermaLink="false">ba7b3a90a2b30f520ba740ef429c9924a0d85278d7e224b78cf100250d0b38b4</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:46:34 +0000</pubDate>
+<description>Is Michigan set to make a run at Will Stein?</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/3e7438b9fab6a88aaf45ebcd4bc46158.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/3e7438b9fab6a88aaf45ebcd4bc46158.jpg" medium="image"/>
+</item>
+<item>
+<title>Kirby Smart announces Georgia ‘coming back’ for Peach Bowl after winning SEC</title>
+<link>https://sports.yahoo.com/college-football/articles/kirby-smart-announces-georgia-coming-024556945.html</link>
+<guid isPermaLink="false">85006312982adad005d617338b3936386b5b972884ec2c7643f067d2d23ffc4f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:45:56 +0000</pubDate>
+<description>Kirby Smart’s Georgia football team took care of business by beating Texas 34-17 in the SEC title game. The Bulldogs bested the Longhorns in what was essentially a home game at the Mercedes-Benz Stadium in Atlanta. That is also the venue for the Peach Bowl, which is among the College Football Playoff quarterfinal bowl sites. The top four seeds will […] The post Kirby Smart announces Georgia ‘coming back’ for Peach Bowl after winning SEC appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/6f5a69602d6ecc71f1b1c6956380f667.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/6f5a69602d6ecc71f1b1c6956380f667.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Tiger Woods sees Hero return as a ‘success.' Next he must answer 1 critical question</title>
+<link>https://sports.yahoo.com/golf/articles/tiger-woods-sees-hero-return-024458224.html</link>
+<guid isPermaLink="false">9bdfa7d463ccd3ca4a32ca24029d29065e82724e713a84d0d147aadd73410b01</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:44:58 +0000</pubDate>
+<description>Tiger Woods is in last place at the Hero World Challenge.</description>
+<enclosure url="https://media.zenfs.com/en/golf_articles_613/d7b3405dec746eefc8569bf8706dc3e9" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/golf_articles_613/d7b3405dec746eefc8569bf8706dc3e9" medium="image"/>
+</item>
+<item>
+<title>NFL Week 13 Monday Night Football Best Player Props—Seahawks Vs. Cowboys</title>
+<link>https://sports.yahoo.com/fantasy/articles/nfl-week-13-monday-night-024440281.html</link>
+<guid isPermaLink="false">2ba004eacf88c521274caa5429eff69ad3afc7b1cc0580f0420ccf1cc26ad24b</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:44:40 +0000</pubDate>
+<description>In a Monday Night Football contest filled with stud wideouts, find out which should lead the game in receiving. Additionally, a running back has an appealing under.</description>
+<enclosure url="https://media.zenfs.com/en/forbes_contributor_845/68d0442c1886413b8f5edda8b125b007.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/forbes_contributor_845/68d0442c1886413b8f5edda8b125b007.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Alabama Fans Rip Kalen DeBoer Over Confusing Statement Amid CFP Disappointment</title>
+<link>https://sports.yahoo.com/college-football/articles/alabama-fans-rip-kalen-deboer-024416656.html</link>
+<guid isPermaLink="false">33be18f71fb348faf80262c8adcf30f812f4903299ba9b3a715a221309aac857</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:44:16 +0000</pubDate>
+<description>Alabama Crimson Tide fans ripped head coach Kalen DeBoer over a confusing statement amid College Football Playoff disappointment. The post Alabama Fans Rip Kalen DeBoer Over Confusing Statement Amid CFP Disappointment appeared first on HEAVY.</description>
+<enclosure url="https://media.zenfs.com/en/heavy_214/df9551d86bae9646cbc3acc15a513ac7.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/heavy_214/df9551d86bae9646cbc3acc15a513ac7.jpg" medium="image"/>
+</item>
+<item>
+<title>“We Cannot Make Him Eli Manning”: Analyst Says Arch Manning Has Yet to Deliver Defining Moment Amid NFL Draft Buzz</title>
+<link>https://sports.yahoo.com/college-football/articles/cannot-him-eli-manning-analyst-024343158.html</link>
+<guid isPermaLink="false">8917cc98287d3ef2f498a80b148a469409d195b019749fd684fb9384b2289006</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:43:43 +0000</pubDate>
+<description>Arch Manning continues to attract significant attention ahead of the 2027 NFL draft and is still being projected as a potential top-10 pick. His arm strength, athleticism, and ability to make plays outside the pocket have made him an exciting quarterback prospect.</description>
+<enclosure url="https://media.zenfs.com/en/college_football_network_979/867b87fd2d885e015499b694e22d0d80.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/college_football_network_979/867b87fd2d885e015499b694e22d0d80.jpg" medium="image"/>
+</item>
+<item>
+<title>Canada beats Jamaica in Concacaf W Championship, its first regional title since 2010</title>
+<link>https://www.nytimes.com/athletic/7839408/2026/12/05/canada-wins-concacaf-w-championship-final-jamaica</link>
+<guid isPermaLink="false">b2de36461c071e609f4295c236d54522542aabfcf9e71a119659d4204ebb0709</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 02:20:18 +0000</pubDate>
+<description>DB Pridham, Olivia Smith and Evelyn Viens scored to give Canada its third title in eight appearances in the final.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05210657/EvelynViens-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05210657/EvelynViens-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>How Georgia knocked off Texas to win final SEC Championship Game</title>
 <link>https://www.nytimes.com/athletic/live-blogs/texas-vs-georgia-live-score-updates-sec-championship-game-result/cLRJR4LardmF</link>
 <guid isPermaLink="false">f3f320df3ad1bc28493f7145c958eea15cb95548418afb25f706c50c1829dca5</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:54:56 +0000</pubDate>
-<description>Follow our live coverage of today's SEC Championship Game after Wake Forest won the ACC crown.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/cLRJR4LardmF_aZflho4n6Ddv_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/cLRJR4LardmF_aZflho4n6Ddv_1440x960.jpg" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 02:10:38 +0000</pubDate>
+<description>Georgia built a big lead and pulled away after a Texas rally to win the SEC title in Atlanta.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/cLRJR4LardmF_gWXEm0CRSMZv_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/cLRJR4LardmF_gWXEm0CRSMZv_1440x960.jpg" medium="image"/>
 </item>
 <item>
-<title>Texas vs. Georgia: Live updates, score for SEC Championship</title>
-<link>https://sports.yahoo.com/college-football/articles/texas-vs-georgia-live-updates-202348967.html</link>
-<guid isPermaLink="false">4b913320b1d8fcdf53ebb74bd2c9a49608b622205990ac30ca247ab1397dd237</guid>
-<source>Yahoo Sports</source>
+<title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
+<link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026</link>
+<guid isPermaLink="false">9ec918abf928083ec13dd584abdff1f7545ce420ea922854c8bdd209b81f1cde</guid>
+<source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:52:54 +0000</pubDate>
-<description>The third of four Power Four conference championship games gets underway on Saturday afternoon in Atlanta, as Texas and Georgia battle for the SEC title. The two teams did not meet in the regular season, so this is their first matchup this year. Georgia ended the regular season on a five-game winning streak after a […]</description>
-<enclosure url="https://media.zenfs.com/en/on3_football_473/964547d0f61a8d90f1a416e675290351.png_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/on3_football_473/964547d0f61a8d90f1a416e675290351.png_up.jpg" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 02:00:10 +0000</pubDate>
+<description></description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/08/25174814/CFB_PlayoffProj_BracketPromo.jpg" medium="image"/>
+</item>
+<item>
+<title>Brad Marchand tries to 'stir the pot' by invading Canadiens' midgame huddle</title>
+<link>https://www.nytimes.com/athletic/7839406/2026/12/05/brad-marchand-canadiens-panthers-huddle</link>
+<guid isPermaLink="false">8cbf8b37602dd842d7e5e4f6dd92d4eb6aeb5859be7d0569483a06756f7c0b6b</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:58:45 +0000</pubDate>
+<description>Marchand was up to his typical antics Saturday, poking his head into a huddle of Canadiens players before a faceoff and refusing to leave.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05204745/GettyImages-2307850441-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05204745/GettyImages-2307850441-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Furious Penguins cry foul about officiating after 7-4 loss to Devils</title>
+<link>https://www.nytimes.com/athletic/7837228/2026/12/05/penguins-furious-officiating-new-jersey-devils</link>
+<guid isPermaLink="false">8cce17614c16cc278bc153b779df13a9be4853a1ada1b77d7ae7de5b66b87c3a</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:51:32 +0000</pubDate>
+<description>Penguins players fumed about the officiating, which was conspicuous by its presence in a loss to the Devils.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05192957/GettyImages-2307858742-scaled-e1796520354107.jpeg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05192957/GettyImages-2307858742-scaled-e1796520354107.jpeg" medium="image"/>
+</item>
+<item>
+<title>USWNT salvages third-place finish in Concacaf, but roster still longs for its veterans</title>
+<link>https://www.nytimes.com/athletic/7839266/2026/12/05/uswnt-mexico-concacaf-third-place-experience</link>
+<guid isPermaLink="false">0f6fac5a0930895bc262e4701d79e6adcdf1cb35b025638ad667336b3c627d7b</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:39:23 +0000</pubDate>
+<description>The USWNT’s 3-1 win over Mexico proved experience still matters. But their availability for the World Cup isn't a guarentee.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05195219/GettyImages-2308446726-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05195219/GettyImages-2308446726-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Arber Xhekaj on Matthew Tkachuk going after Lane Hutson: ‘Everyone knows what he’s trying to do’</title>
+<link>https://www.nytimes.com/athletic/7839380/2026/12/05/matthew-tkachuk-lane-hutson-arber-xhekaj-canadiens</link>
+<guid isPermaLink="false">23628a7d34249bc2ea46af56d60613988bd4aaef60e97bdaff387df4ab6b1bb9</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:24:48 +0000</pubDate>
+<description>Tkachuk tied himself up with Hutson, who is five inches shorter and 40 pounds lighter than him, at the end of the second period.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05201140/GettyImages-2307847856-scaled-e1796519517847.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05201140/GettyImages-2307847856-scaled-e1796519517847.jpg" medium="image"/>
+</item>
+<item>
+<title>College Football Playoff takeaways: As Georgia clinches No. 1, will Texas still get a bye?</title>
+<link>https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways</link>
+<guid isPermaLink="false">bd730dbbf5ef63c78c5f1e8711020fe21fd33c4952a3d0cb5427a54a46cda1ce</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:10:34 +0000</pubDate>
+<description>As confetti falls and trophies are hoisted around the country this weekend, we're tracking what every result means for the CFP.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05200728/GettyImages-2308458737-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05200728/GettyImages-2308458737-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>How an early impatient moment taught the Canadiens a vital lesson in a critical win</title>
+<link>https://www.nytimes.com/athletic/7839300/2026/12/05/canadiens-panthers-nhl-win-losing-streak</link>
+<guid isPermaLink="false">88f37f74f3f17faa96ee47be69ac0bb871b735bb1ea286834954fc9b8bfc7524</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 01:05:43 +0000</pubDate>
+<description>The Canadiens' losing streak came to an end against the Panthers thanks to their ability to overcome a mental battle with themselves.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05200240/2026-12-05T204111Z_900960947_MT1USATODAY30518520_RTRMADP_3_NHL-FLORIDA-PANTHERS-AT-MONTREAL-CANADIENS-scaled-e1796518973271.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05200240/2026-12-05T204111Z_900960947_MT1USATODAY30518520_RTRMADP_3_NHL-FLORIDA-PANTHERS-AT-MONTREAL-CANADIENS-scaled-e1796518973271.jpg" medium="image"/>
+</item>
+<item>
+<title>The SEC Championship Game is ending, but Georgia win over Texas still felt as big as ever</title>
+<link>https://www.nytimes.com/athletic/7839242/2026/12/05/georgia-texas-sec-championship-score-stockton-manning</link>
+<guid isPermaLink="false">d65c7652e730b8e5e5e0468be26008f7b8cd74d8dcc70a32a6a87c6f7b4fb1d0</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:54:37 +0000</pubDate>
+<description>No. 1 Georgia beat No. 3 Texas 34-17 in the 35th and final SEC title game to lock up the No. 1 seed in the College Football Playoff.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05211740/GettyImages-2308470553-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05211740/GettyImages-2308470553-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith</title>
+<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
+<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:50:01 +0000</pubDate>
+<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_Ob8F6CWhELGg_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_Ob8F6CWhELGg_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>Brock Purdy rejoins 49ers in New York area after birth of second child, to start vs. Giants</title>
+<link>https://www.nytimes.com/athletic/7839289/2026/12/05/brock-purdy-49ers-quarterback-start-giants-week-13</link>
+<guid isPermaLink="false">c44a32db1c6c53fcf76a3df91bcb86ef58599edf57017017a6d90845ebf43e8e</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:44:30 +0000</pubDate>
+<description>The fifth-year QB initially missed San Francisco's last game, a win over the Seahawks, with an ankle injury.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05192434/GettyImages-2306414993-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05192434/GettyImages-2306414993-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Capitals coach Spencer Carbery ejected for sending players to fist bump Tom Wilson</title>
+<link>https://www.nytimes.com/athletic/7839110/2026/12/05/capitals-spencer-carbery-ejected-delay-of-game-penalty-box</link>
+<guid isPermaLink="false">8006fb37f1cc56bbbead10fe3212a7b57ada0b443392a1c38a2e81cac3cb16c7</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:38:10 +0000</pubDate>
+<description>The NHL sent a memo to teams Friday warning that players leaving the bench to congratulate a teammate would result in discipline.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05174225/GettyImages-2307535044-scaled-e1796510593336.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05174225/GettyImages-2307535044-scaled-e1796510593336.jpg" medium="image"/>
+</item>
+<item>
+<title>Valeri Nichushkin's 2 goals lead resurgent Blue Jackets to rare win in Nashville</title>
+<link>https://www.nytimes.com/athletic/7839113/2026/12/05/blue-jackets-valeri-nichushkin-road-win-nashville</link>
+<guid isPermaLink="false">2df3ae096fa9a5958cedc9d5653df496f98b93f9f105fa1106399c0b9eeae26d</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:31:33 +0000</pubDate>
+<description>Columbus has won three straight on the road and has a chance to finish a four-game trip unbeaten for the first time in franchise history.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05182753/2026-12-05T192537Z_376723713_MT1USATODAY30518481_RTRMADP_3_NHL-COLUMBUS-BLUE-JACKETS-AT-NASHVILLE-PREDATORS-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05182753/2026-12-05T192537Z_376723713_MT1USATODAY30518481_RTRMADP_3_NHL-COLUMBUS-BLUE-JACKETS-AT-NASHVILLE-PREDATORS-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump to face world champion and new No 1 Wu in Sunday's UK final</title>
+<link>https://www.skysports.com/snooker/news/12040/13620324/uk-championship-snooker-semi-finals-judd-trump-into-sixth-final-will-play-world-champion-and-new-no-1-wu-yize</link>
+<guid isPermaLink="false">516b866449eb4d4786bd0c0b69b0713da2db379ca9578ce0f1d963f500d6af75</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:30:00 +0000</pubDate>
+<description>Judd Trump is into his third straight UK Championship final and a sixth in total with the two-time winner to meet reigning world champion and new world No 1 Wu Yize in Sunday's showpiece.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-judd-trump-uk-championship-snooker_7423520.jpg?20261203160216" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-judd-trump-uk-championship-snooker_7423520.jpg?20261203160216" medium="image"/>
+</item>
+<item>
+<title>'Hockey Night in Canada' unveils Shania Twain's 'Man! I Feel Like A Woman!' as new theme song</title>
+<link>https://www.nytimes.com/athletic/7837351/2026/12/05/shania-twain-hockey-night-in-canada</link>
+<guid isPermaLink="false">36d85096aa633652f1280072eadb354d2ad559d571e6aff8c26df6640602371f</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sun, 06 Dec 2026 00:12:44 +0000</pubDate>
+<description>Twain, 61, originally released "Man! I Feel Like A Woman!" in March 1999, earning a Grammy win for Best Female Country Vocal Performance.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05191049/GettyImages-2157909976-scaled-e1796515867145.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05191049/GettyImages-2157909976-scaled-e1796515867145.jpg" medium="image"/>
+</item>
+<item>
+<title>USWNT outlasts Mexico to win third-place match at Concacaf W Championship: Live updates and reaction</title>
+<link>https://www.nytimes.com/athletic/live-blogs/uswnt-vs-mexico-live-updates-concacaf-w-championship-score-result/OeUBtLbsxfpH</link>
+<guid isPermaLink="false">fe933efc35836cad0682ce13349b245053f3606dcc68c2700da4a408b0b4cec9</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 23:10:12 +0000</pubDate>
+<description>Evelyn Shores and Ashley Sanchez's second-half goals guide U.S. to 3-1 victory over Mexico.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/OeUBtLbsxfpH_FcuxOgJBWDjD_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/OeUBtLbsxfpH_FcuxOgJBWDjD_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>Man City latest: Maresca baffled by worrying error statistic after Brentford draw</title>
+<link>https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">58133132ec95abc0b7580c10b8c4e320b6249532c49a7ae7de3d420927f49d96</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:50:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453" medium="image"/>
+</item>
+<item>
+<title>Euro latest: Gordon scores and Raphinha brings up 100th Barcelona goal in win</title>
+<link>https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more</link>
+<guid isPermaLink="false">31350a58d84fb7c1676c20c52d8fe638f23855a04f2f47c078bdbafe56792743</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:35:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-anthony-gordon-rodrigo_7425731.jpg?20261205222817" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-anthony-gordon-rodrigo_7425731.jpg?20261205222817" medium="image"/>
+</item>
+<item>
+<title>Why Bruins’ Fraser Minten is the best option to replace Elias Lindholm</title>
+<link>https://www.nytimes.com/athletic/7839103/2026/12/05/bruins-fraser-minten-elias-lindholm</link>
+<guid isPermaLink="false">e3ca10730f1c90550f64c581fed26061e29dbd0803ab5baaf62c69b340babd8c</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:34:44 +0000</pubDate>
+<description>Boston is not the same team without Elias Lindholm, but Minten could go a long way in giving the Bruins a Plan B.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05172753/2026-12-05T184156Z_951718030_MT1USATODAY30518603_RTRMADP_3_NHL-DETROIT-RED-WINGS-AT-BOSTON-BRUINS-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05172753/2026-12-05T184156Z_951718030_MT1USATODAY30518603_RTRMADP_3_NHL-DETROIT-RED-WINGS-AT-BOSTON-BRUINS-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Lawrie's superb comeback in vain as teenager knocked out in Lakeside semis</title>
+<link>https://www.skysports.com/darts/news/12040/13620607/mitchell-lawrie-16-knocked-out-of-wdf-world-darts-championship-in-semi-finals-as-superb-comeback-in-vain</link>
+<guid isPermaLink="false">dc2dfe0ac961a51f6407cb64a638d30cb5b1c77ba6785844e00dc0e376e14057</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
+<description>Teenage top seed Mitchell Lawrie's stunning comeback was in vain as he suffered a semi-final defeat at the WDF World Darts Championship.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-mitchell-lawrie-darts_7425683.jpg?20261205214357" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-mitchell-lawrie-darts_7425683.jpg?20261205214357" medium="image"/>
+</item>
+<item>
+<title>Wake Forest not fooled by Miami's questionable fake field goal: 'Why would you try it?'</title>
+<link>https://www.nytimes.com/athletic/7838997/2026/12/05/wake-forest-miami-fake-field-goal-attempt-acc-championship</link>
+<guid isPermaLink="false">a3f50366c5402496a6ffc8fee399c2bb0d1bff43caef4f366c535c860badb2d7</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:16:22 +0000</pubDate>
+<description>It was another questionable decision by coach Mario Cristobal, who has made a few memorable bad ones in recent history.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05160804/GettyImages-2308443461-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05160804/GettyImages-2308443461-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Thiago taps in LATE equaliser against Man City</title>
+<link>https://www.skysports.com/watch/video/13620619/brentford-1-1-manchester-city-premier-league-highlights</link>
+<guid isPermaLink="false">9b821705c4b54e6147d2325a9a2568d583f067a0c8c6afbe3fd1b9f82415d04e</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:13:00 +0000</pubDate>
+<description>FREE TO WATCH: Highlights from Brentford’s match against Manchester City in the Premier League.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-brentford-city_7425718.jpg?20261205221518" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-brentford-city_7425718.jpg?20261205221518" medium="image"/>
+</item>
+<item>
+<title>Dejounte Murray says talk of his Pelicans departure hurt him, but 'it's this business'</title>
+<link>https://www.nytimes.com/athletic/7838970/2026/12/05/dejounte-murray-new-orleans-pelicans-phoenix-suns-rumors</link>
+<guid isPermaLink="false">603b1cde684abf12a12d059ad9df634410c8c1f91f69a5ac85db2096ea22979a</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:11:10 +0000</pubDate>
+<description>Suns GM Brian Gregory sees Murray's defense and playmaking as key additions for the team.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05162535/2026-10-24T001443Z_1085028873_MT1USATODAY30166030_RTRMADP_3_NBA-NEW-ORLEANS-PELICANS-AT-UTAH-JAZZ-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05162535/2026-10-24T001443Z_1085028873_MT1USATODAY30166030_RTRMADP_3_NBA-NEW-ORLEANS-PELICANS-AT-UTAH-JAZZ-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Kansas' Bill Self undergoes heart procedure, won't coach vs. Missouri</title>
+<link>https://www.nytimes.com/athletic/7839023/2026/12/05/bill-self-heart-procedure-kansas-mens-basketball</link>
+<guid isPermaLink="false">64bb1121f37555638bbdc4a852cb45ec93a47ddf42b4f588d9d635705fa410fe</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:09:03 +0000</pubDate>
+<description>Doctors evaluated Self on Friday after he said he wasn’t feeling well after practice. Assistant Jacque Vaughn will coach on Sunday.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05162642/BillSelfheart-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05162642/BillSelfheart-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Man City denied late on at Brentford: Could defensive errors derail their title hopes?</title>
+<link>https://www.nytimes.com/athletic/7836782/2026/12/05/brentford-manchester-result-analysis</link>
+<guid isPermaLink="false">c27675914ccd251ba1d5d7537893b12516bd50b30442cd17ef1043462bfc8490</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:08:02 +0000</pubDate>
+<description>Sam Lee and Liam Tharme analyse the main talking points from Manchester City's draw at Brentford</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05165244/GettyImages-2308449761-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05165244/GettyImages-2308449761-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Brentford hit back again as Man City miss chance to cut Arsenal's lead to one point</title>
+<link>https://www.skysports.com/football/brentford-vs-manchester-city/report/559576</link>
+<guid isPermaLink="false">3e2d4fdbc183037e295c8f068adac511e0604d152ea685ffb958466689daa0c8</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 22:00:00 +0000</pubDate>
+<description>Man City missed the chance to cut Arsenal's lead at the top of the Premier League to a single point as Brentford hit back late on to earn a 1-1 draw.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-brentford-igor-thiago_7425700.jpg?20261205215445" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-brentford-igor-thiago_7425700.jpg?20261205215445" medium="image"/>
+</item>
+<item>
+<title>LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!</title>
+<link>https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city</link>
+<guid isPermaLink="false">c9af5e23ab6c9bbb3ed76b93ba61bd5f2269a355db6a24589be21032c73189d2</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 05 Dec 2026 21:58:00 +0000</pubDate>
+<description>Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-goal-pl_7425705.jpg?20261205215806" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-goal-pl_7425705.jpg?20261205215806" medium="image"/>
 </item>
 <item>
 <title>How unlikely is Wake Forest’s ACC championship? Miami outspent the Deacs by about $30 million</title>
@@ -46,160 +662,6 @@
 <description>“Do you know how hard this is to do at Wake Forest?” Jake Dickert asked after the game. Here's an idea.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05164349/GettyImages-2308441871.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05164349/GettyImages-2308441871.jpg" medium="image"/>
-</item>
-<item>
-<title>Wake Forest makes history in ACC Championship win over Miami</title>
-<link>https://sports.yahoo.com/college-football/articles/wake-forest-makes-history-acc-214518724.html</link>
-<guid isPermaLink="false">c0529b93e082999582bd9c997e69c6f44aec702375c373928ff36da164727c52</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:45:18 +0000</pubDate>
-<description>Wake Forest made some awesome history on Saturday.</description>
-<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/fcd7c75da0768d1b73c8b412cb1dbb88.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/fcd7c75da0768d1b73c8b412cb1dbb88.jpg" medium="image"/>
-</item>
-<item>
-<title>NBA Cup live updates: Latest from Celtics vs. Pistons and Grizzlies vs. Trail Blazers quarterfinals today</title>
-<link>https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-celtics-pistons-grizzlies-trail-blazers/vkXy14fKWcLP</link>
-<guid isPermaLink="false">820f86b64a4c5ab68aa7dc0e2e152076772ce16bcbc1de9058543a21ca98eb99</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:45:15 +0000</pubDate>
-<description>Follow live coverage as the NBA Cup quarterfinals conclude with an intriguing doubleheader.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_WApcUAjd6JpI_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_WApcUAjd6JpI_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>Boosie claims 76ers star LeBron James told him how many years he has left in NBA</title>
-<link>https://sports.yahoo.com/nba/articles/boosie-claims-76ers-star-lebron-214157172.html</link>
-<guid isPermaLink="false">34802f5d58d5e11cd41c866ab3dbe80c722be0aaa78d44c1df522e6d207424de</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:41:57 +0000</pubDate>
-<description>Following the Philadelphia 76ers’ 107-98 NBA Cup quarterfinals loss to the Atlanta Hawks on Friday night, rapper Boosie Badazz claimed that star forward LeBron James personally told him he intends to play three more years in the NBA. Boosie shared details of his alleged conversation with the 41-year-old forward in a video posted to Instagram. “This […] The post Boosie claims 76ers star LeBron James told him how many years he has left in NBA appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/59033a89871ce9a00b9144bc15d3cfed.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/59033a89871ce9a00b9144bc15d3cfed.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>The 3 big takeaways from the Blazers' absurd win over the Jazz</title>
-<link>https://sports.yahoo.com/nba/articles/3-big-takeaways-blazers-absurd-060023574.html</link>
-<guid isPermaLink="false">3f72022228a14a8ba213994726a8a73df8b48680ed15b873a93a458a9793a87a</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:40:53 +0000</pubDate>
-<description>The Blazers improved to 4-1 on their eight-game homestand, beating the Utah Jazz 118-109 in Portland.</description>
-<enclosure url="https://media.zenfs.com/en/oregonlive_com_articles_764/fc18aff72a2d82703aee0af49fd1c750.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/oregonlive_com_articles_764/fc18aff72a2d82703aee0af49fd1c750.jpg" medium="image"/>
-</item>
-<item>
-<title>Miami coach Mario Cristobal explains decision to try failed fake field goal late in ACC championship loss to Wake Forest</title>
-<link>https://sports.yahoo.com/college-football/article/miami-coach-mario-cristobal-explains-decision-to-try-failed-fake-field-goal-late-in-acc-championship-loss-to-wake-forest-214043781.html</link>
-<guid isPermaLink="false">6524e7b347e1baf67ef80b09f35ec585710e28841e7b51793c7e662ddbc15d89</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:40:43 +0000</pubDate>
-<description>Miami had two opportunities to kick a field goal inside the final six minutes and didn't attempt a kick on either one.</description>
-<enclosure url="https://d29szjachogqwa.cloudfront.net/images/user-uploaded/vs-skycast-7wakeforestvs6miamichampionship12526-streamthegamelive-watchespn-0-46_6446.jpg" type="image/jpeg"/>
-<media:content url="https://d29szjachogqwa.cloudfront.net/images/user-uploaded/vs-skycast-7wakeforestvs6miamichampionship12526-streamthegamelive-watchespn-0-46_6446.jpg" medium="image"/>
-</item>
-<item>
-<title>Two former Bergen Catholic stars ejected and suspended after massive Friday night fight</title>
-<link>https://sports.yahoo.com/mens-college-basketball/articles/two-former-bergen-catholic-stars-144446570.html</link>
-<guid isPermaLink="false">b0de014b8c3da2d16145a253f3e7de6ea15d0f9d178c179f5d7a929576222ce2</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:40:12 +0000</pubDate>
-<description>Jaden Brown, Declan Wucherpfennig were both suspened for roles in college basketball brawl</description>
-<enclosure url="https://media.zenfs.com/en/nj_com_articles_950/669f9e68e26aaea80fe4ea9be9db0489.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/nj_com_articles_950/669f9e68e26aaea80fe4ea9be9db0489.jpg" medium="image"/>
-</item>
-<item>
-<title>Hannover-Hertha six-goal thriller ends with goalkeeper goal</title>
-<link>https://sports.yahoo.com/soccer/articles/hannover-hertha-six-goal-thriller-213900206.html</link>
-<guid isPermaLink="false">68b7a83acf5641f8a927bd9ed722d22435f297c12dd84402fb7967fea8afabd4</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:39:00 +0000</pubDate>
-<description>Undefeated league leaders Hertha BSC (12-1-0, 1st) made a trip to Niedersachsen to take on eighth-place Hannover 96 (5-3-5, 8th) in the Saturday primetime match for the fourteenth week of the 2026/27 ...</description>
-<enclosure url="https://media.zenfs.com/en/bulinews_articles_290/01e1ee4ec7847bb089a5ec2ce9afc0bf.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/bulinews_articles_290/01e1ee4ec7847bb089a5ec2ce9afc0bf.jpg" medium="image"/>
-</item>
-<item>
-<title>Detroit Lions lose another LB to injured reserve</title>
-<link>https://sports.yahoo.com/nfl/articles/detroit-lions-lose-another-lb-213856286.html</link>
-<guid isPermaLink="false">6c1a0f1e4d0c72ef6a3c1857e9968cc6eeb01a3574e2019d7338cae28e89db8a</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
-<description>Detroit Lions linebacker Malcolm Rodriguez will miss at least the next four games with an ankle injury.</description>
-<enclosure url="https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/6a88411b72ec58afcdbabc002e72d17b.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/6a88411b72ec58afcdbabc002e72d17b.jpg" medium="image"/>
-</item>
-<item>
-<title>Toledo Rockets Past Buffalo To Win Final MAC Football Championship</title>
-<link>https://sports.yahoo.com/college-football/articles/toledo-rockets-past-buffalo-win-213833816.html</link>
-<guid isPermaLink="false">1141c4b9f450a22ccd12df4152fa53c487b58cb1c745fbcf690da5205624641b</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:38:33 +0000</pubDate>
-<description>The final MAC Football Championship Game was as exciting as the rest of the matchups this weekend. In the end, Toledo prevailed despite a disastrous third.</description>
-<enclosure url="https://media.zenfs.com/en/last_word_on_sports_293/08fc9317d93c7315c2e5bc631e7a71b6.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/last_word_on_sports_293/08fc9317d93c7315c2e5bc631e7a71b6.jpg" medium="image"/>
-</item>
-<item>
-<title>How Hansi Flick reacted to Gavi&amp;#8217;s Barcelona goal vs Celta Vigo</title>
-<link>https://sports.yahoo.com/soccer/articles/hansi-flick-reacted-gavi-barcelona-213800122.html</link>
-<guid isPermaLink="false">b3492881fd46356c5b4cccac351fab23cd252c8c094b75164efa1efc6f13b186</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:38:00 +0000</pubDate>
-<description>Footage of the reaction of Barcelona head coach Hansi Flick to midfield star Gavi finding the net on Saturday night has come to the fore online.And it should come as little surprise to hear of the Ger...</description>
-<enclosure url="https://media.zenfs.com/en/get_spanish_football_news_articles_403/7c45bc3ac60e35e5f02b0f43bb9260bf.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/get_spanish_football_news_articles_403/7c45bc3ac60e35e5f02b0f43bb9260bf.jpg" medium="image"/>
-</item>
-<item>
-<title>Serie A | Napoli 0-1 Lecce: McTominay pays the penalty in surprising defeat</title>
-<link>https://sports.yahoo.com/soccer/articles/serie-napoli-0-1-lecce-213700159.html</link>
-<guid isPermaLink="false">0406f44f0a0c90748843a285986e79232f517c64c39df5e07da32a4217df880f</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:37:00 +0000</pubDate>
-<description>Napoli’s season goes from bad to worse with a shock home defeat to Lecce, as Scott McTominay saw his penalty saved and Willem Geubbels scored moments later with a deflected strike.Giovanni Di Lorenz...</description>
-<enclosure url="https://media.zenfs.com/en/football_italia_articles_132/7ce3509986b2888d3e235a494dead06e.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/football_italia_articles_132/7ce3509986b2888d3e235a494dead06e.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Hamilton The Hypocrite’: Elon Musk Fires Back At Lewis Hamilton Over Explosive Wealth Comments</title>
-<link>https://sports.yahoo.com/f1/articles/hamilton-hypocrite-elon-musk-fires-213500513.html</link>
-<guid isPermaLink="false">7068cd92f8790ff4667bcc4bacc1803870b24311ec6c2576f5e1f9ce76c90e8d</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:35:00 +0000</pubDate>
-<description>Elon Musk has taken a swipe at Lewis Hamilton after the Formula 1 champion criticized the world’s richest people over […]</description>
-<enclosure url="https://media.zenfs.com/en/theblast_73/3ecdb07f3940d63a31105bf65a333846.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/theblast_73/3ecdb07f3940d63a31105bf65a333846.jpg" medium="image"/>
-</item>
-<item>
-<title>Tiger Woods explains what has ‘pleasantly surprised’ him about his golf at the Hero World Challenge</title>
-<link>https://sports.yahoo.com/golf/articles/tiger-woods-explains-pleasantly-surprised-213313463.html</link>
-<guid isPermaLink="false">d4b6939547cd2ec8b534a78b633b542f7e967b6c1032ef165897fb2fda1dcd91</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:33:13 +0000</pubDate>
-<description>Tiger Woods posted his lowest score of the week at the Hero on Saturday as he carded a respectable 73. Woods has struggled this week at Albany, posting rounds of 77 and 75 before he showed some improvements on day three.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/224e8a47afa0914791aa57ccf0e93ee2.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/224e8a47afa0914791aa57ccf0e93ee2.jpg" medium="image"/>
-</item>
-<item>
-<title>The Perfect Landing Spot”: Colin Cowherd Links Arch Manning to $9,000,000,000 Worth AFC Franchise Amid NFL Draft Buzz</title>
-<link>https://sports.yahoo.com/college-football/articles/perfect-landing-spot-colin-cowherd-213028899.html</link>
-<guid isPermaLink="false">e15ef5bd4f978e60a3c6be310dace5e03848c45491090d4ca7854969106369d5</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 21:30:28 +0000</pubDate>
-<description>Arch Manning and the Texas Longhorns are set to take on the Georgia Bulldogs in the SEC championship game on Saturday. The season has been a rollercoaster for the Texas quarterback, starting full of hope with Manning among the favorites to win the Heisman Trophy.</description>
-<enclosure url="https://media.zenfs.com/en/college_football_network_979/17a1198208a16ae31491ec39161abdc5.png" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/college_football_network_979/17a1198208a16ae31491ec39161abdc5.png" medium="image"/>
 </item>
 <item>
 <title>Man Utd latest: Poch's remarkable exchange with protesters at Carrington</title>
@@ -246,13 +708,13 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154008/2026-11-10T014411Z_1174526851_MT1USATODAY30324170_RTRMADP_3_NBA-NEW-ORLEANS-PELICANS-AT-GOLDEN-STATE-WARRIORS-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>NFL fines Saints, Tyler Shough, coaches $550K for delaying game after QB injured shoulder: Sources</title>
+<title>NFL fines Saints, Tyler Shough, coaches $550K for delaying game after QB injures shoulder: Sources</title>
 <link>https://www.nytimes.com/athletic/7838873/2026/12/05/nfl-fines-saints-tyler-shough-delaying-game</link>
 <guid isPermaLink="false">b42dac2d73501e04428c37ef06f9fceea6255e335764d28f24b8e71e32bbc2a4</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 21:05:56 +0000</pubDate>
-<description>The Saints were fined $350,000, head coach Kellen Moore $100,000, offensive coordinator Doug Nussmeier $50,000 and Shough $50,000.</description>
+<description>The Saints were fined $350,000, coach Kellen Moore $100,000, offensive coordinator Doug Nussmeier $50,000 and Shough $50,000.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154717/2026-12-04T023922Z_228773965_MT1USATODAY30505436_RTRMADP_3_NEW-ORLEANS-SAINTS-QUARTERBACK-TYLER-SHOUGH-6-THROWS-A-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154717/2026-12-04T023922Z_228773965_MT1USATODAY30505436_RTRMADP_3_NEW-ORLEANS-SAINTS-QUARTERBACK-TYLER-SHOUGH-6-THROWS-A-scaled.jpg" medium="image"/>
 </item>
@@ -307,7 +769,7 @@
 <source>Sky Sports Football</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:45:00 +0000</pubDate>
-<description>Tiger Woods rallied from a poor start to his third round at the Hero World Challenge with an encouraging finish as he shot a one-over 73 to remain at the foot of the field in his first event in two years.</description>
+<description>Tiger Woods rallied from a poor start to his third round at the Hero World Challenge with an encouraging finish as he shot a one-over 73 in The Bahamas to remain at the foot of the field in his first event in over two years.</description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero-world-challenge_7425551.jpg?20261205193342" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero-world-challenge_7425551.jpg?20261205193342" medium="image"/>
 </item>
@@ -321,17 +783,6 @@
 <description>Find out how to watch the Utah Mammoth play the Los Angeles Kings, with time, TV channel and streaming information.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154445/vqTpS3a.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154445/vqTpS3a.jpg" medium="image"/>
-</item>
-<item>
-<title>College Football Playoff takeaways: Utah clinches a bye, Wake Forest pushes for one</title>
-<link>https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways</link>
-<guid isPermaLink="false">bd730dbbf5ef63c78c5f1e8711020fe21fd33c4952a3d0cb5427a54a46cda1ce</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 20:40:34 +0000</pubDate>
-<description>As confetti falls and trophies are hoisted around the country this weekend, we're tracking what every result means for the CFP.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154016/GettyImages-2308441265-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05154016/GettyImages-2308441265-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>Mauricio Pochettino missed the passion of English football. Regrets? He will be relishing this</title>
@@ -384,18 +835,18 @@
 <source>The Athletic Sports</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:25:40 +0000</pubDate>
-<description>Seattle drafted Price with the No. 32 pick of the 2026 NFL Draft, hoping he could offset the loss of Super Bowl MVP Kenneth Walker.</description>
+<description>Seattle drafted Price with the No. 32 pick of the 2026 NFL Draft, hoping he could offset the loss of Super Bowl MVP Kenneth Walker III.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05151748/GettyImages-2307426028-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05151748/GettyImages-2307426028-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Wake Forest proves it belongs, clinches Playoff spot with ACC title win over Miami</title>
+<title>Wake Forest, 'Built in the Dark,' shining a light on the best story in college football</title>
 <link>https://www.nytimes.com/athletic/7838725/2026/12/05/wake-forest-miami-acc-championship-game-lopez-mensah</link>
 <guid isPermaLink="false">eece6146e39cf1da29a933e722ee80d527a121da4669a54d6df20cddefdd4c1b</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:23:10 +0000</pubDate>
-<description>The Deacons will be heading to the College Football Playoff game for the first time in school history.</description>
+<description>There’s no hiding what Dickert has built in Winston-Salem anymore. For the first time in 20 years, Wake Forest is the ACC’s champion.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05145830/2026-12-05T180906Z_1515270170_MT1USATODAY30517191_RTRMADP_3_NCAA-FOOTBALL-ACC-CHAMPIONSHIP-WAKE-FOREST-AT-MIAMI-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05145830/2026-12-05T180906Z_1515270170_MT1USATODAY30517191_RTRMADP_3_NCAA-FOOTBALL-ACC-CHAMPIONSHIP-WAKE-FOREST-AT-MIAMI-scaled.jpg" medium="image"/>
 </item>
@@ -428,7 +879,7 @@
 <source>Sky Sports Football</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:10:00 +0000</pubDate>
-<description>England have secured their place at World Cup 2027. With just over 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?</description>
+<description>England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition?</description>
 <enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-sarina-wiegman-england-women_7425598.jpg?20261205200852" type="image/jpeg"/>
 <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-sarina-wiegman-england-women_7425598.jpg?20261205200852" medium="image"/>
 </item>
@@ -439,7 +890,7 @@
 <source>Sky Sports Football</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:07:00 +0000</pubDate>
-<description>Mauricio Pochettino has said it's his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.</description>
+<description>Mauricio Pochettino said it is his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.</description>
 <enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261205211456" type="image/jpeg"/>
 <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261205211456" medium="image"/>
 </item>
@@ -451,8 +902,8 @@
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 20:04:35 +0000</pubDate>
 <description>Find out how to watch the Memphis Grizzlies play the Portland Trail Blazers, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05150434/G0i2t2t.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05150434/G0i2t2t.jpg" medium="image"/>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05210448/lcdBDDA.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05210448/lcdBDDA.jpg" medium="image"/>
 </item>
 <item>
 <title>Ireland seal 2027 Women's World Cup spot</title>
@@ -486,17 +937,6 @@
 <description>Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.</description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-josh-mcpake_7425546.jpg?20261205192522" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-josh-mcpake_7425546.jpg?20261205192522" medium="image"/>
-</item>
-<item>
-<title>Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith</title>
-<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
-<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 19:57:40 +0000</pubDate>
-<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_Ob8F6CWhELGg_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_Ob8F6CWhELGg_1440x960.jpg" medium="image"/>
 </item>
 <item>
 <title>Coventry latest: Lampard felt Man Utd game would be called off at one stage</title>
@@ -554,17 +994,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05134523/gTT66aC.jpg" medium="image"/>
 </item>
 <item>
-<title>Man Utd claim first PL win since August after dramatic delays</title>
-<link>https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights</link>
-<guid isPermaLink="false">74efcb03a58e42b93893562951c182d431cf265b0c6c2c326fbd5c677ecfd494</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 18:45:00 +0000</pubDate>
-<description>FREE TO WATCH: Highlights from Manchester United’s match against Coventry in the Premier League.</description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-man-u-cov_7425494.jpg?20261205183352" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-man-u-cov_7425494.jpg?20261205183352" medium="image"/>
-</item>
-<item>
 <title>Ryan Richter named Philadelphia Union's permanent coach after interim success: Sources</title>
 <link>https://www.nytimes.com/athletic/7838730/2026/12/05/ryan-richter-philadelphia-union-permanent-coach-mls</link>
 <guid isPermaLink="false">90ae5944c5eb11edadf74171a1c5fb81ee160eef86f0c03d0dae219032aa3f0e</guid>
@@ -598,17 +1027,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05115304/GettyImages-2307758978-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Thiago scores late equaliser for Brentford vs Man City LIVE!</title>
-<link>https://www.skysports.com/football/brentford-vs-manchester-city/live/559576</link>
-<guid isPermaLink="false">327c61905a5a43758c1f247cb769ad9e8594c117d0b97b8980e1fe354b5aacba</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 18:30:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-man-city-brentford_7425697.jpg?20261205215254" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-man-city-brentford_7425697.jpg?20261205215254" medium="image"/>
-</item>
-<item>
 <title>Aston Villa's first-half performance in 3-3 comeback draw 'worst in four years' - Unai Emery</title>
 <link>https://www.nytimes.com/athletic/7838679/2026/12/05/aston-villa-palace-comeback-emery</link>
 <guid isPermaLink="false">a54adfa936a9f9c4f82f519344b995062d646ecc818c4f24d6eac732f3038e5d</guid>
@@ -638,8 +1056,8 @@
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 18:04:25 +0000</pubDate>
 <description>Find out how to watch the Boston Celtics play the Detroit Pistons, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05150933/cmWhssp.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05150933/cmWhssp.jpg" medium="image"/>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05190423/1OFQJPE.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05190423/1OFQJPE.jpg" medium="image"/>
 </item>
 <item>
 <title>Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls</title>
@@ -675,21 +1093,10 @@
 <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-dundee-united-aberdeen_7425437.jpg?20261205175043" medium="image"/>
 </item>
 <item>
-<title>Dundee return to winning ways with dramatic late victory over Falkirk</title>
-<link>https://www.skysports.com/football/dundee-vs-falkirk/report/558431</link>
-<guid isPermaLink="false">a34d2a10d3598e52b1c65cb3c3966420306349760e9a180cad6b119452d50429</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 17:45:00 +0000</pubDate>
-<description>Dundee ended a run of five successive defeats with a dramatic last-gasp 1-0 victory over Falkirk at Dens Park.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-alfie-harrison-dundee_7425417.jpg?20261205174049" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-alfie-harrison-dundee_7425417.jpg?20261205174049" medium="image"/>
-</item>
-<item>
 <title>Will Hadjar convert surprise Abu Dhabi pole into maiden F1 victory?</title>
-<link>https://www.skysports.com/f1/news/12040/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit</link>
-<guid isPermaLink="false">30d0c8409a3520a15fb5bca20ab442fe3cdc9a1017b36733a57cad9b98daa847</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/f1/news/12433/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit</link>
+<guid isPermaLink="false">da1ab6c7f661de34e66096a8750c715231ea6fded2cf12b3dc0683b7ee116f7d</guid>
+<source>Sky Sports Formula 1</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 17:43:00 +0000</pubDate>
 <description>Isack Hadjar is hoping for a "fun, clean fight" as he starts on pole position in Formula 1 for the first time at the season-ending Abu Dhabi Grand Prix.</description>
@@ -711,7 +1118,7 @@
 <title>Calvert-Lewin's late strike snatches win for Leeds</title>
 <link>https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579</link>
 <guid isPermaLink="false">f0da9d090f90e09da036754b5a174199c9583e019b499b787ebeae12bcf9592e</guid>
-<source>Sky Sports Football</source>
+<source>Sky Sports Premier League</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 17:15:00 +0000</pubDate>
 <description>Dominic Calvert-Lewin scored twice as Leeds beat Ipswich 2-1 at Elland Road, his second goal sealing the win when he headed home Lukas Nmecha's cross in stoppage time after Florentino had brought the visitors level.</description>
@@ -1072,9 +1479,9 @@
 </item>
 <item>
 <title>Ireland's Dunne bids to clinch F2 championship on Sunday</title>
-<link>https://www.skysports.com/f1/live-blog/12040/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit</link>
-<guid isPermaLink="false">c531d3bf5969d93437df228bafff441e520ee85730642408235480defdd0afed</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit</link>
+<guid isPermaLink="false">b05ce3dc6521ee5e67ba9a973136f5a556de8e724378ba634cffb376f6cb46cd</guid>
+<source>Sky Sports Formula 1</source>
 <category>sports</category>
 <pubDate>Sat, 05 Dec 2026 13:10:00 +0000</pubDate>
 <description></description>
@@ -1159,72 +1566,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05074710/nThZ1Ms.jpg" medium="image"/>
 </item>
 <item>
-<title>How to watch Capitals vs. Flames: TV channel and streaming options for December 5</title>
-<link>https://www.nytimes.com/athletic/7838214/2026/12/05/capitals-vs-flames-stream-how-to-watch-dec-5</link>
-<guid isPermaLink="false">0b85c38ac945289db8a689202f6af0872c43ebcbb8eb25eb174cad1eb8703faf</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:45:26 +0000</pubDate>
-<description>Find out how to watch the Washington Capitals play the Calgary Flames, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05074526/LE1g5rz.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05074526/LE1g5rz.jpg" medium="image"/>
-</item>
-<item>
-<title>How to watch Blue Jackets vs. Predators: TV channel and streaming options for December 5</title>
-<link>https://www.nytimes.com/athletic/7838212/2026/12/05/blue-jackets-vs-predators-stream-how-to-watch-dec-5</link>
-<guid isPermaLink="false">fd061a5d3d7a7d0f68b0a40d6cdd26e07b5747f88f53c1bff5ba05e7d9ce2d71</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:44:20 +0000</pubDate>
-<description>Find out how to watch the Columbus Blue Jackets play the Nashville Predators, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05074420/Qi55jtX.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05074420/Qi55jtX.jpg" medium="image"/>
-</item>
-<item>
-<title>How to watch Illinois vs. Wisconsin women's basketball: TV channel and streaming options for December 5</title>
-<link>https://www.nytimes.com/athletic/7838205/2026/12/05/illinois-vs-wisconsin-stream-how-to-watch-dec-5</link>
-<guid isPermaLink="false">65267fa3617551810da496c090a38c5825647a85e7eb81a4e4d58980147c587f</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:35:56 +0000</pubDate>
-<description>Find out how to watch the Illinois Fighting Illini play the Wisconsin Badgers, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05073555/P2xXXgR.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05073555/P2xXXgR.jpg" medium="image"/>
-</item>
-<item>
-<title>How to watch Oklahoma vs. Michigan women's basketball: TV channel and streaming options for December 5</title>
-<link>https://www.nytimes.com/athletic/7838203/2026/12/05/oklahoma-vs-michigan-stream-how-to-watch-dec-5</link>
-<guid isPermaLink="false">a3fb7850e37e245b643e8abba5e854c0297386af5bcbddc46e3bf2ca727758ff</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:35:39 +0000</pubDate>
-<description>Find out how to watch the Oklahoma Sooners play the Michigan Wolverines, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05073538/MQaeuQS.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05073538/MQaeuQS.jpg" medium="image"/>
-</item>
-<item>
-<title>College football bowl projections: How Ohio State's opt-out alters the entire schedule</title>
-<link>https://www.nytimes.com/athletic/7834290/2026/12/05/college-football-bowl-projections-full-schedule-cfp</link>
-<guid isPermaLink="false">b5c36363b21bcc3b5105949871e4de25cbd65d5f1be739e32497a93198604422</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:30:50 +0000</pubDate>
-<description>Bowl invitations officially take place on Sunday following the CFP bracket's unveiling at noon ET.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04222021/2026-11-29T023306Z_821341556_MT1USATODAY30470933_RTRMADP_3_NCAA-FOOTBALL-AUBURN-AT-ALABAMA-scaled-e1796440849965.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04222021/2026-11-29T023306Z_821341556_MT1USATODAY30470933_RTRMADP_3_NCAA-FOOTBALL-AUBURN-AT-ALABAMA-scaled-e1796440849965.jpg" medium="image"/>
-</item>
-<item>
-<title>Edmonton Oilers top 20 prospects: Isaac Howard tops winter 2026 ranking</title>
-<link>https://www.nytimes.com/athletic/7835421/2026/12/05/edmonton-oilers-top-20-prospects-ranking-winter-2026</link>
-<guid isPermaLink="false">8014e80c521edbf26c52f75f5e33c111208d6489d9ba02df6d6e21111beb1891</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:20:19 +0000</pubDate>
-<description>Any player in the Oilers system with fewer than 50 NHL games on his resume is eligible for the list.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04124224/GettyImages-2307739983-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04124224/GettyImages-2307739983-scaled.jpg" medium="image"/>
-</item>
-<item>
 <title>How Manchester United protest delayed kick-off by blocking bus for three hours: What happened at Carrington?</title>
 <link>https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police</link>
 <guid isPermaLink="false">8184f3cbfdb60835a5e88712455741287891980d4bef803a298924718c2b7e5b</guid>
@@ -1245,17 +1586,6 @@
 <description>Will the Dr Pepper Tuition Toss live to see another chest pass after conference championship games are no more?</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04195702/AP23338812339694-scaled-e1796432246471.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04195702/AP23338812339694-scaled-e1796432246471.jpg" medium="image"/>
-</item>
-<item>
-<title>Blues’ Connor McMichael avoids healthy scratch, but is on notice: ‘I just haven’t been good enough’</title>
-<link>https://www.nytimes.com/athletic/7837177/2026/12/05/mcmichael-healthy-scratch-blues-blackhawks</link>
-<guid isPermaLink="false">2dc690bb3ffbc858387fd9624dfc364bc2e50d3fc60eed3bd4daf9cae85b9760</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 05 Dec 2026 12:00:33 +0000</pubDate>
-<description>In the end, the 25-year-old McMichael played Friday night against the Chicago Blackhawks because Pavel Buchnevich was out with an injury.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05012340/GettyImages-2307682199-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/05012340/GettyImages-2307682199-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>Drama! Sydney Sixers clinch WBBL title in thrilling finish!</title>
@@ -1566,72 +1896,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04112819/GettyImages-2296131474-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Alabama mulls opting out of bowls if SEC doesn't let Tide skip top games: Source</title>
-<link>https://www.nytimes.com/athletic/7837359/2026/12/04/alabama-football-bowl-game-opt-out-skip</link>
-<guid isPermaLink="false">0c21616f7a2ee80aa491d5e5890329aaf32b6478f66b1b2d13e3ef597aa67bc9</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 22:10:30 +0000</pubDate>
-<description>The Crimson Tide prefer to play in the Gasparilla Bowl on Dec. 18, according to an industry source.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/10/08160412/GettyImages-2294966049.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/10/08160412/GettyImages-2294966049.jpg" medium="image"/>
-</item>
-<item>
-<title>Myles Garrett doesn't expect to miss 49ers game, but considered week-to-week</title>
-<link>https://www.nytimes.com/athletic/7837340/2026/12/04/myles-garrett-rams-injury-update-hamstring</link>
-<guid isPermaLink="false">87924d2759fa0ad9e7c8d77ada83ffb251300247d36e5a80ac6c93b20827b938</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 22:06:36 +0000</pubDate>
-<description>The Rams will have 10 days between games in order for Garrett to attempt to heal.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04170211/2026-11-15T215309Z_477285922_MT1USATODAY30361651_RTRMADP_3_NFL-LOS-ANGELES-RAMS-AT-ARIZONA-CARDINALS-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04170211/2026-11-15T215309Z_477285922_MT1USATODAY30361651_RTRMADP_3_NFL-LOS-ANGELES-RAMS-AT-ARIZONA-CARDINALS-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>NBA season live updates: Klay Thompson passes Ray Allen; Kings fire Christie; latest news and more</title>
-<link>https://www.nytimes.com/athletic/live-blogs/nba-news-scores-cup-schedule-standings-live-updates-2026/FmdGmEMn0m9F</link>
-<guid isPermaLink="false">7989da32d54f545b83713f56ee51a717dc85842e7b5e24fa3cb7d450f301a3b4</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 21:58:00 +0000</pubDate>
-<description>Follow along for all the latest as the 2026-27 NBA season reaches the beginning of December.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/FmdGmEMn0m9F_HwiyVD1iA6cY_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/FmdGmEMn0m9F_HwiyVD1iA6cY_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>Joel Embiid admits he 'just didn't want to be around basketball' the last 'couple years'</title>
-<link>https://www.nytimes.com/athletic/7837249/2026/12/04/joel-embiid-76ers-basketball-injuries</link>
-<guid isPermaLink="false">3414f027701d6b953f9de8f5df416a09dd6cbbcc2fe41a1532bbdadf05bcd200</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 21:31:31 +0000</pubDate>
-<description>Embiid, who has played in 16 of the 76ers' 23 games this season, said he's felt a lot better this year because he's been healthy.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04161302/GettyImages-2307758038-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04161302/GettyImages-2307758038-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>49ers QB Brock Purdy questionable to return vs. Giants with wife expecting second child</title>
-<link>https://www.nytimes.com/athletic/7837226/2026/12/04/brock-purdy-49ers-quarterback-giants-mac-jones</link>
-<guid isPermaLink="false">f4a6f66ff792214caeaab80c650e4ae7859d89dc8caa377a56e4730d85cc4397</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 21:03:13 +0000</pubDate>
-<description>Brock Purdy missed last week's game with an ankle injury but remains one of the leading contenders for the NFL's MVP award.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04154047/2026-11-15T234815Z_58590884_MT1USATODAY30362007_RTRMADP_3_NFL-SAN-FRANCISCO-49ERS-AT-DALLAS-COWBOYS-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04154047/2026-11-15T234815Z_58590884_MT1USATODAY30362007_RTRMADP_3_NFL-SAN-FRANCISCO-49ERS-AT-DALLAS-COWBOYS-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Fenway Sports Group made unsolicited $4B bid to purchase Boston Bruins, TD Garden: Sources</title>
-<link>https://www.nytimes.com/athletic/7837152/2026/12/04/fenway-sports-group-boston-bruins-bid-denied</link>
-<guid isPermaLink="false">c1994f07b5e65b4faddcff937a82683acc3e2ba8a2099cb9fb7ccfccd2994e91</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 20:45:39 +0000</pubDate>
-<description>FSG approached the Jacobs family before Thanksgiving with interest in buying the team and the NHL team's arena, but its offer was denied.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04153335/GettyImages-2301843202-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04153335/GettyImages-2301843202-scaled.jpg" medium="image"/>
-</item>
-<item>
 <title>McKenna retains middleweight title with ease as Aleksejevs tweaks shoulder</title>
 <link>https://www.skysports.com/boxing/news/12183/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh</link>
 <guid isPermaLink="false">6d3bfaaaf4d0be18cdc4a12a82a258c5c9146620727dae0ad80b2adae3ce04ca</guid>
@@ -1641,61 +1905,6 @@
 <description>Aaron McKenna made a successful first defence of the IBF middleweight title as potential future opponent Denzel Bentley watched on in the Sky Sports studio.</description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-aaron-mckenna-jevgenijs-aleksejevs_7424529.jpg?20261204195707" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-aaron-mckenna-jevgenijs-aleksejevs_7424529.jpg?20261204195707" medium="image"/>
-</item>
-<item>
-<title>Oakland Roots to cease operations amid financial troubles: Sources</title>
-<link>https://www.nytimes.com/athletic/7837072/2026/12/04/oakland-roots-folding-cease-operations-usl-championship</link>
-<guid isPermaLink="false">378edb5e46b67b5e685b522db113af31941c09b789009c32811a0e9c523fa62e</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 20:01:57 +0000</pubDate>
-<description>The USL Championship club has resonated with fans locally but financial woes will keep it from moving forward</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04143856/GettyImages-2213431221-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04143856/GettyImages-2213431221-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Where do transfer portal players end up? 7 takeaways from new NCAA data</title>
-<link>https://www.nytimes.com/athletic/7837040/2026/12/04/ncaa-transfer-portal-data-dashboard-fbs-fcs-outcomes</link>
-<guid isPermaLink="false">300ab5f4195417a90d4501db08b7664880e9acf5d0e4ff024ce6b37684793923</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 19:45:18 +0000</pubDate>
-<description>A new NCAA dashboard undercuts the idea that most portal entrants end up stranded, at least in the FBS.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04144151/AP24075674564131-1-scaled-e1796413891570.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04144151/AP24075674564131-1-scaled-e1796413891570.jpg" medium="image"/>
-</item>
-<item>
-<title>UMass places basketball coach Frank Martin on leave amid leaked audio</title>
-<link>https://www.nytimes.com/athletic/7837024/2026/12/04/umass-frank-martin-basketball-leave</link>
-<guid isPermaLink="false">485a539fd71b5daac454204a53522dc4242c21a8e2d143f4b42b7a128a097434</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 19:41:03 +0000</pubDate>
-<description>Martin is 68-66 in five years at the school and has yet to reach an NCAA Tournament or any postseason tourney.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04140550/2026-12-04T165915Z_288286296_MT1USATODAY30508789_RTRMADP_3_UMASS-S-COACH-FRANK-MARTIN-GESTURES-DURING-A-GAME-AGAINST-scaled-e1796411170565.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04140550/2026-12-04T165915Z_288286296_MT1USATODAY30508789_RTRMADP_3_UMASS-S-COACH-FRANK-MARTIN-GESTURES-DURING-A-GAME-AGAINST-scaled-e1796411170565.jpg" medium="image"/>
-</item>
-<item>
-<title>Portland Trail Blazers president Dewayne Hankins is leaving the organization</title>
-<link>https://www.nytimes.com/athletic/7837062/2026/12/04/trail-blazers-arena-ownership-tom-dundon</link>
-<guid isPermaLink="false">51df1fe7728c96be4e3dbb3df7681e1e818ba8eae41f5df5c01c344f98197b0b</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 19:28:31 +0000</pubDate>
-<description>The long-time Trail Blazers employee is leaving to take another job, according to a team statement.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04142530/AP26271596245670-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04142530/AP26271596245670-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>With Michael Penix Jr. questionable, Andy Dalton could start for Falcons vs. Lions</title>
-<link>https://www.nytimes.com/athletic/7836977/2026/12/04/andy-dalton-falcons-quarterback-michael-penix-jr</link>
-<guid isPermaLink="false">713f08a0eb91dff9701e8d53cae7f0bafd3fdbb7c722165f69773cede0adefc1</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 19:05:11 +0000</pubDate>
-<description>Dalton, who joined the Falcons midseason, hasn't won a game as a starter since Week 3 of the 2024 season.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04135601/GettyImages-2307120777-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/04135601/GettyImages-2307120777-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>Martin bites Sirenko during spicy heavyweight defeat in Riyadh</title>
@@ -1861,17 +2070,6 @@
 <description></description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-lance-stroll-aston-martin_7423098.jpg?20261203075202" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-lance-stroll-aston-martin_7423098.jpg?20261203075202" medium="image"/>
-</item>
-<item>
-<title>The big transfer dilemmas facing 'desperate' Man Utd in January window</title>
-<link>https://www.skysports.com/football/news/11661/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle</link>
-<guid isPermaLink="false">2ec9ae856143e4f055679e13db9bd61ca9872ab8c90aa4904b79a14ad6e84706</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-<description>Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.</description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg?20261203161937" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg?20261203161937" medium="image"/>
 </item>
 <item>
 <title>McKenna: I am the best middleweight in the world!</title>
