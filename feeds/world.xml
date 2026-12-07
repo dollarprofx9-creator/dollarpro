@@ -4,76 +4,483 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Pro-reunification opposition tops Northern Cyprus parliamentary election</title>
-<link>https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election</link>
-<guid isPermaLink="false">1cf62f4ad1e3bb14ba354ecb3f78a6805f61eea157274f1a8e7242740039bdd6</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 07 Dec 2026 02:05:38 +0000</pubDate>
-<description>Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican Turkish Party took 25 of 50 seats with 40.3% of the vote, falling one short of a majority, a year after voters elected pro-unification President Tufan Erhurman.</description>
-<enclosure url="https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1024/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1024/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg" medium="image"/>
-</item>
-<item>
-<title>US government seeks oversight of AI cryptography work, Altman says</title>
-<link>https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman</link>
-<guid isPermaLink="false">012d0f22ecbdb6159ad1bba68d08994b166e79832d59d91e2b8107a0b09be188</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 07 Dec 2026 01:40:14 +0000</pubDate>
-<description>OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks, in a podcast posted on Sunday, follow media reports that US intelligence officials have asked companies to pause encryption work.</description>
-<enclosure url="https://s.france24.com/media/display/f62ebb06-f1d4-11f1-a26a-39135063a4e7/w:1024/p:16x9/824be0d477997869e100df911a2bc0741966365b.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/f62ebb06-f1d4-11f1-a26a-39135063a4e7/w:1024/p:16x9/824be0d477997869e100df911a2bc0741966365b.jpg" medium="image"/>
-</item>
-<item>
-<title>US stock markets to launch overnight trading late Sunday</title>
-<link>https://abcnews.com/Business/wireStory/us-stock-markets-launch-overnight-trading-late-sunday-138708873</link>
-<guid isPermaLink="false">5aad6e98b1a2f1e03a26d6eee829d517b4b60ff066daea0b9f6942f5a023a3ed</guid>
+<title>SpaceX, Tesla end merger talks after failing to agree on valuation</title>
+<link>https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160</link>
+<guid isPermaLink="false">1a06ec850ce06b6844e7c63879c243783f7189cf4edc59b613ec477e043b1673</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 07 Dec 2026 00:14:15 +0000</pubDate>
-<description>The move is mostly intended to serve overseas investors.</description>
+<pubDate>Mon, 07 Dec 2026 13:03:12 +0000</pubDate>
+<description>The Elon Musk-led companies explored a "potential business combination."</description>
+<enclosure url="https://s.abcnews.com/images/Business/spacx-main_1796647469725_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Business/spacx-main_1796647469725_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Germany's far-right AfD party seeks to end church asylum in Saxony-Anhalt</title>
+<link>https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt</link>
+<guid isPermaLink="false">5259f030f0b7324352154ccf00efc00abc0945a0e62ebaf2b5cb6317098f8c7e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 12:50:26 +0000</pubDate>
+<description>Since the 1980s, German church parishes have been sheltering asylum seekers facing deportation. Church protection has no legal basis and depends on agreements with regional governments. In Germany's central region of Saxony-Anhalt, the far-right AfD party – the big winner of recent elections there – wants to end it. FRANCE 24's Anne Mailliet, Willy Mahler and Nick Holdsworth report.</description>
+<enclosure url="https://s.france24.com/media/display/d7da00a4-f23b-11f1-8383-6f4f4903fd92/w:1024/p:16x9/capture-df15f93b.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/d7da00a4-f23b-11f1-8383-6f4f4903fd92/w:1024/p:16x9/capture-df15f93b.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Thousands honor chef killed in NYC subway attack</title>
+<link>https://abcnews.com/video/138718611</link>
+<guid isPermaLink="false">18548acf1011b1b7f68966d02386ce820e612da87d8457777f11e7c366b2b0c0</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 12:32:22 +0000</pubDate>
+<description>Thousands of people marched in cities across the country over the weekend, calling for justice for the immigrant chef who died after being brutally beaten on a Brooklyn subway train.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261207_gma_katersky_jacky_liang4_0715_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261207_gma_katersky_jacky_liang4_0715_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks</title>
+<link>https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid?id=138715944</link>
+<guid isPermaLink="false">85d7de9e689ebf9f5725e2acc4655937c714d97690bf75ad501a769d808e86e7</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 12:30:44 +0000</pubDate>
+<description>President Donald Trump announced "major combat operations" against Iran on Feb. 28.</description>
+<enclosure url="https://s.abcnews.com/images/International/Hormuz-DB-261207_1796632677616_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/Hormuz-DB-261207_1796632677616_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Man credits late night out for saving his dad's life at Pearl Harbor</title>
+<link>https://abcnews.com/video/138716308</link>
+<guid isPermaLink="false">1bd6a586e722aa8639c640384bf3d10a239af5855391881252900be64125e07b</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 12:21:43 +0000</pubDate>
+<description>On the 85th anniversary of the attack on Pearl Harbor, ABC News' Danny New meets a man who says he might not be here if his father didn't break from his routine on the morning of Dec. 7, 1941.</description>
+<enclosure url="https://s.abcnews.com/images/US/261207_gmafl_pearl_harbor_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/261207_gmafl_pearl_harbor_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Elon Musk setback as Tesla and SpaceX end merger talks</title>
+<link>https://news.sky.com/story/musk-setback-as-tesla-and-spacex-end-merger-talks-13621166</link>
+<guid isPermaLink="false">07263ca51622f19f29f4e5504a70f9d5b5949647967c067a30c92cc89ebee09f</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 12:13:00 +0000</pubDate>
+<description>Tesla has revealed an end to merger talks with SpaceX, dealing a blow to Elon Musk's ambitions for a potentially lucrative tie-up between the two companies he founded.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-elon-musk-spacex-x_7419955.jpg?20261129182346" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-elon-musk-spacex-x_7419955.jpg?20261129182346" medium="image"/>
+</item>
+<item>
+<title>Key member of sadistic online network sentenced for murder and other charges in cyber grooming case</title>
+<link>https://news.sky.com/story/key-member-of-sadistic-online-network-sentenced-for-murder-and-other-charges-in-cyber-grooming-case-13621047</link>
+<guid isPermaLink="false">87dcb24cab9b30f2256f60698cd86ef6068b602639f1bfe198384afca2525306</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:56:00 +0000</pubDate>
+<description>A 22-year-old man has been sentenced to nine and a half years for murder and other crimes linked to an online campaign of cyber grooming and virtual sexual abuse of children.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-white-tiger-hamburg_7427050.jpg?20261207125856" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-white-tiger-hamburg_7427050.jpg?20261207125856" medium="image"/>
+</item>
+<item>
+<title>Residents evacuated after a suspicious package was sent to a UK military barracks</title>
+<link>https://abcnews.com/International/wireStory/residents-evacuated-after-suspicious-package-uk-military-barracks-138717535</link>
+<guid isPermaLink="false">ac59021953a299fa056577fc0efff6b9e4a8ae057d16d80e3c16d5d3d01bb4e1</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:54:39 +0000</pubDate>
+<description>Bomb disposal experts have responded to a suspicious package at a military barracks in England, prompting evacuations</description>
 <enclosure url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Israel's opposition leader seeking to oust Netanyahu says he formed new government</title>
-<link>https://abcnews.com/International/israels-centrist-opposition-leader-seeking-oust-netanyahu-formed/story?id=138707745</link>
-<guid isPermaLink="false">2b0381daad38bdb2f1d394bcf5bb46b16d732ed6858d734077d70d3bfec0e277</guid>
+<title>Malaysia resumes search for MH370 airliner missing for 12 years</title>
+<link>https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years</link>
+<guid isPermaLink="false">68ec3f0d8e9a02fe66d3d19213cd49ac24a52de3a7b84c948e476307124a0418</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:47:41 +0000</pubDate>
+<description>Malaysia is resuming the search for Malaysia Airlines Flight MH370, the transport ministry said Monday, in fresh efforts to locate the aircraft more than 12 years after it disappeared with 239 people aboard. The renewed search began Sunday and will be carried out on an intermittent basis for 60 days in the southern Indian Ocean by deep-sea search vessel Armada 86-05, the ministry said in a statement.</description>
+<enclosure url="https://s.france24.com/media/display/30927766-f233-11f1-b876-bb901a9e300d/w:1024/p:16x9/EN-20261207-121210-121324-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/30927766-f233-11f1-b876-bb901a9e300d/w:1024/p:16x9/EN-20261207-121210-121324-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>French billionaire media tycoon Bolloré stands trial on corruption charges</title>
+<link>https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges</link>
+<guid isPermaLink="false">7be6715abac27b94c4c23ed192aedec85b0140f72630694650d537740e323c7c</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:46:23 +0000</pubDate>
+<description>French ⁠media tycoon ​Vincent Bolloré will stand trial in Paris on Monday, alongside two former Bolloré group ​executives, on corruption and breach of trust charges related to election campaigns in Togo and Guinea between 2009 and 2011.</description>
+<enclosure url="https://s.france24.com/media/display/6cad6998-f230-11f1-8a34-dbc46eed09f8/w:1024/p:16x9/EN-20261207-110727-110903-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/6cad6998-f230-11f1-8a34-dbc46eed09f8/w:1024/p:16x9/EN-20261207-110727-110903-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Civilians join NATO for Estonia exercises amid Russian threat</title>
+<link>https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat</link>
+<guid isPermaLink="false">658a465d14959916036743a8e0bd446aebe7f79b2bb9373300e558271c827f6d</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:41:45 +0000</pubDate>
+<description>Pikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deployed, in a civilian area, for exercises that continue until 11 December. French and British troops are joined by members of the Estonian Defense League, an organisation made up of nearly 20,000 civilian volunteers. These exercises are about reinforcing NATO's defences on Europe's Eastern flank, but also about preparing for a possible Russian offensive - and sending a message to Vladimir Putin. Elena Volochine reports from Harju county, Estonia.</description>
+<enclosure url="https://s.france24.com/media/display/c3398a7c-f22f-11f1-8dfc-bb901a9e300d/w:1024/p:16x9/EN-20261207-104040-104301-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/c3398a7c-f22f-11f1-8dfc-bb901a9e300d/w:1024/p:16x9/EN-20261207-104040-104301-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Hezbollah supporters protest in Beirut as unrest flares for 6th day</title>
+<link>https://www.france24.com/en/video/20261207-hezbollah-supporters-protest-in-beirut-as-unrest-flares-for-6th-day</link>
+<guid isPermaLink="false">4497880f1bdcda74f47d54e6b355333ff9bc7412ad5b2fa3d038dfbd8e2ac8b8</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:38:20 +0000</pubDate>
+<description>Unrest flared for the sixth day in a row in Beirut on Sunday as supporters of Hezbollah stepped up protests against the Lebanese government over its crackdown on the Iran-backed group, blocking the main road to Beirut airport despite an appeal from President Joseph Aoun to avoid further escalation.</description>
+<enclosure url="https://s.france24.com/media/display/072b771a-f22e-11f1-b697-6f4f4903fd92/w:1024/p:16x9/EN-20261207-103717-103850-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/072b771a-f22e-11f1-b697-6f4f4903fd92/w:1024/p:16x9/EN-20261207-103717-103850-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Lebanon: Hezbollah supporters block Beirut airport road</title>
+<link>https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road</link>
+<guid isPermaLink="false">66e6141854b93cbe3ef492ad58fdbe6e1343b4b864af9a174196827926fc0fc2</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:37:55 +0000</pubDate>
+<description>Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.</description>
+<enclosure url="https://s.france24.com/media/display/410dedea-f234-11f1-b6d9-6f4f4903fd92/w:1024/p:16x9/Lebanon-thumbnail-1.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/410dedea-f234-11f1-b6d9-6f4f4903fd92/w:1024/p:16x9/Lebanon-thumbnail-1.jpg" medium="image"/>
+</item>
+<item>
+<title>What would an Eisenkot government mean for Israeli relations with US?</title>
+<link>https://www.france24.com/en/video/20261207-what-would-an-eisenkot-government-mean-for-israeli-relations-with-us</link>
+<guid isPermaLink="false">00aa776f50a88f9ff96ceb64f1b08e4fcadd92d5482fb7f763b61df37e8b415b</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:37:11 +0000</pubDate>
+<description>Gadi Eisenkot, the ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days. One relationship that will be crucial is of course Eisenkot's with the US President Donald Trump. So how could they work together? France 24's Washington correspondent Fraser Jackson takes a look.</description>
+<enclosure url="https://s.france24.com/media/display/f4ff64ee-f22c-11f1-bfb4-dbc46eed09f8/w:1024/p:16x9/EN-20261207-103522-103642-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f4ff64ee-f22c-11f1-bfb4-dbc46eed09f8/w:1024/p:16x9/EN-20261207-103522-103642-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Israel's Eisenkot announces new government in bid to unseat Netanyahu</title>
+<link>https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu</link>
+<guid isPermaLink="false">8f565a153178bae1360bd5d20ac5e30ab451fb6eb2b024924efa0a9a351f6535</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:28:42 +0000</pubDate>
+<description>Israeli opposition leader Gadi Eisenkot - head of the Yashar party - says he has formed a new government for parliament approval. While negotiations will potential allies are continuing, the announcement marks a significant step toward his coalition's goal of unseating the longstanding prime minister Benjamin Netanyahu.</description>
+<enclosure url="https://s.france24.com/media/display/8eca3ccc-f22b-11f1-a237-7347ce762d59/w:1024/p:16x9/EN-20261207-103313-103508-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/8eca3ccc-f22b-11f1-a237-7347ce762d59/w:1024/p:16x9/EN-20261207-103313-103508-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>'If you're going to cheat, use protection': NYC holds Jensen Huang lookalike contest</title>
+<link>https://www.france24.com/en/video/20261207-if-you-re-going-to-cheat-use-protection-nyc-holds-jensen-huang-lookalike-contest</link>
+<guid isPermaLink="false">fc4a9770176b236d7cb3c06fcacaff4aa48fb9760dad0d9feec5eedeff2b3698</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:22:28 +0000</pubDate>
+<description>Dozens of people met up in New York City Saturday for a Jensen Huang lookalike contest. From leather jackets to wigs, the contestants pulled out all the stops. Ophelie Jacobson reveals who took home the title of "Fake Jensen Huang".</description>
+<enclosure url="https://s.france24.com/media/display/d6747ce6-f22a-11f1-a420-dbc46eed09f8/w:1024/p:16x9/EN-20261207-102406-102527-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/d6747ce6-f22a-11f1-a420-dbc46eed09f8/w:1024/p:16x9/EN-20261207-102406-102527-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>France's Mélenchon urges young voters to 'emotionally blackmail' grandparents for votes</title>
+<link>https://www.france24.com/en/tv-shows/press-review/20261207-france-s-m%C3%A9lenchon-urges-young-voters-to-emotionally-blackmail-grandparents-for-votes</link>
+<guid isPermaLink="false">13b48b4621eea8ac2634ef157e10f216b175d04e35918ca61d0f1d1c04f1eba1</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:16:40 +0000</pubDate>
+<description>PRESS REVIEW – Monday, December 7: Italian PM Giorgia Meloni and French presidential candidate Marine Le Pen vow to give a "new direction" to the European Union amid a "rising conservative tide". Also in France: Left-wing presidential contender Jean-Luc Mélenchon tells his young voters to convince their grandparents to vote for him over festive season discussions. Finally: Is it selfish to opt out of Christmas presents?</description>
+<enclosure url="https://s.france24.com/media/display/9afd2f24-f21a-11f1-b051-7347ce762d59/w:1024/p:16x9/capture-5b742a8b.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9afd2f24-f21a-11f1-b051-7347ce762d59/w:1024/p:16x9/capture-5b742a8b.jpg" medium="image"/>
+</item>
+<item>
+<title>Peter Murrell wants embezzlement victims to be compensated 'as soon as possible'</title>
+<link>https://news.sky.com/story/peter-murrell-wants-embezzlement-victims-to-be-compensated-as-soon-as-possible-13583975</link>
+<guid isPermaLink="false">6e75458ce53ed7fa1fdaad0237f2d076a8cd7fbb848b3d0687bfc45e06f450cf</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:12:00 +0000</pubDate>
+<description>Peter Murrell's lawyer has said the former SNP chief executive wants those affected by his embezzlement to be recompensed "as soon as possible".</description>
+<enclosure url="https://e3.365dm.com/26/05/1920x1080/skynews-peter-murrell-snp_7257927.jpg?20261204124012" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/05/1920x1080/skynews-peter-murrell-snp_7257927.jpg?20261204124012" medium="image"/>
+</item>
+<item>
+<title>Search for missing flight MH370 resumes</title>
+<link>https://www.france24.com/en/video/20261207-search-for-missing-flight-mh370-resumes</link>
+<guid isPermaLink="false">400f0f4dc5ad456a2cc48e95884534cba3ab1da4e031fd204b3b1c980bc63d32</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:04:28 +0000</pubDate>
+<description>Malaysia has confirmed that the search for missing flight MH370 has resumed, offering new hope for solving an aviation mystery after more than a decade. France 24's Jan Camenzind Broomby has more as part of this week's Asia View.</description>
+<enclosure url="https://s.france24.com/media/display/4a9848d8-f22a-11f1-bc76-dbc46eed09f8/w:1024/p:16x9/EN-20261207-101846-102557-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/4a9848d8-f22a-11f1-bc76-dbc46eed09f8/w:1024/p:16x9/EN-20261207-101846-102557-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Twister tears through Arkansas as US south hit by multiple tornadoes</title>
+<link>https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes</link>
+<guid isPermaLink="false">32ccd8a991cb50116738ffd4bc822ce8e7436bdde2c248b017749bb6eb21c376</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 11:02:02 +0000</pubDate>
+<description>A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured. The twister was part of an outbreak from a large storm system moving across the Plains and the U.S. South with heavy rain and damaging winds.</description>
+<enclosure url="https://s.france24.com/media/display/74b0e644-f229-11f1-927e-dbc46eed09f8/w:1024/p:16x9/EN-20261207-101626-101757-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/74b0e644-f229-11f1-927e-dbc46eed09f8/w:1024/p:16x9/EN-20261207-101626-101757-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>US Senate Democratic leader Chuck Schumer to step down in 2028</title>
+<link>https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028</link>
+<guid isPermaLink="false">69fc9741c7a909efab9540bec0c3e0a912403da9f212852139a6fbed311e0845</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:47:05 +0000</pubDate>
+<description>US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek reelection in 2028, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majority leader.</description>
+<enclosure url="https://s.france24.com/media/display/b886d5e6-f228-11f1-be70-7347ce762d59/w:1024/p:16x9/EN-20261207-101356-101551-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/b886d5e6-f228-11f1-be70-7347ce762d59/w:1024/p:16x9/EN-20261207-101356-101551-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>'The Republic is us': French presidential hopeful Glucksmann looks to build momentum</title>
+<link>https://www.france24.com/en/video/20261207-the-republic-is-us-french-presidential-hopeful-glucksmann-looks-to-build-momentum</link>
+<guid isPermaLink="false">7bcbbc50b832deacc23c7bd8dd2bb0be1687f9352808b4e24a903204d0cb643f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:40:31 +0000</pubDate>
+<description>France's centre-left candidate for the Presidential elections in five months’ time has held his first campaign rally. In a speech he outlined his vision for the role as he urged voters to avoid a runoff between the two frontrunners, the far-right’s Marine Le Pen and the far-left’s Jean-Luc Melenchon.</description>
+<enclosure url="https://s.france24.com/media/display/a3f47ccc-f229-11f1-9f48-bb901a9e300d/w:1024/p:16x9/EN-20261207-100906-101102-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/a3f47ccc-f229-11f1-9f48-bb901a9e300d/w:1024/p:16x9/EN-20261207-100906-101102-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>A cultural stroll through Paris with singers Roberto Alagna and La Grande Sophie</title>
+<link>https://www.france24.com/en/tv-shows/paris-des-arts/20261207-a-cultural-stroll-through-paris-with-singers-roberto-alagna-and-la-grande-sophie</link>
+<guid isPermaLink="false">8e2827367b81176fdee7558bb13b36442b2c9713c7fe1185d074c4f1a5692e0e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:39:08 +0000</pubDate>
+<description>This week on Paris des Arts, Valérie Fayolle speaks with a leading voice in opera: the tenor with a booming voice and dazzling high notes, Roberto Alagna. The singer welcomed our team into his dressing room at the Théâtre des Champs-Élysées following a performance of Giacomo Puccini's "Manon Lescaut." Alagna was playing the role of the protagonist, the Chevalier des Grieux.</description>
+<enclosure url="https://s.france24.com/media/display/9f4bf4f8-efcb-11f1-88d2-3d6b480227b1/w:1024/p:16x9/1920x1080-main-PARIS-DES-ARTS-lagrandesophie-alagna.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9f4bf4f8-efcb-11f1-88d2-3d6b480227b1/w:1024/p:16x9/1920x1080-main-PARIS-DES-ARTS-lagrandesophie-alagna.jpg" medium="image"/>
+</item>
+<item>
+<title>French presidential elections: Is Le Pen's lead slipping?</title>
+<link>https://www.france24.com/en/video/20261207-french-presidential-elections-is-le-pen-s-lead-slipping</link>
+<guid isPermaLink="false">4355eac80fb3831ff7f10ccc8c82979aad27acc027544cd69d0085387799ace1</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:30:55 +0000</pubDate>
+<description>Italian Prime Minister Giorgia Meloni and French far-right leader Marine Le Pen met in Rome on Sunday after years of strained relations, as both look ahead to elections next year that could reshape Europe's political balance. The leader of France's National Rally (RN) party leads opinion polls ahead of the French presidential vote in April, although recent surveys suggest her lead may be diminishing. France 24’s Oliver Farry takes a closer look.</description>
+<enclosure url="https://s.france24.com/media/display/5342ebee-f227-11f1-a029-39135063a4e7/w:1024/p:16x9/EN-20261207-100516-100831-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/5342ebee-f227-11f1-a029-39135063a4e7/w:1024/p:16x9/EN-20261207-100516-100831-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Eisenkot, the ex-military chief seeking to unite Israel and oust Netanyahu</title>
+<link>https://www.france24.com/en/video/20261207-eisenkot-the-ex-military-chief-seeking-to-unite-israel-and-oust-netanyahu</link>
+<guid isPermaLink="false">752e3ee3056f71200d306d13f0832f9051d4f5ddda9a959b475f78701142162d</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:24:29 +0000</pubDate>
+<description>Gadi Eisenkot, the ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days. So who exactly is Gadi Eisenkot - and what are his motivations? France 24’s Solange Mougin takes a look.</description>
+<enclosure url="https://s.france24.com/media/display/098bed1c-f226-11f1-af31-dbc46eed09f8/w:1024/p:16x9/EN-20261207-100322-100515-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/098bed1c-f226-11f1-af31-dbc46eed09f8/w:1024/p:16x9/EN-20261207-100322-100515-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Eisenkot 'facing severe headwinds' as he forms new government</title>
+<link>https://www.france24.com/en/video/20261207-eisenkot-facing-severe-headwinds-as-he-forms-new-government</link>
+<guid isPermaLink="false">5b662963c06a600ecc8ab8e100cf3c706325dcceded2639a06ff57784b70296d</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:20:01 +0000</pubDate>
+<description>Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government for parliament's approval, a significant step toward his coalition's goal to unseat Benjamin Netanyahu, the longest-serving prime minister in the country's history. However, Eisenkot is facing “severe headwinds” as seeks legitimacy for his coalition, says France 24’s Jerusalem correspondent Noga Tarnopolsky.</description>
+<enclosure url="https://s.france24.com/media/display/3f04125e-f225-11f1-9e40-6f4f4903fd92/w:1024/p:16x9/EN-20261207-100209-100311-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/3f04125e-f225-11f1-9e40-6f4f4903fd92/w:1024/p:16x9/EN-20261207-100209-100311-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>He loved his public radio job. Then Alabama passed the 'Gulf of America' law</title>
+<link>https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm</link>
+<guid isPermaLink="false">999e7aadac63eea1cd1d79387f6866ce767d96b328078436a77de6bedf6d442c</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:01:00 +0000</pubDate>
+<description>Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg" medium="image"/>
+</item>
+<item>
+<title>A California lawmaker wants to stop AI from being used to write the state's laws</title>
+<link>https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban</link>
+<guid isPermaLink="false">4fbe199640031b2d2960dc590a59828e16eef612042c5cbefe6527ac964212ff</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+<description>"AI is not the 4th branch of government," said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x3331+0+0/resize/4864x3331!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x3331+0+0/resize/4864x3331!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg" medium="image"/>
+</item>
+<item>
+<title>Holidays have you feeling bloated? Read this before reaching for supplements</title>
+<link>https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research</link>
+<guid isPermaLink="false">34929967d152e63d743518e7ce45acb63f60d840b0489efb75e5d9b208aaa1d1</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+<description>Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2120x1414+0+0/resize/2120x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2F8f%2F61a4b5884475a25eddc09349fdaa%2Fgettyimages-2265743516.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2120x1414+0+0/resize/2120x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2F8f%2F61a4b5884475a25eddc09349fdaa%2Fgettyimages-2265743516.jpg" medium="image"/>
+</item>
+<item>
+<title>Inside the playbook of aggressive skincare stores, according to former employees</title>
+<link>https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees</link>
+<guid isPermaLink="false">6c305d1cdc934f10df2052c9595030d561ff79c4df90c045b61b3294b8222def</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+<description>From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2F14%2F4fb4230a421d83662c504b716201%2Fmazal1.jpeg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2F14%2F4fb4230a421d83662c504b716201%2Fmazal1.jpeg" medium="image"/>
+</item>
+<item>
+<title>Mideast live: Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt</title>
+<link>https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt</link>
+<guid isPermaLink="false">68bd17e178c1d010bcd1de9a29cf66333b8e0045d29eaf4a47f4af59f8f4d339</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 09:34:43 +0000</pubDate>
+<description>Israeli opposition leader Gadi Eisenkot on Monday entered a period of intense negotiations in a bid to consolidate his coalition ahead of a parliamentary vote later this week. The Yashar party chief said he formed a new government to end Prime Minister Benjamin Netanyahu's rule but he remains short of the 61 seats needed to form a majority government. Follow our liveblog for the latest developments.</description>
+<enclosure url="https://s.france24.com/media/display/f5241ad2-f21d-11f1-87ed-6f4f4903fd92/w:1024/p:16x9/AP26336494685634.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f5241ad2-f21d-11f1-87ed-6f4f4903fd92/w:1024/p:16x9/AP26336494685634.jpg" medium="image"/>
+</item>
+<item>
+<title>Gaza documentary ‘NAZA’ streams online worldwide for free after fierce Israeli response</title>
+<link>https://www.france24.com/en/middle-east/20261207-gaza-documentary-naza-streams-online-worldwide-for-free-after-fierce-israeli-response</link>
+<guid isPermaLink="false">35fce8258535f75686c277bbaf13fea4b45606c1fd4cc113967064f285e6ce2f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 09:14:19 +0000</pubDate>
+<description>Award-winning documentary "NAZA" becomes available for free online Monday on the website of The Guardian, which co-produced the film. The film, named after the Israeli military term for "collateral damage", sparked a firestorm in Israel with calls for the directors Yuval Abraham and Rachel Szor to be stripped of their Israeli citizenship.</description>
+<enclosure url="https://s.france24.com/media/display/f68d671e-f21a-11f1-9e94-dbc46eed09f8/w:1024/p:16x9/AP26258555752392.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f68d671e-f21a-11f1-9e94-dbc46eed09f8/w:1024/p:16x9/AP26258555752392.jpg" medium="image"/>
+</item>
+<item>
+<title>'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'</title>
+<link>https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government</link>
+<guid isPermaLink="false">d878a3d854a252c4b61b09b40be32054ed58f4de58840eee703274f39741f25f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 09:09:22 +0000</pubDate>
+<description>Eve Irvine is pleased to welcome Joshua Leifer, journalist, historian and columnist for Haaretz. He explains why Gadi Eisenkot is prepared to form a minority government with the parliamentary support of Arab-led parties rather than wait for an agreement with the ultra-Orthodox parties. “The basic assumption in the Eisenkot camp is that every day that Netanyahu stays in power is a danger to the country.”</description>
+<enclosure url="https://s.france24.com/media/display/7d152066-f210-11f1-b466-39135063a4e7/w:1024/p:16x9/EN-20261207-080106-081225-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7d152066-f210-11f1-b466-39135063a4e7/w:1024/p:16x9/EN-20261207-080106-081225-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Search for Malaysia Airlines flight MH370 resumes 12 years after disappearance</title>
+<link>https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082</link>
+<guid isPermaLink="false">e1963cc8e775b3dc9ab2abde7358b2a399ee2846a7a48531ebfbe79941ce3164</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 08:49:00 +0000</pubDate>
+<description>The search for missing Malaysia Airlines flight MH370 has resumed, renewing hope for victims' families more than a decade on from the mysterious disappearance.</description>
+<enclosure url="https://e3.365dm.com/18/07/1920x1080/skynews-search-mh370-missing_4375816.jpg?20261207104840" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/18/07/1920x1080/skynews-search-mh370-missing_4375816.jpg?20261207104840" medium="image"/>
+</item>
+<item>
+<title>French media tycoon Bolloré slapped as he enters court for Togo bribery trial</title>
+<link>https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections</link>
+<guid isPermaLink="false">06ce835bb7d2d310721f26e1cd1f5ebbdf96dd207ded48a77c66846a52bdb50f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 07:55:37 +0000</pubDate>
+<description>Ultra-conservative French media tycoon Vincent Bolloré was slapped by an unidentified elderly ​man as he entered a Paris court on Monday to stand trial on charges of corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. Bolloré, a divisive figure in France, denies all wrongdoing.</description>
+<enclosure url="https://s.france24.com/media/display/56a3f792-f23b-11f1-bec9-39135063a4e7/w:1024/p:16x9/AP26341435592052.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/56a3f792-f23b-11f1-bec9-39135063a4e7/w:1024/p:16x9/AP26341435592052.jpg" medium="image"/>
+</item>
+<item>
+<title>Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died</title>
+<link>https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit</link>
+<guid isPermaLink="false">ed1bccc037ae73b306941e67247e6136d2ddc48bc310c7a9cca05436674d4310</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 07:28:30 +0000</pubDate>
+<description>Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5394x3596+0+0/resize/5394x3596!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2F83%2F316fb0844d9b9145f47cc0af7473%2Fap26341168017778.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5394x3596+0+0/resize/5394x3596!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2F83%2F316fb0844d9b9145f47cc0af7473%2Fap26341168017778.jpg" medium="image"/>
+</item>
+<item>
+<title>Couples can marry at Stonehenge for the first time - but it will cost almost £15,000</title>
+<link>https://news.sky.com/story/couples-can-marry-at-stonehenge-for-the-first-time-but-it-will-cost-almost-15000-13621037</link>
+<guid isPermaLink="false">72069ba57c56c9971c8f46ef5555697581771d5ea07158326c5d179b3c8b1e26</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 07:20:00 +0000</pubDate>
+<description>Couples will be able to legally marry at Stonehenge for the first time, after the neolithic site was granted a licence for civil ceremonies.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-stonehenge-wiltshire_7426722.jpg?20261207054741" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-stonehenge-wiltshire_7426722.jpg?20261207054741" medium="image"/>
+</item>
+<item>
+<title>UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs</title>
+<link>https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs</link>
+<guid isPermaLink="false">c576dd4e4a2742f0520ecc70bd2572c643593b10c9f949fd6a7992a86bba8564</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 06:56:25 +0000</pubDate>
+<description>UN humanitarian agency OCHA on Monday raised a 2027 humanitarian aid appeal for $37 billion to tackle numerous crises, including conflicts, Ebola and extreme weather disasters. The largest funding appeal for next year concerns aid in the occupied Palestinian territories, at $4.6 billion, followed by $3.3 billion requested for Sudan.</description>
+<enclosure url="https://s.france24.com/media/display/23e77eca-f207-11f1-92b7-39135063a4e7/w:1024/p:16x9/AP26319787625044.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/23e77eca-f207-11f1-92b7-39135063a4e7/w:1024/p:16x9/AP26319787625044.jpg" medium="image"/>
+</item>
+<item>
+<title>England footballer fined £86,000 after admitting driving Lamborghini without due care and attention</title>
+<link>https://news.sky.com/story/england-footballer-jordan-pickford-fined-86000-after-admitting-driving-lamborghini-without-due-care-and-attention-13621056</link>
+<guid isPermaLink="false">52a37cc1fcbc37939d83cc6222b453b83c5b146bd4d6eb50a3a459e4c1cc8d8e</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 07 Dec 2026 06:54:00 +0000</pubDate>
+<description>England goalkeeper Jordan Pickford has been fined £86,000 and given five points on his licence after admitting driving without due care and attention in his Lamborghini supercar.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-jordan-pickford-everton-goalkeeper_7426736.jpg?20261207071128" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-jordan-pickford-everton-goalkeeper_7426736.jpg?20261207071128" medium="image"/>
+</item>
+<item>
+<title>Sen. Chuck Schumer says he won't run for reelection in 2028</title>
+<link>https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307</link>
+<guid isPermaLink="false">d620f05aca1c18d79c4e0c9dc903f00fcf170c6ce6fb1d53c8a17516127a3cf6</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 23:45:46 +0000</pubDate>
-<description>Weeks after Israel held its negotiations, Gadi Eisenkot, the centralist opposition leader, announced Sunday that he's formed a new government.</description>
-<enclosure url="https://s.abcnews.com/images/International/eisenkot-flag-rt-jt-261107_1794087354099_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/eisenkot-flag-rt-jt-261107_1794087354099_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Mon, 07 Dec 2026 06:11:14 +0000</pubDate>
+<description>Schumer, 76, has represented New York for decades.</description>
+<enclosure url="https://s.abcnews.com/images/US/Schumer-annoucement-GTY-IP-26-06-12_1796576881867_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/Schumer-annoucement-GTY-IP-26-06-12_1796576881867_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Twenty-five years of repression through the lens of exile</title>
-<link>https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile</link>
-<guid isPermaLink="false">fe66675249d3e05d578a41038e121e6dd3a36b2d8b87498cf30d87587cb1cd15</guid>
-<source>France 24</source>
+<title>Bomb disposal team responds to 'suspicious package' at UK army barracks</title>
+<link>https://news.sky.com/story/bomb-disposal-team-responds-to-suspicious-package-at-oxfordshire-army-barracks-13621035</link>
+<guid isPermaLink="false">b6094f8c332b42a9d0bbae93b6e42385e90153f8b0714d4189fb10964048302a</guid>
+<source>Sky News Home</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 21:58:58 +0000</pubDate>
-<description>Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more difficult to gain. What is seen and not seen, what is misunderstood and what is denied with wider questions around propaganda, an erosion of democratic values, and hardship within Putin’s Russia. These are some of the central themes explored in a new book: La Russie du déni: Vivre sous Poutine (Russia’s Denial: Living Under Putin) just released. It is a work born of journalism and reportage born out of exile, journalists in exile all reporting extensively within Russia. The book was co-authored by Paul Gogo and Anna Shpakova alongside the photographic works of the late American journalist Stanley Greene.</description>
-<enclosure url="https://s.france24.com/media/display/0b3ea274-f1bf-11f1-badf-6f4f4903fd92/w:1024/p:16x9/capture-b8340fff.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/0b3ea274-f1bf-11f1-badf-6f4f4903fd92/w:1024/p:16x9/capture-b8340fff.jpg" medium="image"/>
+<pubDate>Mon, 07 Dec 2026 03:31:00 +0000</pubDate>
+<description>Bomb disposal experts have been called to a military barracks in Oxfordshire after a suspicious package was discovered, forcing nearby residents to evacuate.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-vauxhall-barracks-package_7426708.jpg?20261207043105" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-vauxhall-barracks-package_7426708.jpg?20261207043105" medium="image"/>
 </item>
 <item>
-<title>Hezbollah supporters block Beirut airport route amid government clashes</title>
-<link>https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes</link>
-<guid isPermaLink="false">ca8a75a50cab5af445a685e7f52939ea008082c2f9d3211fefa4a79b2e095bc9</guid>
-<source>France 24</source>
+<title>Eisenkot says he has reached deal to become Israel's next prime minister</title>
+<link>https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025</link>
+<guid isPermaLink="false">4262bbeaec0ff03eb94032805c0af77e4ec027a787cae65a23e4d9cc8c54ce41</guid>
+<source>Sky News Home</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 21:46:25 +0000</pubDate>
-<description>Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.</description>
-<enclosure url="https://s.france24.com/media/display/3b7a4584-f1dc-11f1-bd2e-39135063a4e7/w:1024/p:16x9/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3b7a4584-f1dc-11f1-bd2e-39135063a4e7/w:1024/p:16x9/9aa657d7bb2f1ef85506ca5146d24fb7f70961e7.jpg" medium="image"/>
+<pubDate>Mon, 07 Dec 2026 00:05:00 +0000</pubDate>
+<description>Israel's opposition leader Gadi Eisenkot has said he has reached an agreement to form an "emergency government" in Israel, in a deal that would oust Benjamin Netanyahu as prime minister.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-gadi-eisenkot-israel_7426704.jpg?20261207013605" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-gadi-eisenkot-israel_7426704.jpg?20261207013605" medium="image"/>
+</item>
+<item>
+<title>Incoming House Foreign Affairs Committee chair vows to continue Nvidia probe</title>
+<link>https://abcnews.com/Politics/beginning-incoming-house-foreign-affairs-committee-chair-vows/story?id=138701451</link>
+<guid isPermaLink="false">9c5c44c8d5c6794107ba72693b89aa5c225c45c409cf7245441d6bc3213f70a8</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 22:18:05 +0000</pubDate>
+<description>Rep. Gregory Meeks, D-N.Y., questioned Nvidia CEO Jensen Huang in a closed-door session last week.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/rep_gregory_meeks_abc_cw_20261206_1796581538633_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/rep_gregory_meeks_abc_cw_20261206_1796581538633_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>F-16 went down after 'incorrect targeting' by another US aircraft</title>
 <link>https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992</link>
 <guid isPermaLink="false">ad28f1239184ef7c7a277941957d830f86295f5c2c872539e307e3b8e429c791</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Sun, 06 Dec 2026 20:47:00 +0000</pubDate>
 <description>A US fighter jet went down near the Strait of Hormuz after being wrongly targeted by another American aircraft, the military has said in an early assessment.</description>
@@ -92,37 +499,15 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F7c%2F8b6e09f44b40a7df369c45eca911%2Fap26314454336678.jpg" medium="image"/>
 </item>
 <item>
-<title>Thousands take to Mexico's streets to protest electoral rules</title>
-<link>https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules</link>
-<guid isPermaLink="false">f440c10a0ac947ec0966dea07485009fd581f6fc48074a4b44879214dca8881a</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 20:35:09 +0000</pubDate>
-<description>Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, Morena.</description>
-<enclosure url="https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1024/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1024/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg" medium="image"/>
-</item>
-<item>
-<title>'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony</title>
-<link>https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086</link>
-<guid isPermaLink="false">86913f31c384b97a25f5ac2c511f49db9beb8b5c1380095b379465b45fdace74</guid>
+<title>Blanche: Justice Dept. has 'absolutely' no evidence Huang, Nvidia committed crime</title>
+<link>https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442</link>
+<guid isPermaLink="false">7630aff14201cabc7acd655546f89ac6cd24e0b186381729e92f225eebabaf52</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 20:28:20 +0000</pubDate>
-<description>The closed-door interview came two days before his public testimony.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Marine Le Pen &amp; Giorgia Meloni: Who gains from the reunion?</title>
-<link>https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion</link>
-<guid isPermaLink="false">52e9df6992c8976fd3a4de1697b8f336dc2353a48ea77821301cdb5d6b6541b2</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 20:03:35 +0000</pubDate>
-<description>French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a decade. Both have elections next year, so why now, why here, what’s at stake and who has what to gain? Gavin Lee speaks to Andrea Mammone, an expert on the far right, nationalism and European politics.</description>
-<enclosure url="https://s.france24.com/media/display/3f15bfd2-f1a7-11f1-b1bb-6f4f4903fd92/w:1024/p:16x9/d4079d1e-df57-40c0-bbd9-39f95e064bef.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3f15bfd2-f1a7-11f1-b1bb-6f4f4903fd92/w:1024/p:16x9/d4079d1e-df57-40c0-bbd9-39f95e064bef.jpg" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 19:39:38 +0000</pubDate>
+<description>Attorney General Todd Blanche joined "This Week" following Nvidia CEO Jensen Huang's bipartisan grilling on Capitol Hill.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/todd_blanche_abc_cw_20261206_1796577889378_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/todd_blanche_abc_cw_20261206_1796577889378_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis</title>
@@ -136,17 +521,6 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg" medium="image"/>
 </item>
 <item>
-<title>Replay: Raphaël Glucksmann holds major rally in Paris, full speech</title>
-<link>https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech</link>
-<guid isPermaLink="false">accc474b50c5b28bd4add5e081088a381c87d97f5e5a77c7f3c4f6eb3fe63bc1</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 17:08:22 +0000</pubDate>
-<description>Centre-left candidate Raphaël Glucksmann holds major rally in Paris.</description>
-<enclosure url="https://s.france24.com/media/display/713a5262-f197-11f1-b988-bb901a9e300d/w:1024/p:16x9/2026-11-19T181122Z-636554490-RC23ROASOQGB-RTRMADP-3-FRANCE-POLITICS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/713a5262-f197-11f1-b988-bb901a9e300d/w:1024/p:16x9/2026-11-19T181122Z-636554490-RC23ROASOQGB-RTRMADP-3-FRANCE-POLITICS.jpg" medium="image"/>
-</item>
-<item>
 <title>Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says</title>
 <link>https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448</link>
 <guid isPermaLink="false">fafc68fc1d78639f9696e664c96148c4d34cb56060a120711ebc4eadb118d049</guid>
@@ -156,303 +530,6 @@
 <description>Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.</description>
 <enclosure url="https://s.abcnews.com/images/Politics/rep_moolenaar_abc_cw_20261206_1796574589184_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Politics/rep_moolenaar_abc_cw_20261206_1796574589184_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Israeli military kills chief of Hamas' armed wing in Gaza strike</title>
-<link>https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike</link>
-<guid isPermaLink="false">428154cc87dd851c24e88c7b4641797242347d08c7c3903ca2474bcedb38f357</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 16:37:53 +0000</pubDate>
-<description>Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.</description>
-<enclosure url="https://s.france24.com/media/display/d2ec80ca-f192-11f1-8f7b-6f4f4903fd92/w:1024/p:16x9/EN-20261206-160335-160526-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/d2ec80ca-f192-11f1-8f7b-6f4f4903fd92/w:1024/p:16x9/EN-20261206-160335-160526-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Euro 2028 qualifying opponents revealed for UK home nations and Ireland</title>
-<link>https://news.sky.com/story/euro-2028-qualifying-opponents-revealed-for-uk-home-nations-and-ireland-13620868</link>
-<guid isPermaLink="false">94d7c4b219c81652c339eac8031a99c19a08ccfd5e8299e5fc38af470be6947d</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 16:21:00 +0000</pubDate>
-<description>England, Northern Ireland, Scotland, Wales and the Republic of Ireland have found out their potential opponents in the qualifying groups for the men's European football championships in 2028.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-euro-2028-draw-qualifying_7426471.jpg?20261206181428" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-euro-2028-draw-qualifying_7426471.jpg?20261206181428" medium="image"/>
-</item>
-<item>
-<title>Incumbent Gambian President Barrow secures third term after marble count</title>
-<link>https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count</link>
-<guid isPermaLink="false">ce961759b6eae685c9148e12e319e2bf094e09a743d498ad66ba923d26e7fad1</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 16:07:15 +0000</pubDate>
-<description>Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success marks his third term as president, following initial appointment in 2017 which ended dictator Yahya Jammeh’s 22-year rule.</description>
-<enclosure url="https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1024/p:16x9/AP26339484694677.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/ef035d62-f19f-11f1-9d4a-7347ce762d59/w:1024/p:16x9/AP26339484694677.jpg" medium="image"/>
-</item>
-<item>
-<title>Israel : Opposition parties devided over how to end Netanyahu's rule</title>
-<link>https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule</link>
-<guid isPermaLink="false">44726f918334bbf2e97150aade9850be63da4455dc27276d7782f4ab920da1dd</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 15:43:36 +0000</pubDate>
-<description>Nitzan Horowitz, journalist, frmer Israeli Minister of Health and former leader of the Meretz party, is our guest.</description>
-<enclosure url="https://s.france24.com/media/display/6284516e-f188-11f1-b57b-7347ce762d59/w:1024/p:16x9/EN-20261206-130110-131342-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/6284516e-f188-11f1-b57b-7347ce762d59/w:1024/p:16x9/EN-20261206-130110-131342-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>US Army executes Fort Hood shooter Nidal Hasan by firing squad</title>
-<link>https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad</link>
-<guid isPermaLink="false">db9e3a8103978219e85af5ac4e7c35fe78995d930d2d3fcff655bcabab3e63c2</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 15:37:26 +0000</pubDate>
-<description>A firing squad executed Fort Hood gunman Nidal Hasan ​on Saturday for his deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.</description>
-<enclosure url="https://s.france24.com/media/display/55271726-f189-11f1-8bb9-7347ce762d59/w:1024/p:16x9/EN-20261206-131905-132108-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/55271726-f189-11f1-8bb9-7347ce762d59/w:1024/p:16x9/EN-20261206-131905-132108-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Israeli strike kills Hamas military chief in Gaza</title>
-<link>https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza</link>
-<guid isPermaLink="false">99fab8fbbe5fcee450c8ba9922d69d868abb10363b3e42af36a18cb0dcbdaf16</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 14:55:35 +0000</pubDate>
-<description>The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG" medium="image"/>
-</item>
-<item>
-<title>Marine Le Pen calls for AI labelling rules, which the EU already has</title>
-<link>https://www.france24.com/en/marine-le-pen-calls-for-ai-labelling-rules-which-the-eu-already-has</link>
-<guid isPermaLink="false">7b211771085cbf71238c63c145d6e35010730ed11774f339c2ac6991c747d201</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 14:31:33 +0000</pubDate>
-<description>Five candidates for France's 2027 presidential election faced off over artificial intelligence at a major tech summit in Paris on Friday. Front-runner Marine Le Pen, whom voters see as the candidate best placed to handle AI according to a September Ifop poll, told France 24 that AI-generated images should be labelled, a rule already in force under the EU's AI Act – a law which her party has proposed scaling back.</description>
-<enclosure url="https://s.france24.com/media/display/bcda3124-f17e-11f1-a565-dbc46eed09f8/w:1024/p:16x9/EN-TECH24-2027-ep-19-CLN.png" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/bcda3124-f17e-11f1-a565-dbc46eed09f8/w:1024/p:16x9/EN-TECH24-2027-ep-19-CLN.png" medium="image"/>
-</item>
-<item>
-<title>Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu</title>
-<link>https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu</link>
-<guid isPermaLink="false">c82c6d3133bf4a0bd12360ad1bb9d280dafacd9bedf599e60c1b48e58b3ed771</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 14:29:20 +0000</pubDate>
-<description>Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in Israel’s history.</description>
-<enclosure url="https://s.france24.com/media/display/eb34956c-f180-11f1-b1af-7347ce762d59/w:1024/p:16x9/2026-11-30T101535Z-1578504085-RC2ZBOAITMYJ-RTRMADP-3-ISRAEL-POLITICS-EXPLAINER.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/eb34956c-f180-11f1-b1af-7347ce762d59/w:1024/p:16x9/2026-11-30T101535Z-1578504085-RC2ZBOAITMYJ-RTRMADP-3-ISRAEL-POLITICS-EXPLAINER.jpg" medium="image"/>
-</item>
-<item>
-<title>First big rally for centre-left candidate Glucksmann in Paris</title>
-<link>https://www.france24.com/en/first-big-rally-for-centre-left-candidate-glucksmann-in-paris</link>
-<guid isPermaLink="false">1196d09f532a9670adaf6d3269649eed548ece3f24871f5d2132cd99ca1daa9a</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 14:23:35 +0000</pubDate>
-<description>Helene Daouphars is live from Paris.</description>
-<enclosure url="https://s.france24.com/media/display/6f8bfc80-f17f-11f1-a88c-39135063a4e7/w:1024/p:16x9/EN-20261206-132109-132243-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/6f8bfc80-f17f-11f1-a88c-39135063a4e7/w:1024/p:16x9/EN-20261206-132109-132243-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Scores killed in north-central Nigeria during spate of violent attacks</title>
-<link>https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks</link>
-<guid isPermaLink="false">f5292b3cfe7d9c7ef2499a8b91f2d59891eef3e0186376ec362a4a0abea32240</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 14:16:23 +0000</pubDate>
-<description>The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on Sunday. Villages in the country's central region are experiencing recurring clashes fuelled by conflict over land, ethnicity and religion.</description>
-<enclosure url="https://s.france24.com/media/display/2c8b92a4-f17c-11f1-96e5-39135063a4e7/w:1024/p:16x9/AP26089583023980.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/2c8b92a4-f17c-11f1-96e5-39135063a4e7/w:1024/p:16x9/AP26089583023980.jpg" medium="image"/>
-</item>
-<item>
-<title>Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says</title>
-<link>https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm</link>
-<guid isPermaLink="false">253ff137dac8b204956ecb91fd71cc84c2d55c5c63e9dfc7500c9e42e524272a</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 12:45:25 +0000</pubDate>
-<description>Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of Russia losing the Baltic Sea exclave in a phone call as Kremlin "propaganda".</description>
-<enclosure url="https://s.france24.com/media/display/699b389e-f171-11f1-844c-7347ce762d59/w:1024/p:16x9/AFP-20261205-D9KT2JA-v1-HighRes-EstoniaFranceDiplomacyNatoDefence.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/699b389e-f171-11f1-844c-7347ce762d59/w:1024/p:16x9/AFP-20261205-D9KT2JA-v1-HighRes-EstoniaFranceDiplomacyNatoDefence.jpg" medium="image"/>
-</item>
-<item>
-<title>​Democratic leader Chuck Schumer to retire at the end of 2028</title>
-<link>https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028</link>
-<guid isPermaLink="false">b7a15969f80ffdfbc28c065125aaee9c96036fdebcea1df2fa79c50a7adf21fd</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 12:25:35 +0000</pubDate>
-<description>Schumer said in a Sunday speech that it was time to "pass the baton" to the next generation.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4766x3179+0+0/resize/4766x3179!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F5a%2Ff09e6b79425ea2a72d5a1a796034%2Fgettyimages-2308548604.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4766x3179+0+0/resize/4766x3179!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F5a%2Ff09e6b79425ea2a72d5a1a796034%2Fgettyimages-2308548604.jpg" medium="image"/>
-</item>
-<item>
-<title>Could a new treatment for West Nile and dengue come from… iguanas?</title>
-<link>https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas</link>
-<guid isPermaLink="false">2ae4315d6be145456017c9925edd75e3ebbad3c0c325b8b75d8dc556e75311b0</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F49%2F624c3bff4f6ead1cae89d1c553ee%2Fgettyimages-1952769717.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F49%2F624c3bff4f6ead1cae89d1c553ee%2Fgettyimages-1952769717.jpg" medium="image"/>
-</item>
-<item>
-<title>Two arrested over Channel death of 11-year-old girl - as Saturday sees more than 800 arrivals on small boats</title>
-<link>https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720</link>
-<guid isPermaLink="false">df99b00e9e5d958c8ce291fc0cdf2600036f1ee7b8d723f91f8162e3f50dc30b</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 11:56:00 +0000</pubDate>
-<description>A total of 823 migrants arrived in the UK on small boats on Saturday – the highest number in a single day since October 2025.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-channel-boat_7425959.jpg?20261206122011" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-channel-boat_7425959.jpg?20261206122011" medium="image"/>
-</item>
-<item>
-<title>'Specific aspect' of Lucy Letby convictions being investigated by Met Police</title>
-<link>https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718</link>
-<guid isPermaLink="false">545fe2d9c5bf2a01f23e882e4a33c8392ea6f6aa74b4fafea70d63771a6c6d1f</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 11:51:00 +0000</pubDate>
-<description>The Metropolitan Police are investigating "one specific aspect" of a review into the convictions of child serial killer nurse Lucy Letby.</description>
-<enclosure url="https://e3.365dm.com/26/09/1920x1080/skynews-letby-lucyletby-uk_7351911.jpg?20260915082000" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/09/1920x1080/skynews-letby-lucyletby-uk_7351911.jpg?20260915082000" medium="image"/>
-</item>
-<item>
-<title>Parents of man killed by tiger launch charity to improve mental health care</title>
-<link>https://news.sky.com/story/parents-of-man-killed-by-tiger-launch-charity-to-improve-mental-health-care-13620708</link>
-<guid isPermaLink="false">9f64865df1b167cc9b2294ecfff4a7975387ef5984b28acd227b900de693b680</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
-<description>The family of a man who died after entering a tiger enclosure at a UK wildlife park have launched a foundation in his name, campaigning to improve mental health care.</description>
-<enclosure url="https://e3.365dm.com/26/10/1920x1080/skynews-william-chapman-tiger_7376418.jpg?20261013230801" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/10/1920x1080/skynews-william-chapman-tiger_7376418.jpg?20261013230801" medium="image"/>
-</item>
-<item>
-<title>Premier League: Chelsea impress in victory over 10-man Liverpool</title>
-<link>https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool</link>
-<guid isPermaLink="false">9a56ef494b7d2c9e8f5d5b83543775729781ccb6520e5e50443bd9a8a62b0979</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:51:55 +0000</pubDate>
-<description>Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0).</description>
-<enclosure url="https://s.france24.com/media/display/70192edc-f118-11f1-8f4d-39135063a4e7/w:1024/p:16x9/CHELSEA-1-1.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/70192edc-f118-11f1-8f4d-39135063a4e7/w:1024/p:16x9/CHELSEA-1-1.jpg" medium="image"/>
-</item>
-<item>
-<title>France to halve number of tourist visas to Russians says officials</title>
-<link>https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials</link>
-<guid isPermaLink="false">dfb747b2994b3221af8f1e7c41b0d974c9e8d39aa1ec8cc3a4cfd7f7b3bcdbb2</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:37:46 +0000</pubDate>
-<description>France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday.</description>
-<enclosure url="https://s.france24.com/media/display/ec8b3a5c-f157-11f1-9cf7-bb901a9e300d/w:1024/p:16x9/EN-20261206-081454-081648-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/ec8b3a5c-f157-11f1-9cf7-bb901a9e300d/w:1024/p:16x9/EN-20261206-081454-081648-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Meloni meets Le Pen : the rise of far-right parties in Europe</title>
-<link>https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe</link>
-<guid isPermaLink="false">a96923d62821371f35cd53d5febe1dce5f152ef8427f2f762fee3e9be45f593e</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:35:23 +0000</pubDate>
-<description>Richard Werly, France &amp; Europe correspondent for swiss media Blick, is our guest.</description>
-<enclosure url="https://s.france24.com/media/display/28d5d034-f159-11f1-9a52-bb901a9e300d/w:1024/p:16x9/EN-20261206-090708-091537-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/28d5d034-f159-11f1-9a52-bb901a9e300d/w:1024/p:16x9/EN-20261206-090708-091537-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians</title>
-<link>https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians</link>
-<guid isPermaLink="false">f0c1692218d92441386a83d1b349444d657cc30d7f7cafac768af735681bd65f</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:29:52 +0000</pubDate>
-<description>Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration.</description>
-<enclosure url="https://s.france24.com/media/display/08667e3e-f159-11f1-a479-bb901a9e300d/w:1024/p:16x9/EN-20261206-090121-090624-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/08667e3e-f159-11f1-a479-bb901a9e300d/w:1024/p:16x9/EN-20261206-090121-090624-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>France's Le Pen meets Meloni with eye on new European alliances</title>
-<link>https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances</link>
-<guid isPermaLink="false">483a7c32df93f2b09f59d9a4bbf6006bec8dae685623c626102be54432b58346</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:16:44 +0000</pubDate>
-<description>French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.</description>
-<enclosure url="https://s.france24.com/media/display/cc99be5c-f15d-11f1-90d7-dbc46eed09f8/w:1024/p:16x9/2026-11-17T111614Z-1653632237-RC2NPOAADBWG-RTRMADP-3-FRANCE-POLITICS-LEPEN.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/cc99be5c-f15d-11f1-90d7-dbc46eed09f8/w:1024/p:16x9/2026-11-17T111614Z-1653632237-RC2NPOAADBWG-RTRMADP-3-FRANCE-POLITICS-LEPEN.jpg" medium="image"/>
-</item>
-<item>
-<title>Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance</title>
-<link>https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds</link>
-<guid isPermaLink="false">2f5a2402ffddaa32735685e8997c36515b1d7c8debc59652c0c4001df01106f9</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
-<description>Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2F74%2F385be902476b8930ae80eccbb4f2%2Fhbarczyk-npr-exisis-final.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2F74%2F385be902476b8930ae80eccbb4f2%2Fhbarczyk-npr-exisis-final.jpg" medium="image"/>
-</item>
-<item>
-<title>It's called '23/5' -- and it marks a big change for stocks in the US</title>
-<link>https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it</link>
-<guid isPermaLink="false">0f7b48e6e4eba623f23e75bd39d3781d58b67386bf22a893d413bc40d085bd27</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
-<description>It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2Fe1%2F5c5216b54971a449a4c49ad78bfc%2Fgettyimages-2165010509.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2Fe1%2F5c5216b54971a449a4c49ad78bfc%2Fgettyimages-2165010509.jpg" medium="image"/>
-</item>
-<item>
-<title>Fire breaks out in Chinese traffic tunnel, killing 26</title>
-<link>https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26</link>
-<guid isPermaLink="false">0c1adf6c6995e181553d9d8bc90f343ba97a1ab9d444b0be2d6273c8192a3543</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 09:20:25 +0000</pubDate>
-<description>Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg" medium="image"/>
-</item>
-<item>
-<title>Canada's Barrick suspends Pakistan mining operations after militants kill 8</title>
-<link>https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8</link>
-<guid isPermaLink="false">0fd4a653b5cb089ee18d7c014714b190ffbdba84eed06304976e9f806c815c78</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 08:53:14 +0000</pubDate>
-<description>Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg" medium="image"/>
-</item>
-<item>
-<title>Thousands gather at Bondi Beach for one-year anniversary of terror attack</title>
-<link>https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666</link>
-<guid isPermaLink="false">6a88e677b74d5dec0759e9cad50d2dcd5fa4c18c2b5f2a83a082948e356b9d39</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 07:46:00 +0000</pubDate>
-<description>Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-bondi-sydney_7425890.jpg?20261206105259" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-bondi-sydney_7425890.jpg?20261206105259" medium="image"/>
-</item>
-<item>
-<title>Two British men freed after 18 years in Dubai prison</title>
-<link>https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643</link>
-<guid isPermaLink="false">df633c283975bc43fa3dd1791c284b4aa8e9535ae91d70bf81f876c37ac05163</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 06 Dec 2026 03:38:00 +0000</pubDate>
-<description>Two British men who were detained in Dubai for 18 years have been released from jail and returned to the UK after intervention from the UK government.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ryan-cornelius-heathrow_7425766.jpg?20261206034942" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ryan-cornelius-heathrow_7425766.jpg?20261206034942" medium="image"/>
 </item>
 <item>
 <title>Human remains found after shark attacks surfer in Australia</title>
@@ -469,7 +546,7 @@
 <title>MI6 chief warns of weaponised Russian lies boosted by AI during key election year</title>
 <link>https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602</link>
 <guid isPermaLink="false">5db0fd33dbc6c626001f0ef8c8d88f4dd9317effbd79bc986682642d03259637</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description>The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.</description>
@@ -532,17 +609,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-blaise-metreweli-mi6_7425184.jpg?20261205160329" medium="image"/>
 </item>
 <item>
-<title>Highway tunnel fire in China kills 26</title>
-<link>https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181</link>
-<guid isPermaLink="false">b01d2dfa201667f1f30b9fb05d79b227dca74e2585f123a32f3203580f278151</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 08:34:00 +0000</pubDate>
-<description>Twenty-six people have died after a truck caught fire and trapped vehicles in a tunnel in south-eastern China, state media has reported.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-china-tunnel_7424763.jpg?20261205093447" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-china-tunnel_7424763.jpg?20261205093447" medium="image"/>
-</item>
-<item>
 <title>Jensen Huang said 'I don't know' more than 100 times in closed-door testimony</title>
 <link>https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164</link>
 <guid isPermaLink="false">8cee56f792c7e03bd82579dc4b08f5e170a02ea073b69d3ca92393f862cdf5a4</guid>
@@ -563,17 +629,6 @@
 <description>President Donald Trump announced he's naming U.N. Ambassador Mike Waltz as the new White House press secretary.</description>
 <enclosure url="https://s.abcnews.com/images/Politics/AP26196640144400_1796444475260_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Politics/AP26196640144400_1796444475260_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana</title>
-<link>https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153</link>
-<guid isPermaLink="false">803912307ec76c0766277b251667f84b88f6a8a70b379e859afdf4bbd5571f65</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 04:35:00 +0000</pubDate>
-<description>Donald Trump has said that Cuba will soon be "free", as a plane flew over Havana dropping leaflets calling for "independence of the Cuban people".</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba_7424699.jpg?20261205052553" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba_7424699.jpg?20261205052553" medium="image"/>
 </item>
 <item>
 <title>WATCH: Sidewalk collapse swallows unsuspecting pedestrians</title>
@@ -618,28 +673,6 @@
 <description>A new study warns that problematic internet use should be considered a global health concern. ABC News contributor and pediatrician Dr. Alok Patel has more.</description>
 <enclosure url="https://s.abcnews.com/images/Health/261204_abcnl_4p_patel_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Health/261204_abcnl_4p_patel_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents</title>
-<link>https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253</link>
-<guid isPermaLink="false">67391789a58f4fade97317e4ef01d37203804246b1fd0c3b7a285d3ce6c1fafb</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 21:27:26 +0000</pubDate>
-<description>President Trump's former national security adviser, John Bolton, has been sentenced to six months in prison for unlawfully retaining classified information.</description>
-<enclosure url="https://s.abcnews.com/images/US/john-bolton-4-rt-gmh-261204_1796392622761_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/john-bolton-4-rt-gmh-261204_1796392622761_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Judge allows Kennedy Center closure, but Trump seeks 'recognition' before renovations</title>
-<link>https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828</link>
-<guid isPermaLink="false">680f8017b020f644a189a1c9f6310be75131665705947cb4c134884bcc49c7c9</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 20:55:13 +0000</pubDate>
-<description>The judge said the 55-year-old structure is sorely in need of repair.</description>
-<enclosure url="https://s.abcnews.com/images/US/kennedy-ctr-1-ap-gmh-261204_1796404710026_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/kennedy-ctr-1-ap-gmh-261204_1796404710026_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: 90-year-old fitness instructor inspires others to keep moving</title>
@@ -739,49 +772,5 @@
 <description>24/7 coverage of breaking news and live events</description>
 <enclosure url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Disney brings holiday magic to military families at Camp Pendleton</title>
-<link>https://abcnews.com/video/138629490</link>
-<guid isPermaLink="false">94f1f46a428278d1bdfdc8958e671dad89acd4b02e39a046c3a570eaf8d8e2d3</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 03 Dec 2026 17:34:21 +0000</pubDate>
-<description>Disney's "Make the Holidays Magic" initiative treats hundreds of military families to a special screening of "Hexed," holiday gifts and more.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261203_gma_magic1_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261203_gma_magic1_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Baltimore 8th graders return from epic Antarctica trip</title>
-<link>https://abcnews.com/video/138626405</link>
-<guid isPermaLink="false">f0639ea5f05384a7ffe1e80b348617fddce63a91e6afad0e2a55877f360ad49a</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 03 Dec 2026 12:45:08 +0000</pubDate>
-<description>Students at Paterson Park Public Charter School returned from their trip to Antarctica, where they saw different animals and landscapes most people would probably never get a chance to experience.</description>
-<enclosure url="https://s.abcnews.com/images/US/261203_gmafl_antarctica_kids_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261203_gmafl_antarctica_kids_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>After mid-decade redistricting backfires for GOP, Democrats split on redrawing maps</title>
-<link>https://abcnews.com/Politics/after-mid-decade-redistricting-backfires-republicans-democrats-split/story?id=138389260</link>
-<guid isPermaLink="false">3fd74143e63db0a4908f09c1b0d09e3b64df02af6d13a269d5d5303c56245e9b</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 03 Dec 2026 10:23:29 +0000</pubDate>
-<description>Democratic states and leaders appear split over whether to pursue redrawing congressional maps after mid-decade redistricting largely failed for Republicans.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/texas-map-ap-jt-261202_1796225306933_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/texas-map-ap-jt-261202_1796225306933_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Body of missing four-year-old found in pond</title>
-<link>https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478</link>
-<guid isPermaLink="false">7ac4574de02a5d4511a797a59c7cfe3a8f876c9b893b1c4192d63a2e10e8649e</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 25 Oct 2026 08:34:00 +0000</pubDate>
-<description>The body of a child thought to be a missing four-year-old has been found in a pond in Guildford.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-surrey-police-police_7426425.jpg?20261206173730" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-surrey-police-police_7426425.jpg?20261206173730" medium="image"/>
 </item>
 </channel></rss>
