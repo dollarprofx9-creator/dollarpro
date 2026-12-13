@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes</link>
+<guid isPermaLink="false">d7b2f880808fc3b65f1353ee954eac13e026e922a74c3adcc3a6878764bf75f7</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sun, 13 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&amp;h=1280&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&amp;h=1280&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>The Geminids Will Peak Tonight. Here’s How to See Them.</title>
+<link>https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html</link>
+<guid isPermaLink="false">3e907c4752957ebe5c8220561fdf91bc359e702724479bf5fed370e494a40b0a</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Sun, 13 Dec 2026 05:01:05 +0000</pubDate>
+<description>With the moon only 17 percent full, expect dark enough skies to catch a good show.</description>
+<enclosure url="https://static01.nyt.com/images/2026/12/13/science/13sci-geminids/13sci-geminids-mediumSquareAt3X.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/13/science/13sci-geminids/13sci-geminids-mediumSquareAt3X.jpg" medium="image"/>
+</item>
+<item>
 <title>Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?</title>
 <link>https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14</link>
 <guid isPermaLink="false">606430fbd4c4377ec43582c98adf3a35bf93a5eeee52f0b202c17a3f68acee11</guid>
@@ -233,17 +255,6 @@
 <description>BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>Fuselage</title>
-<link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage</link>
-<guid isPermaLink="false">28c079c4435e08d6d4bb6201a4b7c1fe8982a5dfa77b14d34b19ba72660e5d0d</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 17:01:46 +0000</pubDate>
-<description>BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048" medium="image"/>
 </item>
 <item>
 <title>Not guilty! Black holes may not kill their galaxies after all</title>
