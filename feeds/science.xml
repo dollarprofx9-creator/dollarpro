@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Perseverance Update: The Martian Graffiti Artist</title>
+<link>https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist</link>
+<guid isPermaLink="false">416c2eb8cb91eef0a9a4127f5857291ea5ffaeae6098bee619eb118312991d60</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 06:12:30 +0000</pubDate>
+<description>Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&amp;h=1086&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&amp;h=1086&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>APOD: 2026 December 18 – Candidate GRB Lens Pair</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair</link>
+<guid isPermaLink="false">e8baed06479ab7d1ee42bcee31bc62249708c639e02a222ac196cd28b9948301</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&amp;h=1800&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&amp;h=1800&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>A Gold View of the Blue Planet</title>
+<link>https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet</link>
+<guid isPermaLink="false">40cbbed6feb18b02ab1c5be83a2ae782183b0a992485e32aca440b2db299c385</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 05:01:00 +0000</pubDate>
+<description>After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&amp;h=1998&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&amp;h=1998&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi</title>
 <link>https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi</link>
 <guid isPermaLink="false">6e26a98d829b8bff6dbaac1a0d3df3ef3852b56bd378cfdf60bca6e19730fad0</guid>
@@ -339,7 +372,7 @@
 <guid isPermaLink="false">1f52a997853b2c2b9d33135961db1134b1721e4bf48b26d0fe4b5dcb772bba04</guid>
 <source>New York Times Science</source>
 <category>science</category>
-<pubDate>Wed, 16 Dec 2026 22:16:58 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 22:16:59 +0000</pubDate>
 <description>A newly approved cancer-detection test could lead to fruitless and frightening searches, experts say.</description>
 <enclosure url="https://static01.nyt.com/images/2026/12/15/multimedia/15sci-cancer-test-odyssey2-01-tbwz/15sci-cancer-test-odyssey2-01-tbwz-mediumSquareAt3X.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/images/2026/12/15/multimedia/15sci-cancer-test-odyssey2-01-tbwz/15sci-cancer-test-odyssey2-01-tbwz-mediumSquareAt3X.jpg" medium="image"/>
@@ -354,17 +387,6 @@
 <description>A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.</description>
 <enclosure url="https://static01.nyt.com/images/2026/12/16/multimedia/16biz-drug-wagers-cqpv/16biz-drug-wagers-cqpv-mediumSquareAt3X.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/images/2026/12/16/multimedia/16biz-drug-wagers-cqpv/16biz-drug-wagers-cqpv-mediumSquareAt3X.jpg" medium="image"/>
-</item>
-<item>
-<title>NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!</title>
-<link>https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel</link>
-<guid isPermaLink="false">916774892c8cf169de693c0ced5a503ce5ecb6c56c796035eedece4205f68020</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 21:08:26 +0000</pubDate>
-<description>Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&amp;h=1246&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&amp;h=1246&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo</title>
@@ -444,17 +466,6 @@
 <media:content url="https://cdn.mos.cms.futurecdn.net/8YtHt2k9okeeMcDNPkMWkb-1920-80.png" medium="image"/>
 </item>
 <item>
-<title>EIC: BioSCape – Tracking Biodiversity Using NASA Satellites</title>
-<link>https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites</link>
-<guid isPermaLink="false">67592bb0a2647cb34dc15b5b7db7959a1a0eef5ae6008dcc35d93c5f6b647eb6</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 18:53:01 +0000</pubDate>
-<description>Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/NMNH_EIC.jpg?w=1536&amp;h=1536&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/NMNH_EIC.jpg?w=1536&amp;h=1536&amp;fit=clip" medium="image"/>
-</item>
-<item>
 <title>A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028</title>
 <link>https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028</link>
 <guid isPermaLink="false">23c3d0a0c1b10a58bddebf820c1eda7bf22b4f84b4aca389c7691c52f8b733ca</guid>
@@ -489,14 +500,14 @@
 </item>
 <item>
 <title>OSIRIS-APEX Sees Earth from a Distance</title>
-<link>https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance</link>
-<guid isPermaLink="false">dff91f72ffcd7c4810fbbd51d6200b9bb58cd7c3bdd399361fde7bd358893495</guid>
-<source>NASA Breaking News</source>
+<link>https://www.nasa.gov/image-detail/earth-from-distance-ega</link>
+<guid isPermaLink="false">a827ee3f54d9b39bb5303a11cc2d09ee4347d4b14e2e69cdceac3236d26b7b58</guid>
+<source>NASA Image of the Day</source>
 <category>science</category>
-<pubDate>Wed, 16 Dec 2026 16:45:01 +0000</pubDate>
-<description>NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048" medium="image"/>
+<pubDate>Wed, 16 Dec 2026 16:56:00 +0000</pubDate>
+<description>NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png" medium="image"/>
 </item>
 <item>
 <title>Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026</title>
@@ -807,17 +818,6 @@
 <media:content url="https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp" medium="image"/>
 </item>
 <item>
-<title>Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?</title>
-<link>https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of</link>
-<guid isPermaLink="false">60a911334e087ebe5bcb5593108194fcae4a052a40a719ef79c64afabfa6719b</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
-<description>The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/xXkWP3YTyLUiKc5C8kszt8-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/xXkWP3YTyLUiKc5C8kszt8-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>SpaceX is bringing 1,000 of its Starlink satellites back down to Earth</title>
 <link>https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth</link>
 <guid isPermaLink="false">4c7509c82a44d1e6fc776175eceab3dc851153b5aafe3f3fb0f6bf252145dce4</guid>
@@ -827,6 +827,17 @@
 <description>SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/vVPBTPKTjmie2aAMpn87Gj-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/vVPBTPKTjmie2aAMpn87Gj-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?</title>
+<link>https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of</link>
+<guid isPermaLink="false">60a911334e087ebe5bcb5593108194fcae4a052a40a719ef79c64afabfa6719b</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
+<description>The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/xXkWP3YTyLUiKc5C8kszt8-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/xXkWP3YTyLUiKc5C8kszt8-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>What causes the mysterious flashes of light seen in the moon's Aristarchus crater?</title>
