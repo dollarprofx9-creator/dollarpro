@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Meta can use your Muse conversations to personalize ads on Facebook and Instagram</title>
+<link>https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram</link>
+<guid isPermaLink="false">17a342e24c60f88c1f1ece648633700747d236fcf6529d3724e3e25297a72e8a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 02:24:49 +0000</pubDate>
+<description>Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.</description>
+<enclosure url="https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg" medium="image"/>
+</item>
+<item>
+<title>Linux app support fixes one of the Googlebooks’ biggest problems</title>
+<link>https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab</link>
+<guid isPermaLink="false">1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 23:47:42 +0000</pubDate>
+<description>Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case</title>
+<link>https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case</link>
+<guid isPermaLink="false">569e04c8c77c553d7b998356da11ec26355f2e8a822219c7bccb7acc8f7afad6</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 23:41:56 +0000</pubDate>
+<description>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</description>
+<enclosure url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" medium="image"/>
+</item>
+<item>
+<title>6 tech gifts for the dad who has everything</title>
+<link>https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything</link>
+<guid isPermaLink="false">45e5f696c9f65c7c1b37e35fd8878268534587049912ed49f10a10563c28d203</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 23:36:58 +0000</pubDate>
+<description>If you can't get Dad something new, at least give him an upgrade.</description>
+<enclosure url="https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg" medium="image"/>
+</item>
+<item>
 <title>Chemists turn carbon dioxide from the air into recyclable plastic</title>
 <link>https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic</link>
 <guid isPermaLink="false">79a3295e29d2d023cda8df9b33d6c497ef9a034952206f8f01cba8f9dfa4c4b6</guid>
@@ -576,17 +620,6 @@
 <media:content url="https://www.engadget.com/img/gallery/how-to-adjust-the-onscreen-keyboard-on-your-ipad/l-intro-1797219399.jpg" medium="image"/>
 </item>
 <item>
-<title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-<guid isPermaLink="false">7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
-<description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Foldable phones finally went mainstream in 2026</title>
 <link>https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026</link>
 <guid isPermaLink="false">fb56f0b64796299fbc3350933709857676dba239e7496dce1189613e2c899d98</guid>
@@ -686,17 +719,6 @@
 <media:content url="https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg" medium="image"/>
 </item>
 <item>
-<title>The Best Gifts Under $25 for Everyone on Your List (2026)</title>
-<link>https://www.wired.com/story/best-gifts-under-25-2026</link>
-<guid isPermaLink="false">da1d0e34d0535284ff8324f1c2cd16f0faccd55ba737cdeffa828178bcbfc414</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.</description>
-<enclosure url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
-</item>
-<item>
 <title>20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
 <link>https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time</link>
 <guid isPermaLink="false">8a4d8ca4ff7beedaaf7191f299951aa1a882db6c286ade1931511bd27e6cd54f</guid>
@@ -706,6 +728,17 @@
 <description>The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.</description>
 <enclosure url="https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Gifts Under $25 for Everyone on Your List (2026)</title>
+<link>https://www.wired.com/story/best-gifts-under-25-2026</link>
+<guid isPermaLink="false">da1d0e34d0535284ff8324f1c2cd16f0faccd55ba737cdeffa828178bcbfc414</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.</description>
+<enclosure url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
 <title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
@@ -884,17 +917,6 @@
 <media:content url="https://image.theregister.com/?imageId=5305212&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'</title>
-<link>https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money</link>
-<guid isPermaLink="false">5ce3efefc574eccab2190222570acb84b94c4146c4dd7211d3d41d9225235c34</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 06:11:10 +0000</pubDate>
-<description>The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.</description>
-<enclosure url="https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg" medium="image"/>
-</item>
-<item>
 <title>Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already</title>
 <link>https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583</link>
 <guid isPermaLink="false">579698fcad8f0517b2a07ace1e7e2b0705086608ef0f15b4bac7ee6039a5fd2a</guid>
@@ -948,17 +970,6 @@
 <description>Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences</description>
 <enclosure url="https://image.theregister.com/?imageId=5317562&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317562&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Google knew schools and parents wouldn't like Gemini being forced on kids, report says</title>
-<link>https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says</link>
-<guid isPermaLink="false">98e36d9006898ae4ad10db3504f8c5bc2e7d634bfcc38e63bb7762a14913afd4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 00:09:49 +0000</pubDate>
-<description>Parents told the company in 2023 they were worried about the effect AI could have on their kids.</description>
-<enclosure url="https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg" medium="image"/>
 </item>
 <item>
 <title>Secure hybrid clouds and AI workloads with next-gen software firewalls</title>
@@ -1940,17 +1951,6 @@
 <media:content url="https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg" medium="image"/>
 </item>
 <item>
-<title>Vimeo Promo Codes: 40% Off This December 2026</title>
-<link>https://www.wired.com/story/vimeo-promo-code</link>
-<guid isPermaLink="false">c2e58a5cbf5753d3d0567e12c48dae6531b6d949da562a037c9607f7c9340cea</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.</description>
-<enclosure url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
-</item>
-<item>
 <title>Mountain Hardwear Coupon Code 15% Off December 2026</title>
 <link>https://www.wired.com/story/mountain-hardwear-promo-codes</link>
 <guid isPermaLink="false">ecae6d941fd361b603207fdfc793b27e1512e578d5f70bfb47b8cb067ce35193</guid>
@@ -1973,15 +1973,15 @@
 <media:content url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" medium="image"/>
 </item>
 <item>
-<title>Motorola Coupon Code for December 2026</title>
-<link>https://www.wired.com/story/motorola-coupon-code</link>
-<guid isPermaLink="false">dd07c1bd9a0e565ce30201750989ee34557b6917ef8432c53900c0833d630279</guid>
+<title>Vimeo Promo Codes: 40% Off This December 2026</title>
+<link>https://www.wired.com/story/vimeo-promo-code</link>
+<guid isPermaLink="false">c2e58a5cbf5753d3d0567e12c48dae6531b6d949da562a037c9607f7c9340cea</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+<description>Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
 </item>
 <item>
 <title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
@@ -1995,6 +1995,17 @@
 <media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
 </item>
 <item>
+<title>HBO Max Promo Code: 50% Off | December 2026</title>
+<link>https://www.wired.com/story/max-promo-code</link>
+<guid isPermaLink="false">75822efb8b9e2f54a0a93b237bc4e0448876e74960837921ab3a30a2b6639f36</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</description>
+<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
+</item>
+<item>
 <title>Therabody Promo Codes: 15% Off December 2026</title>
 <link>https://www.wired.com/story/therabody-promo-code</link>
 <guid isPermaLink="false">c8135deb00271f4a90d857f880b819017fa41294172792e9781c51df82ccde15</guid>
@@ -2004,17 +2015,6 @@
 <description>Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.</description>
 <enclosure url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" medium="image"/>
-</item>
-<item>
-<title>LG Promo Code: 20% Off for December 2026</title>
-<link>https://www.wired.com/story/lg-promo-code</link>
-<guid isPermaLink="false">c979b8c67b1b0e03b4d9de2f273d51087a61a12ebcae1dcff25c47b48def773e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</description>
-<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
 </item>
 <item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
