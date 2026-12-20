@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Congress rushes to tighten AI export controls in aftermath of Nvidia investigations</title>
+<link>https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299</link>
+<guid isPermaLink="false">ae3d62103bd22c2e37da37335f01064c834f0a2d43c0ffd4be58588bf2052dd2</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 20 Dec 2026 20:21:52 +0000</pubDate>
+<description>Senate approves bill to stem flow of advanced AI chips to foreign adversaries.</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_154d0d0aa1d72b540fdd49ca5e1e7cac_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_154d0d0aa1d72b540fdd49ca5e1e7cac_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Macron expected to visit French UN peacekeepers in Lebanon on Monday</title>
+<link>https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday</link>
+<guid isPermaLink="false">170b5d1eb2f6631c166ddf402640e999dcfeade32a2672328013f53fd9b7af9f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sun, 20 Dec 2026 20:05:02 +0000</pubDate>
+<description>France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the peacekeepers to continue their mission through March.</description>
+<enclosure url="https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/ca5f8962-fc9f-11f1-972f-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155411Z-388191811-RC2XYOAFVJ10-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg" medium="image"/>
+</item>
+<item>
+<title>One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon</title>
+<link>https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239</link>
+<guid isPermaLink="false">2bd8bb7219d06efd394f9b2bc9bdc4b6a32563ca40e02ba589af4076dc7b676a</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 20 Dec 2026 17:57:00 +0000</pubDate>
+<description>One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-beirut-hezbollah-protest_7438660.jpg?20261220174742" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-beirut-hezbollah-protest_7438660.jpg?20261220174742" medium="image"/>
+</item>
+<item>
 <title>Drone strikes kill dozens in Sudan displacement camp, UN says</title>
 <link>https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</link>
 <guid isPermaLink="false">4e316974a71c311fe98492bc8bac26a4d8f4a2608235efe110cfd1be06fef5ef</guid>
@@ -15,7 +48,7 @@
 <media:content url="https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg" medium="image"/>
 </item>
 <item>
-<title>Trying to reach a goal? Make a breakthrough this year with our newsletter</title>
+<title>Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again</title>
 <link>https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again</link>
 <guid isPermaLink="false">2250bf3d6c91605deda78cd4b39e4c34a432792d05345967e3baf37751df7392</guid>
 <source>NPR News</source>
@@ -26,7 +59,7 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png" medium="image"/>
 </item>
 <item>
-<title>New pictures released of Prince William, Kate and their children for royal Christmas card</title>
+<title>William and Kate reveal family Christmas card photos</title>
 <link>https://news.sky.com/story/new-pictures-released-of-prince-william-kate-and-their-children-for-royal-christmas-card-13626202</link>
 <guid isPermaLink="false">1b43fd25c132f41e9293b839e6a1b7b293dc4f09323bd9dd702a2c9f4549641e</guid>
 <source>Sky News Home</source>
@@ -279,13 +312,13 @@
 <media:content url="https://s.france24.com/media/display/74bff482-fc5f-11f1-b0e7-216aed18483f/w:1024/p:16x9/capture-f9f9ad39.jpg" medium="image"/>
 </item>
 <item>
-<title>Flash flooding fuelled by powerful El Nino kills 12 in Ecuador</title>
-<link>https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015</link>
-<guid isPermaLink="false">77d29c93b805c2ba8ad861889aceebfca86b7d6a5f0094fcdedbc37deb53ad01</guid>
+<title>Flash flooding fuelled by powerful El Nino kills 22 in Ecuador</title>
+<link>https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015</link>
+<guid isPermaLink="false">30b9cc749140b5255c83962eb9102dbbe2bc898925226d5614dd394d66168942</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Sun, 20 Dec 2026 10:18:00 +0000</pubDate>
-<description>At least 12 people have died and rescuers continue to search for the dozens missing after intense flooding hit the western Ecuadorian coast, fuelled by a particularly powerful El Nino.</description>
+<description>At least 22 people have died after intense flooding hit the western Ecuadorian coast, fuelled by a particularly strong El Nino.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-flooding_7438107.jpg?20261220102154" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-flooding_7438107.jpg?20261220102154" medium="image"/>
 </item>
@@ -345,17 +378,6 @@
 <media:content url="https://s.france24.com/media/display/75f5112c-fc53-11f1-a085-216aed18483f/w:1024/p:16x9/EN-20261220-081056-081223-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>4 million Americans have no vote in Congress. Who represents them?</title>
-<link>https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress</link>
-<guid isPermaLink="false">2771b46878ee2474141a6d7bb6728184e7dd43b4e9615fda2bebbdbf037ad857</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
-<description>Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg" medium="image"/>
-</item>
-<item>
 <title>What to know about Trump Accounts — and their $1,000 gift</title>
 <link>https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift</link>
 <guid isPermaLink="false">1814f23a8005e42db24bf44728154333c087f3aa1dd641f5292d81bea774596b</guid>
@@ -367,6 +389,17 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg" medium="image"/>
 </item>
 <item>
+<title>4 million Americans have no vote in Congress. Who represents them?</title>
+<link>https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress</link>
+<guid isPermaLink="false">2771b46878ee2474141a6d7bb6728184e7dd43b4e9615fda2bebbdbf037ad857</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+<description>Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg" medium="image"/>
+</item>
+<item>
 <title>Ecuador searches for the missing after heavy rains turbocharged by El Niño</title>
 <link>https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o</link>
 <guid isPermaLink="false">97c874943d23f2c82ce0831d8de38046570c760123b7ab0537c63d5b20e411f3</guid>
@@ -376,17 +409,6 @@
 <description>Rescuers searched Saturday for survivors in a coastal town battered by heavy rains fueled by a particularly powerful El Niño, Ecuador’s President Daniel Noboa said on X.</description>
 <enclosure url="https://s.france24.com/media/display/75e1f280-fc54-11f1-8252-dda51d11c6f2/w:1024/p:16x9/EN-20261220-081649-081828-CS.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/75e1f280-fc54-11f1-8252-dda51d11c6f2/w:1024/p:16x9/EN-20261220-081649-081828-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Israel PM vows no 'surrender' after violent anti-government protests</title>
-<link>https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests</link>
-<guid isPermaLink="false">dd94aaf2e93659382c54322e47068dfeeeedb70ea78422d966f9d2c935667399</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 20 Dec 2026 09:52:08 +0000</pubDate>
-<description>Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would "not surrender" after protests against his government the night before descended into chaotic violence.</description>
-<enclosure url="https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg" medium="image"/>
 </item>
 <item>
 <title>Congress approves sweeping overhaul of college sports, sending it to Trump</title>
@@ -436,7 +458,7 @@
 <title>Dozens of protesters arrested and police injured in Israel clashes</title>
 <link>https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972</link>
 <guid isPermaLink="false">3446079a08feca8f731755ad005c56782435db4cc37e92a05bf4961e95580711</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Sun, 20 Dec 2026 01:55:00 +0000</pubDate>
 <description>At least 45 protesters were arrested and dozens of police officers were injured following anti-government demonstrations in Israel.</description>
@@ -774,17 +796,6 @@
 <media:content url="https://s.abcnews.com/images/US/261218_gmafl_real_doom_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Bondi inquiry finds no intelligence failure before deadly attack on Jewish event</title>
-<link>https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223</link>
-<guid isPermaLink="false">04f7212c87f4de82c5d9dc09ddd154d51d7724c18639583fb40f03d3c0e78e86</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Fri, 18 Dec 2026 08:56:00 +0000</pubDate>
-<description>An inquiry into the mass shooting at Bondi Beach has found "no reasonable basis" that intelligence agencies or more police could have prevented it.</description>
-<enclosure url="https://e3.365dm.com/25/12/1920x1080/skynews-bondi-beach-shooting_7109666.jpg?20261218101213" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/25/12/1920x1080/skynews-bondi-beach-shooting_7109666.jpg?20261218101213" medium="image"/>
-</item>
-<item>
 <title>India mine explosion deaths rise as hopes fade of finding survivors</title>
 <link>https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199</link>
 <guid isPermaLink="false">cf0705e8212046a1b94d3bab4eddbdb71cf55b745226443959528db456f18001</guid>
@@ -794,17 +805,6 @@
 <description>The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-india-mine_7436284.jpg?20261218072041" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-india-mine_7436284.jpg?20261218072041" medium="image"/>
-</item>
-<item>
-<title>House Ethics Committee sends criminal referral to DOJ from Rep. Ogles investigation</title>
-<link>https://abcnews.com/Politics/house-ethics-committee-sends-criminal-referral-substantial-evidence/story?id=139022221</link>
-<guid isPermaLink="false">ec4a0fcea84f478f1e8624dd39c1f617e9be8028588304609258f8d5cae35098</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 18 Dec 2026 03:02:36 +0000</pubDate>
-<description>House Ethics Committee refers “substantial evidence” to DOJ from its investigation into Rep. Andy Ogles over allegations he violated federal campaign finance law.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/Ogles-1-ap-er-261217_1797550285695_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/Ogles-1-ap-er-261217_1797550285695_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Israel approves new West Bank settler plans - but orders illegal homes evacuation</title>
