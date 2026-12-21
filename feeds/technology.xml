@@ -4,6 +4,479 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>EFF's new browser extension strips Google and Bing down to Just the Links</title>
+<link>https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links</link>
+<guid isPermaLink="false">22e1f6861ce3a7b166b496b021a8dcd5a2fe17b2b963afa0af52b066faf6f58a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 22:11:56 +0000</pubDate>
+<description>A clever workaround strips AI summaries while preserving useful search tools.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png" medium="image"/>
+</item>
+<item>
+<title>US House unanimously passes export-control bill in emphatic rebuke to Trump</title>
+<link>https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips</link>
+<guid isPermaLink="false">509b1981b9bef610c3c25bb01cb59ac9401ff42c171698c4e3560bc8ef83ded0</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:56:24 +0000</pubDate>
+<description>Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0eb827617114a0c3b9f62a0c82400d96" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0eb827617114a0c3b9f62a0c82400d96" medium="image"/>
+</item>
+<item>
+<title>Congress Just Took the AI Chip War Against China Into Its Own Hands</title>
+<link>https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands</link>
+<guid isPermaLink="false">fb7af1fe1ae44862e29d53abf2fc25b9978c0b2806cf7949c5f6924312aeb7c1</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:52:38 +0000</pubDate>
+<description>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</description>
+<enclosure url="https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg" medium="image"/>
+</item>
+<item>
+<title>Vibe coders take on Strava's $80 "Year in Sport" paywall</title>
+<link>https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall</link>
+<guid isPermaLink="false">f680862713cb64f821dec7a4ffce4f090a9a2f2f74856efd4c2491465e7eda92</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:44:38 +0000</pubDate>
+<description>Developers are turning free data export into shareable cards.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg" medium="image"/>
+</item>
+<item>
+<title>Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards</title>
+<link>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</link>
+<guid isPermaLink="false">dce3c12c9b39a129f27ee58c227d096f9b7f5576fef349f1d9978a296a9c00bf</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:42:20 +0000</pubDate>
+<description>With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Epic Games bans the use of its game code and content for AI training</title>
+<link>https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training</link>
+<guid isPermaLink="false">9259c76d31a31b249a6d3f1ead742dcddc76d05531059d650b71753d2a3c63a5</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:33:20 +0000</pubDate>
+<description>But the company's still using AI to make its own stuff.</description>
+<enclosure url="https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg" medium="image"/>
+</item>
+<item>
+<title>Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie</title>
+<link>https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie</link>
+<guid isPermaLink="false">dd38b6277f8d10547dbdc0f598ef9fe149fde67d3d000e3881c6ed0ebe658046</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:31:05 +0000</pubDate>
+<description>There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg" medium="image"/>
+</item>
+<item>
+<title>GPT-6.2 Cyber is really good at make-me-root exploit chains</title>
+<link>https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047</link>
+<guid isPermaLink="false">fe33975f5832f2d5fbcd96b101426ed349816bef31ab584c1ddfed274ca7cf31</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:18:51 +0000</pubDate>
+<description>The model is the problem and the solution</description>
+<enclosure url="https://image.theregister.com/?imageId=5318062&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318062&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>When AI can outthink us, what still makes humans special?</title>
+<link>https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special</link>
+<guid isPermaLink="false">e38ddb4ae88d827ad1b56805f9fc57b2112b67a5b00d094791bc1a58930b44d1</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:08:03 +0000</pubDate>
+<description>A Catholic philosopher offers an alternative to Silicon Valley's moral vision.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>How the RAM crisis is destroying budget-friendly tech</title>
+<link>https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech</link>
+<guid isPermaLink="false">ac2a9e38efb318f57297e49f30f3997df6a5d1985f123871e34e76689ad2d85b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+<description>The days of the cheap Android smartphone are coming to an end.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg" medium="image"/>
+</item>
+<item>
+<title>The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored</title>
+<link>https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended</link>
+<guid isPermaLink="false">bb9753572b722e640dbc0fffeefebaee379ecdf4cd0e1872759f81d8ed486c64</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 20:50:41 +0000</pubDate>
+<description>After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Robots build solar farms as US solar power growth faces labor shortage</title>
+<link>https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage</link>
+<guid isPermaLink="false">400b2fc5afa9f723ea37fbbd5ac773b3cba779ba71487d2bb7f0f7c656cc496a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 20:29:59 +0000</pubDate>
+<description>One robot can install 600 solar panels per day in tandem with a human coworker.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>The 13 Best Gifts for the Techie in Your Life (2026)</title>
+<link>https://www.wired.com/story/best-tech-gifts-2026</link>
+<guid isPermaLink="false">1e8c2fa84cbeba640f14f27a02fb9f1f9bfc97b6771d9c773799a2f1352d141b</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 20:15:00 +0000</pubDate>
+<description>Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.</description>
+<enclosure url="https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg" medium="image"/>
+</item>
+<item>
+<title>Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know</title>
+<link>https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word</link>
+<guid isPermaLink="false">2fe6bb531871b55b82a31fa21966a387b761c907a2a49d49bb49e058049d3cd2</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 20:01:35 +0000</pubDate>
+<description>Samsung appears to be planning to give Galaxy phones a new wake word.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions</title>
+<link>https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown</link>
+<guid isPermaLink="false">5e108f7e307de4e5ec63f2bbcce15b44b0535404cea6d922cfe2b1c4918a8278</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:42:34 +0000</pubDate>
+<description>The company said its six-week training pause did not apply to these releases.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI dangles experimental models in front of ROI-thirsty enterprises</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017</link>
+<guid isPermaLink="false">57eaba4ae86a76e08b97805b42a3b2d937e03bd15b27c2c6f7ba9201f0252b06</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:22:25 +0000</pubDate>
+<description>Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more</description>
+<enclosure url="https://image.theregister.com/?imageId=249462&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=249462&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>AT&amp;T will pay out millions of dollars following two massive data breaches</title>
+<link>https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches</link>
+<guid isPermaLink="false">da7ebf739cb4811512e00cf01332b79bb26f1fcc2eaccb0710704edb4e8c3974</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:22:04 +0000</pubDate>
+<description>This is to settle allegations that the company failed to protect customer data.</description>
+<enclosure url="https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg" medium="image"/>
+</item>
+<item>
+<title>Private companies will land astronauts on the Moon. But who's calling the shots?</title>
+<link>https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots</link>
+<guid isPermaLink="false">4e5d42739ff9c684bd69b66101e3eeeea72bb0216066e4a22b90c9cabe11f414</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:11:18 +0000</pubDate>
+<description>Agency chief highlights the need for NASA to maintain "command and control" of lunar operations.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Democrats want to expose terms of shady Trump deals buying stakes in tech firms</title>
+<link>https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms</link>
+<guid isPermaLink="false">ef1c26e6c901854abef451028609b022e6fe2fbbcabd2f55da15949a9da35a60</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:08:04 +0000</pubDate>
+<description>No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic debuts new models with controversial restrictions on AI research</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
+<guid isPermaLink="false">48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+<description>On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Why this Nintendo handheld console was rarely seen in the US</title>
+<link>https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us</link>
+<guid isPermaLink="false">793738f106cbc089a157d160ed8524000d8e8c6e9611428e0a88a9af73744005</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+<description>Between the Gameboy and the Gameboy Color, there was another variant.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg" medium="image"/>
+</item>
+<item>
+<title>How much does a refurbished PlayStation 5 typically cost?</title>
+<link>https://www.engadget.com/2346276/how-much-refurbished-ps5-costs</link>
+<guid isPermaLink="false">6f5b72e914f5fc4c23b7da735b318ef203f7ec4c0d33dd0d0ca4aa7dc9f7f060</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 18:15:00 +0000</pubDate>
+<description>Is a refurbished PS5 worth buying? What are your other options?</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg" medium="image"/>
+</item>
+<item>
+<title>A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance</title>
+<link>https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance</link>
+<guid isPermaLink="false">56bce91999814c7475ac82458a225a48aceb22fd7f888b0f78e1e81e52709012</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 18:11:26 +0000</pubDate>
+<description>At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.</description>
+<enclosure url="https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg" medium="image"/>
+</item>
+<item>
+<title>The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas</title>
+<link>https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale</link>
+<guid isPermaLink="false">0c0730cd14b6c1c4aba5cf192d206e5f3c2d457af599f5f32ce6f0df0bf80b76</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:57:29 +0000</pubDate>
+<description>With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 ways your AirPods changed with iOS 27</title>
+<link>https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27</link>
+<guid isPermaLink="false">4b87587793f081358ef4b2998b042bef7f91f848071d5a051f9e98aa62040cd3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:45:00 +0000</pubDate>
+<description>What new features does iOS 27 bring to your AirPods?</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg" medium="image"/>
+</item>
+<item>
+<title>In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search</title>
+<link>https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968</link>
+<guid isPermaLink="false">462ce2aa7605b339ec7c42b2abff455522df506ff853212318b3d3822f8b6372</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:33:00 +0000</pubDate>
+<description>Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more</description>
+<enclosure url="https://image.theregister.com/?imageId=1680907&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1680907&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Coinbase customers’ identity verification data was exposed in a data breach</title>
+<link>https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix</link>
+<guid isPermaLink="false">d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:22:16 +0000</pubDate>
+<description>Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>OpenAI just announced a program that will give select companies access to its most advanced models</title>
+<link>https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models</link>
+<guid isPermaLink="false">1d7650d68e805c5162b0b01a9e994810e8b4ee199b3f86b86cf1b262302ea909</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:17:57 +0000</pubDate>
+<description>It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.</description>
+<enclosure url="https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg" medium="image"/>
+</item>
+<item>
+<title>Smart TV updates aren't always for your benefit — Here's why</title>
+<link>https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit</link>
+<guid isPermaLink="false">7c6c697d3d18924d17a1ba2fa59b92a1d847887a4325f2c78995995b465f99ca</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:15:00 +0000</pubDate>
+<description>Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.</description>
+<enclosure url="https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg" medium="image"/>
+</item>
+<item>
+<title>More ChatGPT users can try Skydive AI agent for free, with some caveats</title>
+<link>https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access</link>
+<guid isPermaLink="false">6857fbde64007ebe7781878646ee260a630f5512c40d32da7c5d426c3f43cba7</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:04:07 +0000</pubDate>
+<description>ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" medium="image"/>
+</item>
+<item>
+<title>We may have spotted a cluster of the Universe's first stars</title>
+<link>https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars</link>
+<guid isPermaLink="false">0f38a2d556dad20605655ff222807e44317415725cabb0dc0fb41a3a6f1ed655</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:54:31 +0000</pubDate>
+<description>The earliest stars were built with little beyond hydrogen and helium.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg" medium="image"/>
+</item>
+<item>
+<title>What features should you look for when buying a vehicle phone mount?</title>
+<link>https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for</link>
+<guid isPermaLink="false">c383bf30ae8af024369c5576465b8c7b4d56de6f890271b4ae1f25a37fa1d368</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:45:00 +0000</pubDate>
+<description>If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg" medium="image"/>
+</item>
+<item>
+<title>Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain</title>
+<link>https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945</link>
+<guid isPermaLink="false">172521f9f136d68bae0618a0e77499bd5ce15fea0cfbfbfa06cd998b2aa5d34d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:31:00 +0000</pubDate>
+<description>AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead</description>
+<enclosure url="https://image.theregister.com/?imageId=259509&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=259509&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed</title>
+<link>https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed</link>
+<guid isPermaLink="false">b24b5a13f83c5aec6dfeed788b70c8c0c9d98fe07b5a6625ab4adaf0f8d6fced</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:23:31 +0000</pubDate>
+<description>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.</description>
+<enclosure url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" medium="image"/>
+</item>
+<item>
+<title>What is CPU clock speed, and how much does it matter for real-world performance?</title>
+<link>https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance</link>
+<guid isPermaLink="false">e81539e22104039bab4c262f831b16f6fe0ecbda4bddd83391bf56645238d22c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:15:00 +0000</pubDate>
+<description>Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-cpu-clock-speed-and-how-much-does-it-matter-for-real-world-performance/l-intro-1797277754.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-cpu-clock-speed-and-how-much-does-it-matter-for-real-world-performance/l-intro-1797277754.jpg" medium="image"/>
+</item>
+<item>
+<title>Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe</title>
+<link>https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe</link>
+<guid isPermaLink="false">6abe80035d7ba9116568ef5cdf4fe60f7ddf62364e3059dfa201164bc880f1ab</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:00:33 +0000</pubDate>
+<description>600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs</title>
+<link>https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236</link>
+<guid isPermaLink="false">419c961fd321dcde2edc51d2fb006dcbffe281ce33f54a9ea2ecd51c174cdb59</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<description>SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.</description>
+<enclosure url="https://image.theregister.com/?imageId=5317398&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317398&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>More Xbox Elite 3 controller leaks reveal customizable faceplates</title>
+<link>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</link>
+<guid isPermaLink="false">0f09c722e1f112c86f392a07f4fe446fda3f7fcdb5725ea6defcaa62f7323bf3</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:45:26 +0000</pubDate>
+<description>New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 reasons why your MagSafe wallet won't stay attached (And how to fix it)</title>
+<link>https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach</link>
+<guid isPermaLink="false">73caee9b256046d07f218f52f71257c9a47068cebec5391b119e7160b8b45866</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:45:00 +0000</pubDate>
+<description>Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg" medium="image"/>
+</item>
+<item>
+<title>The AirPods Max 2 are still down to their lowest price</title>
+<link>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</link>
+<guid isPermaLink="false">9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:42:24 +0000</pubDate>
+<description>It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Failed December update install? Microsoft suggests the nuclear option: reinstall Windows</title>
+<link>https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933</link>
+<guid isPermaLink="false">6a8edc9e1bdfe50290c5ee977116727aa8dd27f45dbef7dd25cad818c93cab26</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:39:00 +0000</pubDate>
+<description>The last resort if all else fails to cure your 99% hang. Sounds familiar...</description>
+<enclosure url="https://image.theregister.com/?imageId=228060&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=228060&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>This off-road Aston Martin is Fernando Alonso’s new race car</title>
+<link>https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car</link>
+<guid isPermaLink="false">6a3c5b12b96baa8ce1814a40cea525eee9126b87f598af725c5706cdb3625be4</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:19:10 +0000</pubDate>
+<description>A grueling race of almost 5,000 miles is just the thing to forget F1 misery.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+<link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
+<guid isPermaLink="false">50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<description>This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
 <title>The cost of flat-screen TVs in 1998 vs. 2026</title>
 <link>https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost</link>
 <guid isPermaLink="false">db56ff79b2d233c1119f627c263354e08521afa5475fac5fb4ee3803c2130b40</guid>
@@ -132,8 +605,8 @@
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 12:35:50 +0000</pubDate>
 <description>Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5b9f3d10c0e0a5bcb0dc44a6168f41ca" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5b9f3d10c0e0a5bcb0dc44a6168f41ca" medium="image"/>
+<enclosure url="https://i.guim.co.uk/img/media/034a1df97c69e57a8a6fef07ea2b094e189637cb/822_0_6383_5107/master/6383.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee31ff774d397a135473af78de2f064e" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/034a1df97c69e57a8a6fef07ea2b094e189637cb/822_0_6383_5107/master/6383.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee31ff774d397a135473af78de2f064e" medium="image"/>
 </item>
 <item>
 <title>Senate unanimously passes bill to curb AI chip exports amid China concerns</title>
@@ -202,17 +675,6 @@
 <media:content url="https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg" medium="image"/>
 </item>
 <item>
-<title>We’re getting a Halo movie and Warcraft TV series</title>
-<link>https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series</link>
-<guid isPermaLink="false">e5f8765ed684959f46e51152fb9d6a0878e959325e3f18f24b77cb9cc0c85ccb</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:53:59 +0000</pubDate>
-<description>Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about "the first-ever Halo feature film" announced by Xbox on Friday, but Skydance says the Warcraft series will build […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Best Smart Chess Boards (2026): Chessnut, Millennium, and More</title>
 <link>https://www.wired.com/story/best-smart-chess-boards</link>
 <guid isPermaLink="false">73bac25e0b60ab8b928eb9ff85ad47c05f0df6a7fac4de12fb67408a9906caca</guid>
@@ -246,6 +708,17 @@
 <media:content url="https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg" medium="image"/>
 </item>
 <item>
+<title>Rich People Can’t Buy Elections Like They Used To</title>
+<link>https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations</link>
+<guid isPermaLink="false">63986b3442c364cae026faef07d399fa505c2f6b0a2f2a2a01450a548e5c7f28</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.</description>
+<enclosure url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" medium="image"/>
+</item>
+<item>
 <title>‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare</title>
 <link>https://www.wired.com/story/expired-tired-wired-smartglasses-ethics</link>
 <guid isPermaLink="false">dafe3f536bd6fac1d61c77ee191a23bb71b6458f8ca689906389049bbc7014b7</guid>
@@ -277,17 +750,6 @@
 <description>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</description>
 <enclosure url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" medium="image"/>
-</item>
-<item>
-<title>Rich People Can’t Buy Elections Like They Used To</title>
-<link>https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations</link>
-<guid isPermaLink="false">63986b3442c364cae026faef07d399fa505c2f6b0a2f2a2a01450a548e5c7f28</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.</description>
-<enclosure url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" medium="image"/>
 </item>
 <item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
@@ -389,17 +851,6 @@
 <media:content url="https://i.guim.co.uk/img/media/561681f84fe886223335296c8c60005dbd616d55/1068_680_6349_5080/master/6349.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bf966934d9b6eca6d9dccaba2231780f" medium="image"/>
 </item>
 <item>
-<title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-<guid isPermaLink="false">07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
-<description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>5 important Microsoft 365 security settings you should set up</title>
 <link>https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up</link>
 <guid isPermaLink="false">501262fdfb90dbd169bf6f2718404dcd4fb8d90af006da5653d7cfb0b11dc8ed</guid>
@@ -422,17 +873,6 @@
 <media:content url="https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg" medium="image"/>
 </item>
 <item>
-<title>How you can give your old Apple Watch a new purpose around your home</title>
-<link>https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home</link>
-<guid isPermaLink="false">079eebdce5f9de4594983a56fb47978ebb801bb904f3c256c5efeba89da37de4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 00:30:00 +0000</pubDate>
-<description>Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg" medium="image"/>
-</item>
-<item>
 <title>US Senate passes export-control bill amid Nvidia concerns</title>
 <link>https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia</link>
 <guid isPermaLink="false">fd8075ce181970da7ad9b9f50ba164c474c8db8161b0145005492dc1930131cd</guid>
@@ -442,61 +882,6 @@
 <description>Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=80cdb9dcb37318f0d91dff82b5ecbfe4" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=80cdb9dcb37318f0d91dff82b5ecbfe4" medium="image"/>
-</item>
-<item>
-<title>8 popular '90s gadgets you can still experience today</title>
-<link>https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today</link>
-<guid isPermaLink="false">0dbf56a4db0cb9562a16792294cc34a4b97cbc325dd6b60a7aae38fb09f9deed</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 00:15:00 +0000</pubDate>
-<description>There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.</description>
-<enclosure url="https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg" medium="image"/>
-</item>
-<item>
-<title>How to back up your Android phone files to a USB flash drive</title>
-<link>https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive</link>
-<guid isPermaLink="false">43ef012903f90f6424e72f0316b78638fb2aa07f0ca039b4bee0ef812cb426b1</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>Here's where to find your photos, videos and downloads.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg" medium="image"/>
-</item>
-<item>
-<title>Which automakers are planning to use CarPlay Ultra?</title>
-<link>https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra</link>
-<guid isPermaLink="false">6ccee15420838274059c8812905da85fab356a161190bfb74a574ae5ddfff1a1</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 23:30:00 +0000</pubDate>
-<description>Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.</description>
-<enclosure url="https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg" medium="image"/>
-</item>
-<item>
-<title>Why Windows updates take so long (and how to make the next one faster)</title>
-<link>https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster</link>
-<guid isPermaLink="false">524bb7f561fb28f3c80f904e5eb88e8597303fb64b50f30421ac269f2ceb5af4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description>Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg" medium="image"/>
-</item>
-<item>
-<title>Tesla's Cybertruck is winding down in production but gearing up in the used market</title>
-<link>https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth</link>
-<guid isPermaLink="false">9e384bf9f701af1b638a22b23716f0bde24052a8fdca4e683c65a66527932a04</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 22:30:00 +0000</pubDate>
-<description>The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.</description>
-<enclosure url="https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg" medium="image"/>
 </item>
 <item>
 <title>Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan</title>
@@ -510,78 +895,12 @@
 <media:content url="https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d068d41d85a4e469fa886a0dd702de82" medium="image"/>
 </item>
 <item>
-<title>Why iOS is hiding an invisible watermark in your AI-edited photos</title>
-<link>https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos</link>
-<guid isPermaLink="false">2d7094a2661135d00b316bb7835370d5fe6135a79dd77f9f104c0295c2ee3b65</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-<description>Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg" medium="image"/>
-</item>
-<item>
-<title>5 Apple CarPlay workarounds to try when your iPhone loses service</title>
-<link>https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service</link>
-<guid isPermaLink="false">14b4d3d54f5f7af79e279bc30d37675c0f2059c3b0d1cf29f9ce5fc10a462740</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
-<description>There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple's iOS won't autocorrect certain words and phrases for you — here's why</title>
-<link>https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list</link>
-<guid isPermaLink="false">00cb4a4f1229ea91eff0cb41657dcb00f79a7d654893f066aed3e4773da39d0d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 20:30:00 +0000</pubDate>
-<description>A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.</description>
-<enclosure url="https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg" medium="image"/>
-</item>
-<item>
-<title>5 signs you need to replace your home security camera</title>
-<link>https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera</link>
-<guid isPermaLink="false">ac937e2bdf8fb4c37d5a98f11bc6d898a3265ebd70c7cef3b4743b8c66e99cce</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 20:00:00 +0000</pubDate>
-<description>Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg" medium="image"/>
-</item>
-<item>
-<title>5 underrated Xbox Series X features you'll want to use</title>
-<link>https://www.engadget.com/2345346/underrated-xbox-series-x-features</link>
-<guid isPermaLink="false">8f8fea99a72ee9a34aa739f1a97d2e669201846bf684e268515f8c695d06c484</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 19:45:00 +0000</pubDate>
-<description>The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg" medium="image"/>
-</item>
-<item>
-<title>The Verge’s 2026 holiday gift guide</title>
-<link>https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</link>
-<guid isPermaLink="false">b8bb9b15845ecf137424a2171032fb11b54c6dd47e6b3783f89a3818981fdf5c</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
-<description>Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it</title>
 <link>https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal</link>
 <guid isPermaLink="false">67c15c1960cb9fbdd18538a2859dfd518f229fea75c6223fcf698cc69971f7f3</guid>
 <source>ZDNET</source>
 <category>technology</category>
-<pubDate>Sun, 20 Dec 2026 14:41:34 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 14:41:35 +0000</pubDate>
 <description>This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg" medium="image"/>
@@ -609,17 +928,6 @@
 <media:content url="https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bab3bde1c42664b809b30233bcf1c8b7" medium="image"/>
 </item>
 <item>
-<title>Sonos’ original Ace headphones are a great buy at $120 off</title>
-<link>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</link>
-<guid isPermaLink="false">4e6206119ca855f2fc72df479c752713d274e18e142f5f8832efe312637a325e</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-<description>The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Go vs. Rust: PlanetScale programmer helps you pick your poison</title>
 <link>https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840</link>
 <guid isPermaLink="false">55d2f5e46748d80410ec2f2379c5358842de6e16ce069c39e8909d94895eaee7</guid>
@@ -629,17 +937,6 @@
 <description>Sluggish builds or garbage-collected chaos</description>
 <enclosure url="https://image.theregister.com/?imageId=5317854&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317854&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>The US is supercharging car dependency</title>
-<link>https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit</link>
-<guid isPermaLink="false">f10cdb5d9781640c6011515c6e355f956a8d0b22732a5502d7941fb793455501</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
-<description>This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models</title>
@@ -684,17 +981,6 @@
 <description>Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.</description>
 <enclosure url="https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg" medium="image"/>
-</item>
-<item>
-<title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-<guid isPermaLink="false">8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-<description>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>The US Has a Poop Problem, and Congress Just Made It Worse</title>
@@ -769,20 +1055,9 @@
 <source>Ars Technica</source>
 <category>technology</category>
 <pubDate>Sat, 19 Dec 2026 21:46:30 +0000</pubDate>
-<description>The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc</description>
+<description>The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" medium="image"/>
-</item>
-<item>
-<title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
-<link>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</link>
-<guid isPermaLink="false">a653e8f5d852eb30f0d0471956384bc96adc37e652c12df35851ebc63abcceba</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-<description>With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’</title>
@@ -794,17 +1069,6 @@
 <description>Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81aede96cd4cc49ea1c31bec9a61a76e" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81aede96cd4cc49ea1c31bec9a61a76e" medium="image"/>
-</item>
-<item>
-<title>The Verge’s 2026 holiday gift guide for kids</title>
-<link>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</link>
-<guid isPermaLink="false">6646cf908f01007540e2e2ac8df98f4e67c43a452f9cb62da15bd1c672e453f6</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-<description>Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>A four-week hunger strike in San Francisco, over AI safety standards, comes to an end</title>
@@ -1082,17 +1346,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317825&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Foxfire is the key to this wooden necklace's green glow</title>
-<link>https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood</link>
-<guid isPermaLink="false">c64a5891b80b37d42342bb10fc822960d469b05e00392c714bbf47a34bbf34ec</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 19:40:03 +0000</pubDate>
-<description>Fungi feed on decaying wood and generate chemical reactions that emit a green glow.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown</title>
 <link>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</link>
 <guid isPermaLink="false">ffd356a741eaf93bb4ef25da90ced5340e4413db876c6d23bb948a093552f7ff</guid>
@@ -1115,17 +1368,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg" medium="image"/>
 </item>
 <item>
-<title>Dozens of ICE critics may be unmasked as judge declines to block data demands</title>
-<link>https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands</link>
-<guid isPermaLink="false">534bc88362a16a2f118f9f0f37aed56b3f0ccb4e1ea9c2c9502f9c87e69481f0</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 18:41:54 +0000</pubDate>
-<description>DHS will get names of anonymous ICE critics but can’t look until a judge okays it.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop</title>
 <link>https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773</link>
 <guid isPermaLink="false">33fc4dcdafb2ce9201ee7ce47f73c876d0a7079a206c6a5b2921f93830525a6b</guid>
@@ -1137,17 +1379,6 @@
 <media:content url="https://image.theregister.com/?imageId=229535&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
-<link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs</link>
-<guid isPermaLink="false">e5289e3843955dea23896663feed5a90619cdd0a0c825f641ddd02775eb82dc2</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 17:59:32 +0000</pubDate>
-<description>Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>I gave my iPhone a classic iPod makeover – try it for free</title>
 <link>https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod</link>
 <guid isPermaLink="false">19a3376af0317bfc7b488ffa6e7e7e57fa57b12322603e74bfaadf40f977af49</guid>
@@ -1157,50 +1388,6 @@
 <description>A new app lets you turn your iPhone music library into the iPod interface of your choice.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg" medium="image"/>
-</item>
-<item>
-<title>Reminder: Donate to win swag in our annual Charity Drive sweepstakes</title>
-<link>https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20</link>
-<guid isPermaLink="false">f4280ccfb6c9171ad0771a6152bd42322ef3ddec5ee40d4e846f84de09db5d4b</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 17:45:32 +0000</pubDate>
-<description>Help raise a charity haul that's already near $9,000 in just a few days.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg" medium="image"/>
-</item>
-<item>
-<title>A new era of meaner, stealthier payment card skimming attacks is dawning</title>
-<link>https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way</link>
-<guid isPermaLink="false">076321db589fdd4c34ab45492e712b0fdc641406149c031a970837900c8cef67</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 17:23:52 +0000</pubDate>
-<description>A raft of reports document that more than 100 sites have been infected in recent weeks.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthropic wants to solve biology. It needs scientists’ help.</title>
-<link>https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help</link>
-<guid isPermaLink="false">90732c7d18e0c6a65a97811e1cd8199e35332ca0e1a173930e6618e08c58a475</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 17:00:22 +0000</pubDate>
-<description>A new program offers up to $100 million to pursue biology conjectures generated by Claude.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Edible "battery noodles" used to power implants</title>
-<link>https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants</link>
-<guid isPermaLink="false">08017e187d19092ea6273c80e022595a68fba4fd9741a20c63c4d7cd6c659478</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 17:00:17 +0000</pubDate>
-<description>A biodegradable battery noodle can link up with devices in the digestive tract.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>If Google can turn off AI Overviews for school kids, what about the rest of us?</title>
@@ -1236,17 +1423,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" medium="image"/>
 </item>
 <item>
-<title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
-<link>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option</link>
-<guid isPermaLink="false">6dbaaf2820c5bc2b81d7cc280a6d299b382d4b08d5134058855d29751701932e</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 16:33:45 +0000</pubDate>
-<description>Gemini Helium outclasses Hydrogen while using fewer tokens.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</title>
 <link>https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779</link>
 <guid isPermaLink="false">47bd10ed057b7e1fdf8b3af3694b37cdce011f29c0bf277d8bde744f6e89169d</guid>
@@ -1267,28 +1443,6 @@
 <description>The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</description>
 <enclosure url="https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg" medium="image"/>
-</item>
-<item>
-<title>Smartphones have been two-handed devices for years—wide foldables make it official</title>
-<link>https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official</link>
-<guid isPermaLink="false">828f38ae33ef7541f31bf3b108dd2744d40a5f9a05d8d329f22dadf937a39143</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 15:47:52 +0000</pubDate>
-<description>Is one-handed use obsolete?</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthropic paid UK staff £1.2m on average last year</title>
-<link>https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year</link>
-<guid isPermaLink="false">bc36e9e554bbbfe01d907f4f2f17c81c119f571de29da73d89b908817ab586eb</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 14:57:29 +0000</pubDate>
-<description>AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" medium="image"/>
 </item>
 <item>
 <title>My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off</title>
@@ -1346,17 +1500,6 @@
 <media:content url="https://image.theregister.com/?imageId=5242833&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</title>
-<link>https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis</link>
-<guid isPermaLink="false">d7a9fa2c33f2e5a1c4bda3458c8e49e317316bb92a7e4c6c7725eed1e87e02d9</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 12:00:01 +0000</pubDate>
-<description>"Could there be a spot that could do that without putting the population at risk?"</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting</title>
 <link>https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting</link>
 <guid isPermaLink="false">f2a3f60e9dbbebc7b259e0d5a630240be634cbd39d974896c5f0db6acd99850e</guid>
@@ -1379,17 +1522,6 @@
 <media:content url="https://image.theregister.com/?imageId=246570&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>The Best Internet and Cell Phone Bundles (2026)</title>
-<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
-<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
-<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
-</item>
-<item>
 <title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
 <link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
 <guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
@@ -1399,6 +1531,17 @@
 <description>Sand and water have more in common than you may think.</description>
 <enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Internet and Cell Phone Bundles (2026)</title>
+<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
+<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
+<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
 </item>
 <item>
 <title>20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
@@ -1423,17 +1566,6 @@
 <media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
-<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
-</item>
-<item>
 <title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
 <link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
 <guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
@@ -1443,6 +1575,17 @@
 <description>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</description>
 <enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
+<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
+<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
+<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>Enterprises eye PostgreSQL escape route from Oracle</title>
@@ -1753,28 +1896,6 @@
 <media:content url="https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg" medium="image"/>
 </item>
 <item>
-<title>Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s</title>
-<link>https://www.wired.com/story/mistral-nano-flash-5-ai-models-china</link>
-<guid isPermaLink="false">f227ba0080144c2c55b06801de1c0fd55f095e24043819cdd81da951cdcbc449</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 18:42:51 +0000</pubDate>
-<description>The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.</description>
-<enclosure url="https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg" medium="image"/>
-</item>
-<item>
-<title>AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI</title>
-<link>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors</link>
-<guid isPermaLink="false">ac23c925535a9147f06bc465f1b90c806ce851cd3fe67354fcf574c9c9a4fc60</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 18:16:09 +0000</pubDate>
-<description>The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg" medium="image"/>
-</item>
-<item>
 <title>US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand</title>
 <link>https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437</link>
 <guid isPermaLink="false">4ae319342296d009feea5429226f31fd6b04f003f610540b5b8fe79fc7231f56</guid>
@@ -1791,7 +1912,7 @@
 <guid isPermaLink="false">fa6b027f7fabb3955b5e3b170d64aa1a73c00ec9303df153c0a44c493662f952</guid>
 <source>ZDNET</source>
 <category>technology</category>
-<pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 18:00:14 +0000</pubDate>
 <description>Does the future of computing include keyboards?</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg" medium="image"/>
@@ -1846,7 +1967,7 @@
 <guid isPermaLink="false">c3de372bef94ee225d98a58a49e1a230a068f0dacf4990ed64033ddc0692b5b7</guid>
 <source>ZDNET</source>
 <category>technology</category>
-<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:00:14 +0000</pubDate>
 <description>This upgrade sets the stage for Meta’s VR Glasses launch next spring.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg" medium="image"/>
@@ -1918,17 +2039,6 @@
 <media:content url="https://image.theregister.com/?imageId=248218&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>TikTok Hit With Record $2 Billion Fine for Addictive Design</title>
-<link>https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design</link>
-<guid isPermaLink="false">453de800612e66d7f9376a3a720959ffe1dde9f3119e04e80786604d8f94da27</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 13:10:27 +0000</pubDate>
-<description>The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.</description>
-<enclosure url="https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg" medium="image"/>
-</item>
-<item>
 <title>Oura’s year-end report reveals the workout that dominated 2026</title>
 <link>https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026</link>
 <guid isPermaLink="false">9195bcf51a3cd869870a402baf8603d034514794fce3f5940244c297a71e832c</guid>
@@ -1938,72 +2048,6 @@
 <description>According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg" medium="image"/>
-</item>
-<item>
-<title>MySQL database dump left online for anyone to download</title>
-<link>https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143</link>
-<guid isPermaLink="false">d5a58d4deb99caf663a7826ca40b966619f3d3d989d3b2b2350ae4a41345a149</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 12:27:00 +0000</pubDate>
-<description>Don't put your .sql backups in the public web root</description>
-<enclosure url="https://image.theregister.com/?imageId=5317152&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317152&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Hackers net Liverpool FC fans' personal data in Yotpo break-in</title>
-<link>https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253</link>
-<guid isPermaLink="false">94119049ebd7a92d133293e41f391a01598cbe2e219a140928a685990d8282ae</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 11:43:00 +0000</pubDate>
-<description>Wimbledon also hit as e-commerce outfit urges customers to rotate API keys</description>
-<enclosure url="https://image.theregister.com/?imageId=5317262&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317262&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>UK plans £150 BBC fee – even for households that don't watch</title>
-<link>https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241</link>
-<guid isPermaLink="false">ae3476510ec3679180b6c7d7b668f45046cf647ec5276852d77a7fa8b635994e</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 11:13:54 +0000</pubDate>
-<description>Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation</description>
-<enclosure url="https://image.theregister.com/?imageId=261547&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=261547&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Windows kept orphaned notification icons hanging around to shame badly behaved apps</title>
-<link>https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074</link>
-<guid isPermaLink="false">7ec2c67aead535c6cf59f4017e4946c5079a7dbe1f7639d55ad354e84d0a9905</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 10:15:00 +0000</pubDate>
-<description>Must have been a lot of red faces in Redmond...</description>
-<enclosure url="https://image.theregister.com/?imageId=247653&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=247653&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Kids' card details caught up in HyperJar payment processor breach</title>
-<link>https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049</link>
-<guid isPermaLink="false">375185eb1650619ed501c72e07fb297599eb2ebaf31c7aa54b5beec2203c0716</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
-<description>Prepaid provider won't name affected partner or say how many customers were exposed</description>
-<enclosure url="https://image.theregister.com/?imageId=5317056&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317056&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Redis recovering after attackers creamed creds, boosted backups</title>
-<link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
-<guid isPermaLink="false">ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
-<description>Database outfit confident this didn’t escalate to a supply chain attack</description>
-<enclosure url="https://image.theregister.com/?imageId=1624827&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1624827&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Strava’s new chatbot will discuss your fitness data with you</title>
@@ -2066,43 +2110,10 @@
 <guid isPermaLink="false">283eb9777d7959181cec07a28987d9a3826b74e145e7bb4af0127136321c1d4d</guid>
 <source>ZDNET</source>
 <category>technology</category>
-<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 14:00:11 +0000</pubDate>
 <description>AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg" medium="image"/>
-</item>
-<item>
-<title>How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift</title>
-<link>https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026</link>
-<guid isPermaLink="false">59b1500fe8797eed192a4683d8fd8314acb334a50d587a2a02ad378c5bb6748c</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
-<description>Are you talking to ChatGPT about your personal life?</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg" medium="image"/>
-</item>
-<item>
-<title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
-<link>https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival</link>
-<guid isPermaLink="false">e3cd2227cc4cefef81b091c90cc04f2480a7d404acc0d4fdf67f5c645d78c88f</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:23:38 +0000</pubDate>
-<description>The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg" medium="image"/>
-</item>
-<item>
-<title>Report: 95% of businesses use AI, but only 10% have the security to back it up</title>
-<link>https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness</link>
-<guid isPermaLink="false">d0015db922e342ea13421762c324a1c11bb07f060851968b02d55e6855290909</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 18:30:20 +0000</pubDate>
-<description>AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" medium="image"/>
 </item>
 <item>
 <title>‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?</title>
