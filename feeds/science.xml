@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.</title>
+<link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html</link>
+<guid isPermaLink="false">3fef4724e2ef7e639c9812272561fb718ce6b3410920188b08c1ff0c5e1528a3</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Mon, 21 Dec 2026 02:46:13 +0000</pubDate>
+<description>Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.</description>
+<enclosure url="https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" medium="image"/>
+</item>
+<item>
 <title>Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)</title>
 <link>https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video</link>
 <guid isPermaLink="false">2f6a4714783fadc48323320564da877274958399baadd2233ca2ae5b749d6b3b</guid>
@@ -257,17 +268,6 @@
 <media:content url="https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048" medium="image"/>
 </item>
 <item>
-<title>Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.</title>
-<link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html</link>
-<guid isPermaLink="false">3fef4724e2ef7e639c9812272561fb718ce6b3410920188b08c1ff0c5e1528a3</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 22:19:43 +0000</pubDate>
-<description>Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.</description>
-<enclosure url="https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" medium="image"/>
-</item>
-<item>
 <title>'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book</title>
 <link>https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book</link>
 <guid isPermaLink="false">aab0191f8b424c5d5fe59fc378cf51c014896986197f35650596cb338b9f775f</guid>
@@ -449,7 +449,7 @@
 <guid isPermaLink="false">746f1ab428c7e406f8fd6a53363b00f43872b0809cb7ef29c46810b5a2439319</guid>
 <source>New York Times Science</source>
 <category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:35:06 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 15:35:07 +0000</pubDate>
 <description>Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.</description>
 <enclosure url="https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg" medium="image"/>
