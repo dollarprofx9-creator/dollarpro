@@ -4,15 +4,147 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>How iOS 27's performance compares to iOS 26</title>
-<link>https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison</link>
-<guid isPermaLink="false">b81196288a2a3fb1153b0f5fdd6a2aeea0d851209e5b4c24dcec317e80656a3d</guid>
-<source>Engadget</source>
+<title>NASA schedules emergency spacewalks for space station due to thermal issue</title>
+<link>https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue</link>
+<guid isPermaLink="false">557449ecd0473e0e71cd22f646900fdec11fdc8f3b0d805793cde3dc46f9b2a9</guid>
+<source>Ars Technica</source>
 <category>technology</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-<description>iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg" medium="image"/>
+<pubDate>Tue, 22 Dec 2026 23:14:44 +0000</pubDate>
+<description>Historically, NASA has moved quickly to address issues with the cooling system.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</link>
+<guid isPermaLink="false">b3ec849ea60b66db5588fd655d8fdcbf46400a1d49149da6a4264df35b8f9f36</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 22:54:35 +0000</pubDate>
+<description>Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas</title>
+<link>https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas</link>
+<guid isPermaLink="false">290ba9a262dc214231ef01a7fb546a98fca2dbf0fe8811517d7ff54a35794818</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 22:30:19 +0000</pubDate>
+<description>It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>I tried Google Home’s big December update – now Santa is a command away</title>
+<link>https://www.zdnet.com/home-and-office/google-home-gemini-december-update</link>
+<guid isPermaLink="false">af38795b4448e1abd663671f856ceace24e1ed0b7fa7442215ff14437f8c7113</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 21:38:31 +0000</pubDate>
+<description>The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg" medium="image"/>
+</item>
+<item>
+<title>Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws</title>
+<link>https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws</link>
+<guid isPermaLink="false">f6b859d10a89a30b7b039714cba596c138fc9f99bbdff44ecbf7ad15fa840eaf</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 20:54:28 +0000</pubDate>
+<description>Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>An 8-year-old Linux kernel flaw gives attackers root access</title>
+<link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities</link>
+<guid isPermaLink="false">916cd0000e7494cd84b5ca51413c56b57eff9ba1010c53a8967b3b07706bccc4</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 20:30:45 +0000</pubDate>
+<description>The privilege escalation flaw dates back to December 2018.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>I gave my 10-year-old a CD player. It made her see music in a different light</title>
+<link>https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player</link>
+<guid isPermaLink="false">e6d41fa48584164d1a1bebf5974f508cfec3a1dfb9578477fb2fe79a3e175915</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 20:15:12 +0000</pubDate>
+<description>No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things As a kid in the 90s, a portable CD player wasn’t just audio equipment: it was a portal to other worlds, capable of setting the world around me to music in real time. I remember walking around my neighborhood as a teenager, listening to REM’s Reckoning (stolen from my older brother) over and over again; and the first time I visited New York City as a 20-year-old, setting out for my first full day in the city armed with a copy of Wasps’ Nests (the best Stephin Merritt album). The albums are impossible to separate from the experience. Now that I’m a dad, making physical media available for my own kid to consume – or steal – feels like a rite of passage. Anything to keep her away from screens for as long as possible, and to armor her adolescence with the protective shield of great music. Con</description>
+<enclosure url="https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58eedabe0c09d87e99304f118d9ed74d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58eedabe0c09d87e99304f118d9ed74d" medium="image"/>
+</item>
+<item>
+<title>US unseals indictment unmasking two allegedly key ShinyHunters hackers</title>
+<link>https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers</link>
+<guid isPermaLink="false">f45378f456cf56a94e8f195ac2848faee64bc30f8b992826b33609a6d4c5cf15</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:55:05 +0000</pubDate>
+<description>Accused ShinyHunters hackers face decades in prison if convicted.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Mathematicians challenge OpenAI to show its receipts</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</link>
+<guid isPermaLink="false">649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:43:10 +0000</pubDate>
+<description>OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Xbox service is ‘back to normal’ after this morning’s outage</title>
+<link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
+<guid isPermaLink="false">b2cc23a48d7bd792f219dbc9280b740a17d3e7d928f8b1ef4458572c5a75f541</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:33:44 +0000</pubDate>
+<description>Xbox Live experienced a "major" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. "We're aware some players may be having trouble with signing in to […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Live-action Legend of Zelda gets first trailer</title>
+<link>https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer</link>
+<guid isPermaLink="false">f8ba0644a635bc56af7e72cb3de378a27bb0362d234dd7597eef039c1c4cd04c</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:30:18 +0000</pubDate>
+<description>"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost."</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg" medium="image"/>
+</item>
+<item>
+<title>Federal government joins states for first time in lawsuit against Roblox</title>
+<link>https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit</link>
+<guid isPermaLink="false">e7fd8ba43d6e1deca7e42781b137d10d27f4ac6a5d27eea34e32a6a7d1d4f979</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:24:37 +0000</pubDate>
+<description>Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been exploited by adult predators while the game’s makers deceived parents about their ability to protect children who use the platform. The Federal Trade Commission, Utah and Pennsylvania filed the lawsuit on Monday in federal court in Utah. Thirteen states have now sued Roblox, with the federal government joining them for the first time in accusing the service of failing to protect children. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1abfa6d2b0c68de4df9408c4d90d3f8d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1abfa6d2b0c68de4df9408c4d90d3f8d" medium="image"/>
+</item>
+<item>
+<title>Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box</title>
+<link>https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211</link>
+<guid isPermaLink="false">039f641a4da9ccf5ee552aab03feeb156dc7c668ed95c5b0dc979cee824a5d54</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 19:20:23 +0000</pubDate>
+<description>Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date</description>
+<enclosure url="https://image.theregister.com/?imageId=5318216&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318216&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report</title>
@@ -26,17 +158,6 @@
 <media:content url="https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif" medium="image"/>
 </item>
 <item>
-<title>Is the Fitbit Inspire 3 still worth buying in 2026?</title>
-<link>https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026</link>
-<guid isPermaLink="false">6ae549f07a1841b24099acd2dc32213875df998b5e8a8e2decca61cabd2b8dc8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-<description>You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.</description>
-<enclosure url="https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg" medium="image"/>
-</item>
-<item>
 <title>Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026</title>
 <link>https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale</link>
 <guid isPermaLink="false">d44d065cf4172604ad8be557b4abfcd7f64e591b540e52e93e3fef844a5ec321</guid>
@@ -46,17 +167,6 @@
 <description>Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Thin laptops are great, but there are a few drawbacks to consider before buying</title>
-<link>https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying</link>
-<guid isPermaLink="false">d5beebe9dbdd833ccd4f566305277b7746695318705ab50cd9c7cee5f8bd367b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 17:45:00 +0000</pubDate>
-<description>Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.</description>
-<enclosure url="https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg" medium="image"/>
 </item>
 <item>
 <title>This free tool blocks AI summaries from Google and Bing – how to try it</title>
@@ -92,39 +202,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Why spam calls keep using your own area code</title>
-<link>https://www.engadget.com/2347910/spam-calls-use-your-area-code-why</link>
-<guid isPermaLink="false">5cfcadeff814e8193373238f79afd67a60f0b920ad7ef7e50c600fbfca5575ed</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 17:15:00 +0000</pubDate>
-<description>Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg" medium="image"/>
-</item>
-<item>
-<title>Google admits that 'far fewer people click through to see the source' in search thanks to AI</title>
-<link>https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search</link>
-<guid isPermaLink="false">667e37c1e41e53443de432d3186392a43002e100343ce1033e3c480edbe4f26e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 16:51:21 +0000</pubDate>
-<description>The company said this in a blog post that it quickly deleted.</description>
-<enclosure url="https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg" medium="image"/>
-</item>
-<item>
-<title>The types of MacBook apps you should probably stay away from</title>
-<link>https://www.engadget.com/2347862/macbook-app-types-to-avoid</link>
-<guid isPermaLink="false">6d52e0f875a0b2ba63054133d9ce0573286158c530267b4b0582dfef0fd9ebd5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 16:45:00 +0000</pubDate>
-<description>Before you fill a new laptop with downloads, find out which kinds of programs Apple's built-in tools already cover and which ones deserve a second look.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg" medium="image"/>
-</item>
-<item>
 <title>Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft</title>
 <link>https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft</link>
 <guid isPermaLink="false">ba1a1063766cea89035545554cbe196dcdb891905ea517c837090c223992a4cd</guid>
@@ -136,17 +213,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg" medium="image"/>
 </item>
 <item>
-<title>These 4 major tech brands are all owned by the same Danish company</title>
-<link>https://www.engadget.com/2347693/brands-owned-by-gn-store-nord</link>
-<guid isPermaLink="false">f6a97abcbdd40fbb29b70c88ca67a6698d24f2cf539f26ba7361f5f658ae8530</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 16:15:00 +0000</pubDate>
-<description>rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.</description>
-<enclosure url="https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg" medium="image"/>
-</item>
-<item>
 <title>Microsoft summons the ghost of Windows XP to close out 2026</title>
 <link>https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157</link>
 <guid isPermaLink="false">0373f4f8756f328e26d96a1cdcce26035d540e0b614bb780d47725e3a79467db</guid>
@@ -156,6 +222,17 @@
 <description>Bliss, bloom ... or just boom, as far as Windows is concerned</description>
 <enclosure url="https://image.theregister.com/?imageId=5318164&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318164&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’</title>
+<link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
+<guid isPermaLink="false">fb383719255ada27b9db7960ef190f0855b3bd99e63e6f3f47cb94b4abdf93fc</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 16:00:07 +0000</pubDate>
+<description>Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said. The shift has made him more efficient, Wood said, and he enjoys “working on much larger problems than I would have imagined before AI”. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=933997b499583367c6032ec21f6d26cc" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=933997b499583367c6032ec21f6d26cc" medium="image"/>
 </item>
 <item>
 <title>Amazon is now knocking more than 80 percent off select streaming services</title>
@@ -178,17 +255,6 @@
 <description>PARTNER CONTENT: A new center of gravity</description>
 <enclosure url="https://image.theregister.com/?imageId=5317248&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317248&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>This is one component that can follow you from one PC build to the next</title>
-<link>https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next</link>
-<guid isPermaLink="false">23b9d6fa57d79dea4d18014d2fd220e5e2eac62ed92f24877ca4cc4b813b62ff</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 15:45:00 +0000</pubDate>
-<description>While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-is-one-component-that-can-follow-you-from-one-pc-build-to-the-next/l-intro-1796919160.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-is-one-component-that-can-follow-you-from-one-pc-build-to-the-next/l-intro-1796919160.jpg" medium="image"/>
 </item>
 <item>
 <title>Uh-oh—Congress is no longer reaffirming support for its favorite rocket</title>
@@ -257,17 +323,6 @@
 <media:content url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0eb827617114a0c3b9f62a0c82400d96" medium="image"/>
 </item>
 <item>
-<title>How your iPhone can help you save money on app subscriptions</title>
-<link>https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs</link>
-<guid isPermaLink="false">63bd50d647c956ef951a4fee9e6d7ef2def35e1fea04a5ce3a819140ee3bd2bb</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 14:45:00 +0000</pubDate>
-<description>Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg" medium="image"/>
-</item>
-<item>
 <title>Cheap stuff that doesn’t suck, take 4</title>
 <link>https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers</link>
 <guid isPermaLink="false">8a01bee9d327cf720ce4d7b08cad55fc6d2fb66109f4af530cffb03a9203aad8</guid>
@@ -290,17 +345,6 @@
 <media:content url="https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=83e4815421b5a9f6589d1d8d99b9aa81" medium="image"/>
 </item>
 <item>
-<title>The Legend of Zelda movie trailer is a greatest hits of the series' key moments</title>
-<link>https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer</link>
-<guid isPermaLink="false">99439f4567574a026933cbf3f6b71a13bf3e5cef842b706b7695a910278460ec</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 14:28:16 +0000</pubDate>
-<description>The live-action Legend of Zelda adaptation is coming to theaters on April 30.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg" medium="image"/>
-</item>
-<item>
 <title>Italy probes Google and Microsoft over moving subscription goalposts</title>
 <link>https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161</link>
 <guid isPermaLink="false">32580f67ca4c8642bc0898be1b951715f858029a4fef93d84b09d323b6398254</guid>
@@ -310,17 +354,6 @@
 <description>Watchdog wonders whether punters are getting the AI and gaming goodies they paid for</description>
 <enclosure url="https://image.theregister.com/?imageId=5318169&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318169&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Why it's tough to compare mini PC specs to standard PCs</title>
-<link>https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc</link>
-<guid isPermaLink="false">7952d9a53385f3145251d2094490406b4f3f6e4a94e6cd810b2129e348b1c59c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 14:15:00 +0000</pubDate>
-<description>If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg" medium="image"/>
 </item>
 <item>
 <title>"Pervert glasses" are just the start of the wearable surveillance nightmare</title>
@@ -351,20 +384,9 @@
 <source>The Guardian Technology</source>
 <category>technology</category>
 <pubDate>Tue, 22 Dec 2026 14:00:07 +0000</pubDate>
-<description>Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...</description>
+<description>Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6110ff475708cdb7054d6d9f2b2db359" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6110ff475708cdb7054d6d9f2b2db359" medium="image"/>
-</item>
-<item>
-<title>How to protect your devices before a power outage</title>
-<link>https://www.engadget.com/2347188/protect-your-devices-before-power-outage</link>
-<guid isPermaLink="false">f3603a6ab4b72a272c6120bd82687bed492234ac133ca77b80c0fe1edb25301f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:45:00 +0000</pubDate>
-<description>Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg" medium="image"/>
 </item>
 <item>
 <title>AI layoffs could deprive the UK of enough tax to pay all the bills</title>
@@ -400,28 +422,6 @@
 <media:content url="https://image.theregister.com/?imageId=5313436&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>What is the meaning of TFW on your iPhone's status bar?</title>
-<link>https://www.engadget.com/2347151/iphone-status-bar-tfw-explained</link>
-<guid isPermaLink="false">cd7c6199b6030a5a782ee1e04ede03e4640e641fea94f44961f6aa86166ea0f7</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:15:00 +0000</pubDate>
-<description>Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg" medium="image"/>
-</item>
-<item>
-<title>Xbox is down, stopping users from signing in and playing games</title>
-<link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
-<guid isPermaLink="false">b2cc23a48d7bd792f219dbc9280b740a17d3e7d928f8b1ef4458572c5a75f541</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:07:33 +0000</pubDate>
-<description>Xbox Live is currently experiencing a "major" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. "We're aware some players may be having trouble with […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>US bans Chinese cars for 15 years despite global shift to electric vehicles</title>
 <link>https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts</link>
 <guid isPermaLink="false">44458a57837402f604055f47720fc470e10f97a290addf4becfd3aaec1e1b5ef</guid>
@@ -444,28 +444,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night</title>
-<link>https://www.engadget.com/2353180/ozlo-sleepbuds-2-review</link>
-<guid isPermaLink="false">b34f18bb3cad0da054248a5dc03fee186a417e4b4b5a6596da6450448517ee8c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
-<description>Just don't toss out your regular buds, because these things aren't great for playing normal tunes.</description>
-<enclosure url="https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg" medium="image"/>
-</item>
-<item>
-<title>Chinese companies showed us that smartphones don't have to fold to be interesting</title>
-<link>https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting</link>
-<guid isPermaLink="false">59690c69bf44d8330fddfa7708d0f8548ac097bf51866109d63f7c70b18d4ecb</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
-<description>Who cares about a phone that folds when one has a robot arm?</description>
-<enclosure url="https://www.engadget.com/img/gallery/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/l-intro-1797950114.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/l-intro-1797950114.jpg" medium="image"/>
-</item>
-<item>
 <title>UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records</title>
 <link>https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960</link>
 <guid isPermaLink="false">5e185ac0949851a16b5e12e50df2a23d499629aa454dc42e0e0cd580a83a6f71</guid>
@@ -475,17 +453,6 @@
 <description>Why? Warning: You'll groan. Department was mid-migration so it thought it should JUST WAIT FOR THE NEW SYSTEM</description>
 <enclosure url="https://image.theregister.com/?imageId=4094072&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=4094072&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>The danger in Surprise</title>
-<link>https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse</link>
-<guid isPermaLink="false">2857d9c06c04854bcce61ef23b3616cc4e8931238b378e32ecfff1963925dd91</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:30:00 +0000</pubDate>
-<description>Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More</title>
@@ -499,17 +466,6 @@
 <media:content url="https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg" medium="image"/>
 </item>
 <item>
-<title>An Xbox outage is stopping users from playing 'most games'</title>
-<link>https://www.engadget.com/2353777/xbox-outage-december-2026</link>
-<guid isPermaLink="false">fa7d3cef720460fa0b936561be44388537abd51bb0fb75d6d9b7c079a9726702</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:21:29 +0000</pubDate>
-<description>Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.</description>
-<enclosure url="https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple wraps up another iPhone zero-day just in time for Christmas</title>
 <link>https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126</link>
 <guid isPermaLink="false">ea0dc1f6631912c4c9eb9bdc55b4b88927d8ebb552a27464e0a74755e7094336</guid>
@@ -521,17 +477,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318137&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Slate's no-frills electric pickup is now in production</title>
-<link>https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us</link>
-<guid isPermaLink="false">62a564934be86d5dd93eceed82adc2830ee028df566aa6620a1d41594ccfd92a</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:11:26 +0000</pubDate>
-<description>Slate confirmed it has begun production of its no-frills electric truck, which starts at $24,950.</description>
-<enclosure url="https://www.engadget.com/img/gallery/slates-no-frills-electric-pickup-is-now-in-production/l-intro-1797941295.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/slates-no-frills-electric-pickup-is-now-in-production/l-intro-1797941295.jpg" medium="image"/>
-</item>
-<item>
 <title>SpaceX launches Starship and catches a Super Heavy Booster</title>
 <link>https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101</link>
 <guid isPermaLink="false">0927a9cbabed618a0d246fa3bc316c3685267db6c73382185af303a017263eb7</guid>
@@ -541,17 +486,6 @@
 <description>Whoa, we're halfway there...</description>
 <enclosure url="https://image.theregister.com/?imageId=5318105&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318105&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>The smart home in 2026 was all talk</title>
-<link>https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk</link>
-<guid isPermaLink="false">09c1fcf9a84d5331ee818e6aebc86f463654287f2d2d91ffb82aa06d7d517947</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<description>Most mornings, when I say "Alexa, make me a coffee grande," my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, "I'd love to, but I'm fresh out of arms and a coffee maker," or shows me an AI-generated image of a coffee grinder. That's the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>I Don’t Have to Touch My Toilet, and Neither Should You</title>
@@ -719,17 +653,6 @@
 <media:content url="https://i.guim.co.uk/img/media/124aa10e1d6cfbf90511090047f8b6d4ed98192d/480_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8138505596e5572cc5cd3043a8c77742" medium="image"/>
 </item>
 <item>
-<title>House votes in favor of bill banning prediction market bets on deaths and wars</title>
-<link>https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act</link>
-<guid isPermaLink="false">72bf1faff1e2a6b23fd0f0b2fac50b7089ec0cab2bf54e645699ee363ea206cc</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
-<description>The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.</description>
-<enclosure url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" medium="image"/>
-</item>
-<item>
 <title>Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?</title>
 <link>https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy</link>
 <guid isPermaLink="false">a4958c49bace5f8caef2f7bb7309482d0aeb52fa96528432e0247abf4b7f6450</guid>
@@ -750,28 +673,6 @@
 <description>"This vehicle, it’s operational, and it’s time to really start to scale."</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents</title>
-<link>https://www.engadget.com/2353611/ftc-roblox-lawsuit</link>
-<guid isPermaLink="false">e1a38d8a39de3bebd2c25787e806aa91617a6f66d2d7e0abcab14cbc77241af9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 03:11:41 +0000</pubDate>
-<description>The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'</description>
-<enclosure url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" medium="image"/>
-</item>
-<item>
-<title>SpaceX recovers Super Heavy booster in its second Starship double catch attempt</title>
-<link>https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16</link>
-<guid isPermaLink="false">7f03c439580bff583d32aab6d2cf19782beec8b0bddeceb688835eca13a2dadd</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 02:11:05 +0000</pubDate>
-<description>SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.</description>
-<enclosure url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" medium="image"/>
 </item>
 <item>
 <title>Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter</title>
@@ -1060,17 +961,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>New heart disease guidelines change how doctors calculate risk—and how you can lower it</title>
-<link>https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it</link>
-<guid isPermaLink="false">78a974cced42b9826df05617617232fc1b71d16456ed2537fdb2f7aafc3945f5</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:41:07 +0000</pubDate>
-<description>New guidelines place greater emphasis on preventing cardiovascular disease throughout life.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Royal College of Surgeons scrubs IT systems after cyberattack</title>
 <link>https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923</link>
 <guid isPermaLink="false">001b08af868fbffc608814821719ced142877d0e3f4a5a27cf3e971615ad9424</guid>
@@ -1137,17 +1027,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317911&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>“The answer is no”: What comes next after Americans voted against data centers?</title>
-<link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers</link>
-<guid isPermaLink="false">a43559492a98676dad420c9c33a8b4d0d02ffff99c21a4dda40a6c0364c62c27</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:00:51 +0000</pubDate>
-<description>Big AI questions loom for 2027 after Americans beat back data centers.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg" medium="image"/>
-</item>
-<item>
 <title>‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers</title>
 <link>https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers</link>
 <guid isPermaLink="false">30cf4018af60ea82032945055be906993de0bd090b1a3bf1df13f1170d96f882</guid>
@@ -1192,17 +1071,6 @@
 <media:content url="https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg" medium="image"/>
 </item>
 <item>
-<title>Why People Hate Data Centers This Time Around</title>
-<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
-<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
-</item>
-<item>
 <title>2026 Was the Year of ‘Too Big to Fire’</title>
 <link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
 <guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
@@ -1223,6 +1091,17 @@
 <description>After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.</description>
 <enclosure url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg" medium="image"/>
+</item>
+<item>
+<title>Why People Hate Data Centers This Time Around</title>
+<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
+<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
+<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
 </item>
 <item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
@@ -1379,17 +1258,6 @@
 <media:content url="https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg" medium="image"/>
 </item>
 <item>
-<title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</title>
-<link>https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer</link>
-<guid isPermaLink="false">784ec433b8e4727b532dc9993a74c2c2dca6032fb11d4464e1ea26df7382c1a2</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 12:05:36 +0000</pubDate>
-<description>Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>This Screen-Free Digital Camera Makes It Painless to Print Photos</title>
 <link>https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless</link>
 <guid isPermaLink="false">3cf8671b0f0af9ba1d0db8acb12eb2ab4be591d222b862751b0cf0158761d9da</guid>
@@ -1445,17 +1313,6 @@
 <media:content url="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" medium="image"/>
 </item>
 <item>
-<title>‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams</title>
-<link>https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams</link>
-<guid isPermaLink="false">a70a507dbaa90b8ba85e2e2d49cb616906641f58df64c3e74254b85032748d9b</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 07:00:03 +0000</pubDate>
-<description>Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa19f1a44a844f089a7e4317b8ede188" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa19f1a44a844f089a7e4317b8ede188" medium="image"/>
-</item>
-<item>
 <title>Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor</title>
 <link>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</link>
 <guid isPermaLink="false">c2d8c901aa55df0c01d72b07b315fc2e47323620342a0bf0a7cd2c63c282e711</guid>
@@ -1465,17 +1322,6 @@
 <description>With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43f71b9979e5460d4c5af05fa35589a9" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43f71b9979e5460d4c5af05fa35589a9" medium="image"/>
-</item>
-<item>
-<title>Review: With Dune Part III, we have a sci-fi trilogy for the ages</title>
-<link>https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages</link>
-<guid isPermaLink="false">0d9bdfd8504f43960b313924992982e2254ee4645133c69d3f611bdb749f65c7</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 21:46:30 +0000</pubDate>
-<description>The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" medium="image"/>
 </item>
 <item>
 <title>A four-week hunger strike in San Francisco, over AI safety standards, comes to an end</title>
@@ -1509,28 +1355,6 @@
 <description>Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.</description>
 <enclosure url="https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump aims to cement lax methane rules for oil and gas</title>
-<link>https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas</link>
-<guid isPermaLink="false">efedc35c3ef552af7a62e64ec0d4b421a3b4e5be6568f9c9a80c9ce5d2556815</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 12:15:32 +0000</pubDate>
-<description>The administration hopes to end a long battle over emissions from oilfield infrastructure.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>‘It’s me but not me’: can AI give good beauty advice?</title>
-<link>https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots</link>
-<guid isPermaLink="false">eaaea642f3a4bf026378c126db58583d6dd35bcab87915ad84e5f5129076a476</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 12:00:38 +0000</pubDate>
-<description>It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished truth. I add “please” to my prompt because I hope it will be nicer. I’ve arrived at this point after noticing a number of women giving similar prompts to AI, before charting their progress on social media. On my phone, I watched one stranger seemingly turn into a supermodel simply by darkening her hair. Another with poreless skin was utterly convincing about what could be achieved with protein and sleep. The results, they claimed, came from following AI-suggested tweaks to their diets, skincare</description>
-<enclosure url="https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c959936ae6d8d3b050d0c28c4ea0f6be" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c959936ae6d8d3b050d0c28c4ea0f6be" medium="image"/>
 </item>
 <item>
 <title>Your Phone Now Comes With a Feature to Cure Your Motion Sickness</title>
@@ -1652,17 +1476,6 @@
 <description>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</description>
 <enclosure url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" medium="image"/>
-</item>
-<item>
-<title>Chemists turn carbon dioxide from the air into recyclable plastic</title>
-<link>https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic</link>
-<guid isPermaLink="false">79a3295e29d2d023cda8df9b33d6c497ef9a034952206f8f01cba8f9dfa4c4b6</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 23:23:02 +0000</pubDate>
-<description>During recycling, the carbon dioxide gets captured into a mineral.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Verizon Is Offering Bundles on Our Favorite Android Phones</title>
@@ -1863,17 +1676,6 @@
 <media:content url="https://image.theregister.com/?imageId=246570&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
-<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
-<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>Sand and water have more in common than you may think.</description>
-<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
-</item>
-<item>
 <title>The Best Internet and Cell Phone Bundles (2026)</title>
 <link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
 <guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
@@ -1883,6 +1685,17 @@
 <description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
 <enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
+</item>
+<item>
+<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
+<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
+<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>Sand and water have more in common than you may think.</description>
+<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
 </item>
 <item>
 <title>20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
@@ -1916,17 +1729,6 @@
 <description>One developer needed ten computers to fix a bug with a hardware body count</description>
 <enclosure url="https://image.theregister.com/?imageId=5317296&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317296&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Grand Theft Auto for the girls: why women are flocking to GTA VI</title>
-<link>https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi</link>
-<guid isPermaLink="false">ed2146b9ff0ac744a53eb75b0bec29404a63463bddd1f18ea8679ff6f37414e6</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 10:00:03 +0000</pubDate>
-<description>Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women Jenny Stone’s home is a Grand Theft Auto VI household. Since the critically acclaimed game’s launch in November, Stone, her husband, son, and two daughters have spent hours playing as the title’s Bonnie and Clyde-esque duo, Jason and Lucia, across multiple consoles. “Our daughters have seen more of the game than we have because they watch streamers play,” Stone said. “They like to watch people play, but of course they want to play themselves.” Stone’s teenage daughters are newcomers to the series; the previous game, Grand Theft Auto V, was released in 2013. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/386_0_2536_2031/master/2536.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e611d20a6e218a74ddf80380c969c1d4" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/386_0_2536_2031/master/2536.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e611d20a6e218a74ddf80380c969c1d4" medium="image"/>
 </item>
 <item>
 <title>Blue Badge holders' personal details exposed in parking supplier breach</title>
@@ -2004,17 +1806,6 @@
 <description>Also helpfully close to ‘world’s busiest’ re-entry range</description>
 <enclosure url="https://image.theregister.com/?imageId=5243156&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5243156&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Bing Wallpaper caught interfering with Chrome default search dialog</title>
-<link>https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556</link>
-<guid isPermaLink="false">81bb7655a14ed2969ab522fcb502c92480cb27e729987809c9ef762edabbb6b8</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 00:30:30 +0000</pubDate>
-<description>Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences</description>
-<enclosure url="https://image.theregister.com/?imageId=5317562&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317562&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it</title>
@@ -2114,17 +1905,6 @@
 <description>Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg" medium="image"/>
-</item>
-<item>
-<title>Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround</title>
-<link>https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes</link>
-<guid isPermaLink="false">80a9a50c9988ae32a9f26ae64dc949a29adc58d023c49bdccd26ee88051c47d7</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 16:57:43 +0000</pubDate>
-<description>Here’s what you need to know about Google’s upcoming changes to Gmail.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg" medium="image"/>
 </item>
 <item>
 <title>We can’t let billionaire tech CEOs set the rules | Elizabeth Warren</title>
