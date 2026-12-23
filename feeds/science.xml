@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>How koalas are forcing us to rethink why some animals have cat-like pupils</title>
+<link>https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all</link>
+<guid isPermaLink="false">1ad59ad71dc2578762f05d4cd628367bd0f1785c6fce1f077b848b57d8ce04e3</guid>
+<source>New Scientist</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 00:01:00 +0000</pubDate>
+<description>Vertical pupils were thought to have evolved to help with hunting at night, but a study of hundreds of mammalian species suggests we may need to think again</description>
+<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324926849.jpg" type="image/jpeg"/>
+<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324926849.jpg" medium="image"/>
+</item>
+<item>
+<title>The inside of the human womb may be as bright as moonlight</title>
+<link>https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight</link>
+<guid isPermaLink="false">87fe7e50c4c6343e1592566cce3f089f85e3fda76fe8b7b7a78454841ee53289</guid>
+<source>New Scientist</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 00:01:00 +0000</pubDate>
+<description>The human womb isn't a place of pitch-black darkness, new modelling suggests. Instead, the amount of light that travels through the skin to reach the fetus is equivalent to the brightness of moonlight</description>
+<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324926372.jpg" type="image/jpeg"/>
+<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324926372.jpg" medium="image"/>
+</item>
+<item>
 <title>NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage</title>
 <link>https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage</link>
 <guid isPermaLink="false">b3702741fa6ab8b4f6560808437edf81b5579d8bc0a7444f3baa67b3b48cc11d</guid>
@@ -21,7 +43,7 @@
 <source>NASA Breaking News</source>
 <category>science</category>
 <pubDate>Tue, 22 Dec 2026 21:57:06 +0000</pubDate>
-<description>NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]</description>
+<description>Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]</description>
 <enclosure url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
 <media:content url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
 </item>
@@ -334,17 +356,6 @@
 <media:content url="https://cdn.mos.cms.futurecdn.net/sjJtwpqkVM8UczmDrJrZe6-1920-80.jpg" medium="image"/>
 </item>
 <item>
-<title>Darkness shouldn’t be something we have to journey to find</title>
-<link>https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find</link>
-<guid isPermaLink="false">09fa8ec479eda6f938a2098c15658fddbe5e03f7d5833db31bb59d1feb55aa7b</guid>
-<source>New Scientist</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 21:07:50 +0000</pubDate>
-<description>Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth</description>
-<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324886159.jpg" type="image/jpeg"/>
-<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324886159.jpg" medium="image"/>
-</item>
-<item>
 <title>NASA Looks Ahead to Moon Base Mission Control</title>
 <link>https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control</link>
 <guid isPermaLink="false">c8a56bb5676e4bef97060da55162261aa0fbb07dc2fa8715add3ba9f47d36834</guid>
@@ -398,17 +409,6 @@
 <description>"All the world’s knowledge, intelligently delivered to your mind."</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/dMNCEUxcm2spxjpGk2w67b-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/dMNCEUxcm2spxjpGk2w67b-1920-80.jpg" medium="image"/>
-</item>
-<item>
-<title>Mystery MERS cases in China prompt concern over how it is spreading</title>
-<link>https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading</link>
-<guid isPermaLink="false">0b12bbe4c1475fb28221ffa3d17a896eabc0a7012f9391cc7e8047448cb823d6</guid>
-<source>New Scientist</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 17:00:25 +0000</pubDate>
-<description>China has revealed that three people have been infected with the camel coronavirus MERS-CoV, with one individual dying, but the source of the virus is unknown</description>
-<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg" type="image/jpeg"/>
-<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg" medium="image"/>
 </item>
 <item>
 <title>What's the real story behind the infamous 'Face on Mars'?</title>
