@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Ecuador landslides triggered by heavy rain leave 17 dead</title>
+<link>https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434</link>
+<guid isPermaLink="false">e7e067175eaeea7d47b711dd8c0c652e13842b46e2000a09820db5dda5c34f1f</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 04:55:00 +0000</pubDate>
+<description>At least 17 ​people have been killed in landslides triggered by ‌heavy rain in northern Ecuador, authorities have said.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912" medium="image"/>
+</item>
+<item>
+<title>US warship spotted headed for Cuba</title>
+<link>https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986</link>
+<guid isPermaLink="false">d8fb1a3e4c612eeaff79ba22e7a8f06531fa8c37f506eb78669cf278fc3dc108</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 04:23:55 +0000</pubDate>
+<description>The Pentagon said the U.S. is conducting "training events" in the area.</description>
+<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Very mild Christmas Day gives way to heavy rain and possible flooding</title>
+<link>https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433</link>
+<guid isPermaLink="false">9602bfc3e04f44ceddcb850c7fc44a8a1c83f025f9129e5b89eafc82522451f3</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 03:22:00 +0000</pubDate>
+<description>Heavy rain will follow one of the mildest Christmas Day's on record, as forecasters warn of possible flooding on Boxing Day.</description>
+<enclosure url="https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117" medium="image"/>
+</item>
+<item>
+<title>Christmas family time: LeBron and Bronny James guard each other in another NBA first</title>
+<link>https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173</link>
+<guid isPermaLink="false">be0c435fd268bf562f1a6837ae9cbda1d01556f158db8aabf6e6c665236f89ce</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 03:15:31 +0000</pubDate>
+<description>Nobody has ever done family time on Christmas quite like LeBron and Bronny James did</description>
+<enclosure url="https://s.abcnews.com/images/Sports/wirestory_125d49631ce739e2f9ea59ed9895b48e_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Sports/wirestory_125d49631ce739e2f9ea59ed9895b48e_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>'Huge uptick' in scams to come as cyber attacks could get worse, experts say</title>
+<link>https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377</link>
+<guid isPermaLink="false">c4ef279418bfdfde277aeb7eef391c3acf20b9dda37aa7fe1099162d483bb894</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sat, 26 Dec 2026 00:01:00 +0000</pubDate>
+<description>A "huge uptick" in cyber attacks on individuals is to come, a tech expert has said, as a wave of data breaches and hacks sweeps the UK.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-cybersecurity-warning_7439721.png?20261222072158" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-cybersecurity-warning_7439721.png?20261222072158" medium="image"/>
+</item>
+<item>
 <title>Faith leaders warn AI personhood would harm society</title>
 <link>https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence</link>
 <guid isPermaLink="false">f5fa2aa9b96c82e1d574010e6fef05ae262ad75a2493bfb1b604108737b4d1c2</guid>
@@ -26,17 +81,6 @@
 <media:content url="https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg" medium="image"/>
 </item>
 <item>
-<title>Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention</title>
-<link>https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507</link>
-<guid isPermaLink="false">51568b3344576b6f8992df51c4749103b721d929348dcfdabfb653aa003a714a</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 21:23:10 +0000</pubDate>
-<description>Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba</description>
-<enclosure url="https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch</title>
 <link>https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch</link>
 <guid isPermaLink="false">d7f87ad1b12e051d9c186c6b01ab7712eb12d271e70a347e6fbe7e8c9d9a6668</guid>
@@ -46,17 +90,6 @@
 <description>San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.</description>
 <enclosure url="https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg" medium="image"/>
-</item>
-<item>
-<title>King Charles, William, Kate and kids step out for Christmas service</title>
-<link>https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490</link>
-<guid isPermaLink="false">b76e9a3247b7c9975302d98e066707359a8892ce7a94d6bc622dec6b48c242cd</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 19:20:55 +0000</pubDate>
-<description>Prince William and Kate, the Princess of Wales, and their three children joined King Charles III for the royal family's Christmas church service Friday.</description>
-<enclosure url="https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Peru's mudslide death toll rises to more than 70, with scores still missing</title>
@@ -299,6 +332,17 @@
 <description>Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of State Marco Rubio was in contact with officials in Havana. Eva van Dam has more.</description>
 <enclosure url="https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump says he likes John McEntee but questions his position on Iran</title>
+<link>https://abcnews.com/US/wireStory/trump-likes-john-mcentee-questions-potential-2028-gop-139176964</link>
+<guid isPermaLink="false">838c5cc923a1d1aa9ee77a1d41de1c49b4b7115a11daf2bff4c70844a2e089b9</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 25 Dec 2026 09:08:58 +0000</pubDate>
+<description>President Donald Trump says he likes potential GOP 2028 hopeful John McEntee but strongly disagrees with his former aide on Iran policy</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_3ab8e71b75a8093ef3158127dc5c51dc_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_3ab8e71b75a8093ef3158127dc5c51dc_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>China urges US to 'cease threats of force' against Cuba as Trump weighs military action</title>
@@ -579,7 +623,7 @@
 <title>Messi ad agency VCCP to land Goldman as investor</title>
 <link>https://news.sky.com/story/messi-ad-agency-vccp-to-land-goldman-as-investor-13627206</link>
 <guid isPermaLink="false">6c5a8e2ab4468eaafd7271f53548d9693c593faec0ed5004fe57b66e98e7bc81</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Thu, 24 Dec 2026 09:08:00 +0000</pubDate>
 <description>The advertising agency which created marketing campaigns for Lionel Messi's drinks brand is to be sold to a new investment vehicle backed by Goldman Sachs, the Wall Street banking giant.</description>
@@ -596,28 +640,6 @@
 <description>Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow on terrorism charges on Thursday, after Russia launched legal proceedings against him.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255" medium="image"/>
-</item>
-<item>
-<title>'Anti-drone zones' declared for more than 150 UK defence sites</title>
-<link>https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064</link>
-<guid isPermaLink="false">54765f9472dfe4420ebb3488c5fef8f7547b920e58fe2a55fb5a2017899c6803</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 00:01:00 +0000</pubDate>
-<description>The UK has declared the airspace over three RAF bases used by US forces permanent no fly zones for drones along with dozens of other British military sites.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-drone-defence_7440516.jpg?20261223124544" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-drone-defence_7440516.jpg?20261223124544" medium="image"/>
-</item>
-<item>
-<title>Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations</title>
-<link>https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170</link>
-<guid isPermaLink="false">43b8b61e683a5ea26bed56868916099a1fa19ab54b6b257296ba2cd139f458a5</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Wed, 23 Dec 2026 22:56:00 +0000</pubDate>
-<description>A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would "respond" if the other side violated the terms.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206" medium="image"/>
 </item>
 <item>
 <title>Incoming Dem chairs call for investigation into Trump's Red Cross building deal</title>
@@ -642,17 +664,6 @@
 <media:content url="https://s.abcnews.com/images/US/261223_abcnl_1p_henderson_christmas_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Republican senator says Congress would have to authorize military action against Cuba</title>
-<link>https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685</link>
-<guid isPermaLink="false">71f2024d50cc3a0a39ee2c97402015d66f3e724db8d095238252bfc2270cef5e</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 23 Dec 2026 19:15:33 +0000</pubDate>
-<description>The U.S. is conducting exercises near the island as part of a pressure campaign.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/moran-gty-jef-261223_1798044377390_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/moran-gty-jef-261223_1798044377390_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>What to know about Trump's school choice tax credit</title>
 <link>https://abcnews.com/Politics/trumps-school-choice-tax-credit/story?id=139146474</link>
 <guid isPermaLink="false">4fe7372684152b9fddf8b8a7f07dfa704b6458408dfd8f9b8033b0af1ec0717a</guid>
@@ -673,17 +684,6 @@
 <description>Trump acknowledged that the controversial $25 million sale may not necessarily go through.</description>
 <enclosure url="https://s.abcnews.com/images/US/red-cross-dc-hq_1797921618072_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/red-cross-dc-hq_1797921618072_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Biggest supermoon of the year lights up night sky - see stunning pictures</title>
-<link>https://news.sky.com/story/biggest-supermoon-of-the-year-lights-up-night-sky-see-stunning-pictures-13627082</link>
-<guid isPermaLink="false">f6bd7db471de30ae6d79f0a73a636c253ed8d90045dc39afbb801705a569365d</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Wed, 23 Dec 2026 13:34:00 +0000</pubDate>
-<description>The biggest and brightest supermoon of the year lit up the night sky in the early hours of Christmas Eve.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-heathrow-airport-london_7440813.jpg?20261224035419" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-heathrow-airport-london_7440813.jpg?20261224035419" medium="image"/>
 </item>
 <item>
 <title>UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'</title>
@@ -758,7 +758,7 @@
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Wed, 16 Dec 2026 15:10:00 +0000</pubDate>
-<description>A Russian ​military aircraft ​is suspected ‌of violating ​Finnish airspace, according to the country's defence ministry.</description>
+<description>A Russian ​military aircraft ​is suspected ‌of violating ​Finnish airspace on Friday evening, according to Finland's defence ministry.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-finland-stubb_7441336.jpg?20261225132639" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-finland-stubb_7441336.jpg?20261225132639" medium="image"/>
 </item>
