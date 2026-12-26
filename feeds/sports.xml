@@ -4,136 +4,928 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Ipswich vs Brentford team news LIVE!</title>
-<link>https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610</link>
-<guid isPermaLink="false">3f8be5291cbc3020dbb155860507a9fff65abf19591dfc17c8c3d268e21324b6</guid>
+<title>Fresno State promotes Nick Benedetto to head coach, filling final FBS opening</title>
+<link>https://www.nytimes.com/athletic/7889496/2026/12/26/fresno-state-nick-benedetto-hire-wake-forest</link>
+<guid isPermaLink="false">71e9f10b5740b5c33bad013cf32205786367e0ccb804109fcc1514616cc3db2e</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:01:43 +0000</pubDate>
+<description>Benedetto was reportedly set to follow Matt Entz to Wake Forest and become the Demon Deacon's new defensive coordinator.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26125617/GettyImages-2244943970-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26125617/GettyImages-2244943970-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Newcastle vs Manchester City live updates: Premier League match team news, predictions and more</title>
+<link>https://www.nytimes.com/athletic/live-blogs/newcastle-vs-manchester-city-live-updates-premier-league-score-result/5kWohoI6bFIq</link>
+<guid isPermaLink="false">d46f44612ef15305d104b1025bbb6746830085bb057d40528de2a803a9112cd3</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:00:15 +0000</pubDate>
+<description>Follow live as City look to cut the gap to leaders Arsenal with a win today.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/5kWohoI6bFIq_c9JmIu4moTrs_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/5kWohoI6bFIq_c9JmIu4moTrs_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>NBA season live updates: Latest news, scores as league resumes after annual Christmas slate</title>
+<link>https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf</link>
+<guid isPermaLink="false">a331f38094b9898baefb713ea167f4d117ce381b966486310cd17be0ce3da1d0</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:55:06 +0000</pubDate>
+<description>Follow along for all the latest as the 2026-27 NBA season continues on following the five-game Christmas schedule.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_CYEYZGTBmQyB_1440x972.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_CYEYZGTBmQyB_1440x972.jpg" medium="image"/>
+</item>
+<item>
+<title>‘Not a big concern’: Tilak Varma backs Shreyas Iyer to bounce back, says India’s wins matter more</title>
+<link>https://sports.yahoo.com/cricket/articles/not-big-concern-tilak-varma-175200434.html</link>
+<guid isPermaLink="false">444d991511eeeaaba531c01c09132a92bcee1a36a10cd5a09228f6eb9bee0f38</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:52:00 +0000</pubDate>
+<description>Tilak Varma backed Shreyas Iyer to bounce back after the batter scored two and zero against Sri Lanka. With India already leading the series 2-0, the team was aiming for a clean sweep on Sunday. Varma said Iyer needed a start and more time at the crease to regain rhythm, adding that the team’s wins meant his low scores were not a concern.</description>
+<enclosure url="https://media.zenfs.com/en/willow_sports_articles_673/b4e3938d446d1e2085cc33ec2829e287.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/willow_sports_articles_673/b4e3938d446d1e2085cc33ec2829e287.jpg" medium="image"/>
+</item>
+<item>
+<title>Xavi Espart reflects on life-changing 2026 after Barcelona breakthrough: &amp;#8216;Everything has happened very quickly&amp;#8217;</title>
+<link>https://sports.yahoo.com/soccer/articles/xavi-espart-reflects-life-changing-175200045.html</link>
+<guid isPermaLink="false">ab10c40fd180d50e9f2dd8c4995073e0e7ca0ec99828d4b9bff0e93ee2427f8b</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:52:00 +0000</pubDate>
+<description>In an interview with TV3 (h/t MARCA), Barcelona youngster Xavi Espart has described 2026 as a year that transformed his life after making his first-team breakthrough.The Barcelona academy graduate mad...</description>
+<enclosure url="https://media.zenfs.com/en/barca_universal_articles_732/e4b013a8f2d9c9e3cc554fc152f3e506.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/barca_universal_articles_732/e4b013a8f2d9c9e3cc554fc152f3e506.jpg" medium="image"/>
+</item>
+<item>
+<title>IND vs SL 3rd T20I predicted XI: Will India make changes in starting lineup in Pune after sealing series at Cuttack</title>
+<link>https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-175127571.html</link>
+<guid isPermaLink="false">e07498be1bf3a3b5b905db790c7cb1216876f51684904b2780f833864849046d</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:51:27 +0000</pubDate>
+<description>With the series sealed after a confident win the second T20I, India might be looking to make some interesting changes in their playing XI for Pune.</description>
+<enclosure url="https://media.zenfs.com/en/the_cricket_news_articles_506/fafb148a4448295734441bac8681c328" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_cricket_news_articles_506/fafb148a4448295734441bac8681c328" medium="image"/>
+</item>
+<item>
+<title>Aluko's selection gamble pays off to end clean sheet wait</title>
+<link>https://sports.yahoo.com/soccer/articles/alukos-selection-gamble-pays-off-175118134.html</link>
+<guid isPermaLink="false">2b0cd4739036c97d96e0547b3bf4be9f55abeb1fe17003b50745cf3251ac1636</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:51:18 +0000</pubDate>
+<description>[Getty Images] In his first taste of senior managerial action, Sone Aluko's tactical and selection gambles paid off as Ipswich ended their two-year wait for a Premier League clean sheet. From the side that lost 4-0 to Brighton six days ago, Aluko made three changes and changed shape – moving from a 3-4-2-1 to a 4-2-3-1.</description>
+<enclosure url="https://media.zenfs.com/en/bbc_us_articles_995/7a14e22e6922e540f4bda9301321905a.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/bbc_us_articles_995/7a14e22e6922e540f4bda9301321905a.jpg" medium="image"/>
+</item>
+<item>
+<title>Bayern Munich weighing up move for Marcus Rashford from Manchester United</title>
+<link>https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united</link>
+<guid isPermaLink="false">2e4d7c7bf1a6409a93ef5f279c3013d21dc05e62ea2b2788a96613cc93f941c9</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:51:09 +0000</pubDate>
+<description>Bayern's interest follows Harry Kane's ankle injury which is expected to sideline him until at least March.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26091723/GettyImages-2309803278-scaled-e1798294668826.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26091723/GettyImages-2309803278-scaled-e1798294668826.jpg" medium="image"/>
+</item>
+<item>
+<title>'Jaiswal will jump at the opportunity': Srikkanth lashes out at selectors over opener's Zimbabwe ODIs snub</title>
+<link>https://sports.yahoo.com/cricket/articles/jaiswal-jump-opportunity-srikkanth-lashes-175100914.html</link>
+<guid isPermaLink="false">1ec7e279fa0a2909f5551b7dbe770ade5e2c4fe2eec371ba588cb357bd577bd3</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:51:00 +0000</pubDate>
+<description>Former India captain Kris Srikkanth criticised selectors for excluding Yashasvi Jaiswal from Zimbabwe’s ODI squad after three consecutive Vijay Hazare Trophy centuries. He said the opener deserved a chance as India looks toward future World Cups. Srikkanth also questioned resting senior players throughout the series, arguing for rotation, and condemned inconsistent selection, saying national duty should come first.</description>
+<enclosure url="https://media.zenfs.com/en/willow_sports_articles_673/3184dd3e59aa0f86d67e44d8d9732da4.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/willow_sports_articles_673/3184dd3e59aa0f86d67e44d8d9732da4.jpg" medium="image"/>
+</item>
+<item>
+<title>Hosts' downward spiral continues</title>
+<link>https://sports.yahoo.com/soccer/articles/hosts-downward-spiral-continues-175004930.html</link>
+<guid isPermaLink="false">9264ea2437d8c82a9eb874541e7cd3941228cedaaed476a5d67321df639c9271</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:50:04 +0000</pubDate>
+<description>[Getty Images] David Moyes responded to a lifeless first-half display that was strewn with errors by introducing of Tyrique George and Jake O'Brien at the break. However, while Everton showed greater endeavour and pushed Sunderland back for long periods, that rarely looked like translating into the goals required to arrest their downward spiral.</description>
+<enclosure url="https://media.zenfs.com/en/bbc_us_articles_995/4a9c5f8b97822d95d5441abee846d2a4.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/bbc_us_articles_995/4a9c5f8b97822d95d5441abee846d2a4.jpg" medium="image"/>
+</item>
+<item>
+<title>Wisconsin football QB Colton Joseph agrees to new deal to return in 2027</title>
+<link>https://sports.yahoo.com/college-football/articles/wisconsin-football-qb-colton-joseph-175003289.html</link>
+<guid isPermaLink="false">1c9d06a9a73b241d3cf9892bccbcc46cc88cf1e34f486878f8cb02bd81454d11</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:50:03 +0000</pubDate>
+<description>Wisconsin will not have to look for a new starting quarterback heading into the 2027 season. Colton Joseph is coming back to Madison . ESPN’s Pete Thamel reported Saturday that Joseph has re-signed with the Badgers and agreed to a new deal for next season. That is a big boost for head coach Luke Fickell, who is coming off his best season at […] The post Wisconsin football QB Colton Joseph agrees to new deal to return in 2027 appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/af872af16782eb505a1dd78a92332d80.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/af872af16782eb505a1dd78a92332d80.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>📸 Alexander Isak produces insane miss of the season candidate</title>
+<link>https://sports.yahoo.com/soccer/articles/alexander-isak-produces-insane-miss-175000292.html</link>
+<guid isPermaLink="false">fde18dacd0fd5b18228665aaeaa7ea6b1cd3a08657d67f41a6a68ce83184e13f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:50:00 +0000</pubDate>
+<description>When you spend big money, you expect big results. In the case of star Liverpool striker Alexander Isak, the Swedish frontman has yet to truly deliver on the nine-figure sum the Reds shelled out for h...</description>
+<enclosure url="https://media.zenfs.com/en/onefootball_articles_802/b4ecf48e0ffc17753309618da59f0baf.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/onefootball_articles_802/b4ecf48e0ffc17753309618da59f0baf.jpg" medium="image"/>
+</item>
+<item>
+<title>📸 This Premier League striker's unbelievable miss 🤯</title>
+<link>https://sports.yahoo.com/soccer/articles/premier-league-strikers-unbelievable-miss-174800585.html</link>
+<guid isPermaLink="false">6d2d296c4a53dcfa1b8c46dc7f167be478dd060b16b98c2a400d136ce94f2a07</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:48:00 +0000</pubDate>
+<description>A lack of confidence 🥶Six straight games without a goal, and the drought continues against Hull City.This Saturday, Alexander Isak is leading the line for Liverpool, and he has already produced the...</description>
+<enclosure url="https://media.zenfs.com/en/onefootball_articles_802/6ae866f336e1958844e1bee6b3023bf9.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/onefootball_articles_802/6ae866f336e1958844e1bee6b3023bf9.jpg" medium="image"/>
+</item>
+<item>
+<title>Texas football bringing larger-than-life tradition to Rose Bowl for CFP quarterfinal</title>
+<link>https://sports.yahoo.com/college-football/articles/texas-football-bringing-larger-life-174731894.html</link>
+<guid isPermaLink="false">fa2b312afc93eff1056a9eb069066ce2373a613fe09302ff56180ebb3173158d</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:47:31 +0000</pubDate>
+<description>Texas football is bringing its live mascot to the Rose Bowl.</description>
+<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/50a44f09f86f2f11f38baa87014b26ab.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/50a44f09f86f2f11f38baa87014b26ab.jpg" medium="image"/>
+</item>
+<item>
+<title>Steelers get concerning Pat Freiermuth injury update before Week 16 game vs Panthers</title>
+<link>https://sports.yahoo.com/nfl/articles/steelers-concerning-pat-freiermuth-injury-174624830.html</link>
+<guid isPermaLink="false">562c00e8a8238eeabe0944876044bae73b460581bec040034b4a53bca8c20d7e</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:46:24 +0000</pubDate>
+<description>The Steelers lose a key offensive target as Pat Freiermuth misses his first game since 2023.</description>
+<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/910124379f184950ee163d6dca21763f.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/910124379f184950ee163d6dca21763f.jpg" medium="image"/>
+</item>
+<item>
+<title>Bryce Young’s Hot Streak Masks Week 16 Risk For Fantasy Owners</title>
+<link>https://sports.yahoo.com/fantasy/articles/bryce-young-hot-streak-masks-174616931.html</link>
+<guid isPermaLink="false">6cfd1db899c711f14192647b267906fcd5766818b6049e1dbcfb091ab195f7d1</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:46:16 +0000</pubDate>
+<description>Bryce Young is on a tear, but fantasy owners face a tough choice in Week 16. Learn why the Panthers' offense might stall and what to expect.</description>
+<enclosure url="https://media.zenfs.com/en/off_day_chatter_601/b894954c13b6e02f6767eccf1b873bef.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/off_day_chatter_601/b894954c13b6e02f6767eccf1b873bef.jpg" medium="image"/>
+</item>
+<item>
+<title>Packers fan knocked out cold in harrowing scene after Christmas loss to Bears</title>
+<link>https://sports.yahoo.com/nfl/articles/packers-fan-knocked-cold-harrowing-174545131.html</link>
+<guid isPermaLink="false">b2c3f3b8f3abdd3d7bab0e99fd536446b977add423c69c18a523287f486e48fc</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:45:45 +0000</pubDate>
+<description>A viral video showed a Packers fan being knocked out cold by another man in what appears to be Grant Park outside the iconic venue.</description>
+<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/d2bfe47546ef98eb55890bcccb314ba9.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/d2bfe47546ef98eb55890bcccb314ba9.jpg" medium="image"/>
+</item>
+<item>
+<title>Jofra Archer has lost his status as the spearhead of England's attack</title>
+<link>https://www.nytimes.com/athletic/7889423/2026/12/26/jofra-archer-england-bowler</link>
+<guid isPermaLink="false">061b71cbe8ad4e80c756dbd3f41469d3497a50f2ec1f77b144d14839a5c90591</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:45:01 +0000</pubDate>
+<description>The fast bowler, once such a threatening presence, is not guaranteed a spot in England's first-choice attack</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26121051/GettyImages-2310782663-scaled-e1798305122534.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26121051/GettyImages-2310782663-scaled-e1798305122534.jpg" medium="image"/>
+</item>
+<item>
+<title>Roberto De Zerbi explains why Omar Marmoush was dropped from Tottenham squad vs Bournemouth</title>
+<link>https://sports.yahoo.com/soccer/articles/roberto-zerbi-explains-why-omar-174500342.html</link>
+<guid isPermaLink="false">502650d4a359f0762a76c6ffcfbbfa3dc19cbe5fc90e3f7063f463f14e6ca858</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:45:00 +0000</pubDate>
+<description>Tottenham Hotspur forward Omar Marmoush was left out of the matchday squad for Saturday’s Premier League clash against Bournemouth. He missed his first league squad of the season as James Maddison��...</description>
+<enclosure url="https://media.zenfs.com/en/sportsview_articles_932/71e93b29616de7899aa06462b3e88593.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sportsview_articles_932/71e93b29616de7899aa06462b3e88593.jpg" medium="image"/>
+</item>
+<item>
+<title>Steelers Get Good News on Nick Herbig Injury</title>
+<link>https://sports.yahoo.com/nfl/articles/steelers-good-news-nick-herbig-174456539.html</link>
+<guid isPermaLink="false">df62db64fdf097959bcc7cc0aa41085e128884b8798f3d1e1b594eb7ec510d65</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:44:56 +0000</pubDate>
+<description>Pittsburgh Steelers outside linebacker Nick Herbig has received the green light to play in Week 16 against the Carolina Panthers, […]</description>
+<enclosure url="https://media.zenfs.com/en/steelers_now_articles_971/67a441ebc3ecdc189154878b044f0a5e.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/steelers_now_articles_971/67a441ebc3ecdc189154878b044f0a5e.jpg" medium="image"/>
+</item>
+<item>
+<title>Boundary pegs to be removed for rest of second Test after Joe Root injury scare</title>
+<link>https://sports.yahoo.com/cricket/articles/boundary-pegs-removed-rest-second-173157648.html</link>
+<guid isPermaLink="false">48603229c08b339ea0b573cd02e9ebdf950adbb307def526146fd368705e93a3</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:43:55 +0000</pubDate>
+<description>The England captain spent time off the field after landing on one of the pegs as he dived to prevent a four</description>
+<enclosure url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/d3d77ee37bf5e57b28659a1c2542c598.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/d3d77ee37bf5e57b28659a1c2542c598.jpg" medium="image"/>
+</item>
+<item>
+<title>Manager's post-match reaction after draw against Motherwell</title>
+<link>https://sports.yahoo.com/soccer/articles/managers-post-match-reaction-draw-174300245.html</link>
+<guid isPermaLink="false">31f84c1c010774170c8c3216c7910e841e429cd7d7c2b4fd1fe105157a41361e</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:43:00 +0000</pubDate>
+<description>It was a day of frustration at Celtic Park as the Hoops drew 1-1 at home to Motherwell.Colby Donovan’s injury-time equaliser – his first goal for the club – ensured a share of the spoils, but Ma...</description>
+<enclosure url="https://media.zenfs.com/en/celtic_f_c_articles_983/7e08501145e72fa72ff07204862e6c13.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/celtic_f_c_articles_983/7e08501145e72fa72ff07204862e6c13.jpg" medium="image"/>
+</item>
+<item>
+<title>Everton 0-2 Sunderland: Post-Match Reaction| Abject and frustrating home loss</title>
+<link>https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-post-174208369.html</link>
+<guid isPermaLink="false">b081f7fe560d3463d6018516dd8bacc561387aa879e2d9e710e04c6be31333e6</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:42:08 +0000</pubDate>
+<description>@EvertoninCanada gives his thoughts on the match at full time.</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/8eef463be127353b573318b557579c17.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/8eef463be127353b573318b557579c17.jpg" medium="image"/>
+</item>
+<item>
+<title>Blackhawks Christmas History Shows A Tough Holiday Record</title>
+<link>https://sports.yahoo.com/nhl/articles/blackhawks-christmas-history-shows-tough-174113647.html</link>
+<guid isPermaLink="false">e616299f2d51b6f47a2e03f01d475b4fd7a0651ac753597d690e97d8cfe2814f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:41:13 +0000</pubDate>
+<description>The Chicago Blackhawks hold a losing record on Christmas Day. Per Blackhawk Up, the team is 13-15-9 in 37 games with a minus-13 goal differential.</description>
+<enclosure url="https://media.zenfs.com/en/gameday_chitown_984/60e8c283be292328e36c6331441f1be8.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/gameday_chitown_984/60e8c283be292328e36c6331441f1be8.jpg" medium="image"/>
+</item>
+<item>
+<title>Fred Warner says people called him 'biased' for his opinion of Brock Purdy 'for years'</title>
+<link>https://sports.yahoo.com/nfl/articles/fred-warner-says-people-called-174106160.html</link>
+<guid isPermaLink="false">0699497825c90c09068b5537264aea6732d1a9531ff95d2ff67a8bea1b1f938b</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:41:06 +0000</pubDate>
+<description>Brock Purdy is the biggest name in the NFL right now. The San Francisco 49ers star is having an unbelievable season under Kyle Shanahan, and he is the favourite to win the MVP award at the end of this campaign.</description>
+<enclosure url="https://media.zenfs.com/en/hitc_articles_832/6182ea350ba807a2f67b78be98a3e70c.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/hitc_articles_832/6182ea350ba807a2f67b78be98a3e70c.jpg" medium="image"/>
+</item>
+<item>
+<title>Dan Campbell provides latest update on Lions WR Amon-Ra St. Brown</title>
+<link>https://sports.yahoo.com/nfl/articles/dan-campbell-provides-latest-lions-174000923.html</link>
+<guid isPermaLink="false">d16a162f53048273a230f7e3fd91fb3703fd2ccf8cd65920f3a1ce69ac205491</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:40:00 +0000</pubDate>
+<description>The latest injury news on Detroit Lions WR Amon-Ra St. Brown and his fractured ribs.</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/c10995f23c433019db0d109e825f25d6.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/c10995f23c433019db0d109e825f25d6.jpg" medium="image"/>
+</item>
+<item>
+<title>Boundary pegs removed after injury to Root</title>
+<link>https://sports.yahoo.com/cricket/articles/england-captain-root-suffers-injury-133843418.html</link>
+<guid isPermaLink="false">29dc152a9ff4e5252e57a2199f9a4900cb9723e142deeb063add22717a9fb226</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:39:37 +0000</pubDate>
+<description>Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.</description>
+<enclosure url="https://media.zenfs.com/en/bbc_us_articles_995/16a9017f7af9f55a70bfe8dfe4174d4c.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/bbc_us_articles_995/16a9017f7af9f55a70bfe8dfe4174d4c.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Managerless Ipswich grind out point against high-flying Brentford</title>
+<link>https://sports.yahoo.com/soccer/articles/managerless-ipswich-grind-point-against-173757275.html</link>
+<guid isPermaLink="false">54fb3f98cbbda044163e7a9292a77802af673a111248c0f0630e2874a97195d6</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:37:57 +0000</pubDate>
+<description>Ipswich 0-0 Brentford: Sone Aluko was in interim charge following the sacking of Gary O’Neil</description>
+<enclosure url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/460b3d725767eb350a3fb6b9e293afd3.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/460b3d725767eb350a3fb6b9e293afd3.jpg" medium="image"/>
+</item>
+<item>
+<title>Baylor football hiring Mike Mutz as DC, adding 4 former UTSA coaches</title>
+<link>https://sports.yahoo.com/college-football/articles/baylor-football-hiring-mike-mutz-173740591.html</link>
+<guid isPermaLink="false">99e77c3f9c10437e9497ad7ac4d4574cb3781741616818b68a26c0e47dd7c2ad</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:37:40 +0000</pubDate>
+<description>The Baylor football program is filling out its coaching staff, following the hiring of Jeff Traylor as head coach . Baylor is adding its new defensive coordinator to the staff, per ESPN. “Sources: Baylor is hiring Georgia Southern defensive coordinator Mike Mutz as the school’s new defensive coordinator. He brings strong Texas ties from a […] The post Baylor football hiring Mike Mutz as DC, adding 4 former UTSA coaches appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/a0e8af4319defba7c461b285aed27e30.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/a0e8af4319defba7c461b285aed27e30.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Bills’ Christmas Miracle: Moore’s Return Saves Top Seed</title>
+<link>https://sports.yahoo.com/nfl/articles/bills-christmas-miracle-moore-return-173728751.html</link>
+<guid isPermaLink="false">53bfad086201189bd08b13ddd378fcbf13128c94326f804968fdf802287a9892</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:37:28 +0000</pubDate>
+<description>DJ Moore overcame a scary knee injury to score the winning TD for the Bills on Friday night, securing their path to the No. 1 seed per ESPN.</description>
+<enclosure url="https://media.zenfs.com/en/off_day_chatter_601/3145b3d11222d698fdce1df3b5638259.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/off_day_chatter_601/3145b3d11222d698fdce1df3b5638259.jpg" medium="image"/>
+</item>
+<item>
+<title>2027 South Side Sox Top Prospect No. 60: Matthew Bucciero</title>
+<link>https://sports.yahoo.com/mlb/articles/2027-south-side-sox-top-173600510.html</link>
+<guid isPermaLink="false">712fd972d6bb33016e214f4431c13d4a9ed82d8d132c1f16cd592bb00a2ac422</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:36:00 +0000</pubDate>
+<description>Fairfield’s home run king brings a big right-handed bat and a 20–20 senior season to the White Sox system</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/c2aaa2320e97c773ba5dcd729a3dac9a.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/c2aaa2320e97c773ba5dcd729a3dac9a.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Packers’ Micah Parsons explains why he didn’t speak after Bears game in X response to reporter</title>
+<link>https://sports.yahoo.com/nfl/articles/packers-micah-parsons-explains-why-173415975.html</link>
+<guid isPermaLink="false">6e11e944b53b124c47eff9d79c32c15de1a1fea341152a78c838f352b1287eb6</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:34:15 +0000</pubDate>
+<description>Following the Green Bay Packers’ 21-19 loss to the Chicago Bears on Christmas Day in Week 16 , star defensive end Micah Parsons delivered a pointed response to a reporter questioning his decision not to speak to the media after Friday’s game. Parsons took to X, formerly known as Twitter, to explain his reasoning, expressing frustration with Green […] The post Packers’ Micah Parsons explains why he didn’t speak after Bears game in X response to reporter appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/ad2cb4625e55a8aaa079e7b4eb1c37d2.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/ad2cb4625e55a8aaa079e7b4eb1c37d2.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Colby Donovan: Post-match interview on CelticPlayer</title>
+<link>https://sports.yahoo.com/soccer/articles/colby-donovan-post-match-interview-173400626.html</link>
+<guid isPermaLink="false">88658879a5df95524eeda42265b45b03b6910ed904eb700d9b033c0bb2603e8f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:34:00 +0000</pubDate>
+<description>A late goal from Colby Donovan, his first for Celtic, earned the Hoops a point against Motherwell at Celtic Park this afternoon. Celtic had to come from a goal behind against the Fir Park side, who h...</description>
+<enclosure url="https://media.zenfs.com/en/celtic_f_c_articles_983/7c56e66c3d81ef4415f605b6d141a35f.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/celtic_f_c_articles_983/7c56e66c3d81ef4415f605b6d141a35f.jpg" medium="image"/>
+</item>
+<item>
+<title>‘My Guess Is (Matthew) Stafford Retires,’ ‘Rams Are Done’ — Ex-NFL Scout Wonders If Sean McVay Will Take Broadcasting Gig After LA’s ‘Bizarre Season’</title>
+<link>https://sports.yahoo.com/nfl/articles/guess-matthew-stafford-retires-rams-173349202.html</link>
+<guid isPermaLink="false">7ba499ee3e2fdf53d721b33788e33b06ccf94a01bdf264ee787e336fa35c58cb</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:33:49 +0000</pubDate>
+<description>The Los Angeles Rams are on the brink of elimination after their Week 16 loss to the Seattle Seahawks. With only two games remaining, the defeat has left them at 8-7 and third in the NFC West.</description>
+<enclosure url="https://media.zenfs.com/en/pro_football_network_512/c02437059ebe559898051486a5fcb60a.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/pro_football_network_512/c02437059ebe559898051486a5fcb60a.jpg" medium="image"/>
+</item>
+<item>
+<title>Asencio talks Mourinho, Vinicius, Endrick, injury, La Liga title race: &amp;#8216;There&amp;#8217;s a long way to go&amp;#8217;</title>
+<link>https://sports.yahoo.com/soccer/articles/asencio-talks-mourinho-vinicius-endrick-173300130.html</link>
+<guid isPermaLink="false">12620d5cc538edd5e509ef4191ec874db090bd87feef197f05d07ef7c887318c</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:33:00 +0000</pubDate>
+<description>Real Madrid defender Raul Asencio has urged teammate Endrick to reconsider his desire to leave the club in the upcoming January transfer window.The La Fabrica graduate also spoke about his injury setb...</description>
+<enclosure url="https://media.zenfs.com/en/madrid_universal_articles_561/dded4bf3cc047ab5d48ec34c8162a002.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/madrid_universal_articles_561/dded4bf3cc047ab5d48ec34c8162a002.jpg" medium="image"/>
+</item>
+<item>
+<title>Celtic 1-1 Motherwell: Have your say</title>
+<link>https://sports.yahoo.com/soccer/articles/celtic-1-1-motherwell-173244472.html</link>
+<guid isPermaLink="false">bd0208ad5209cb74b36bb6eee4f3d9b8f6e743f7a60cbdc6572206359506f940</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:32:44 +0000</pubDate>
+<description>[BBC] Substitute Colby Donovan rescued an injury-time point for Celtic as they failed to maintain pressure on Scottish Premiership leaders Rangers with a draw against Motherwell. Dylan Levitt appeared to have thundered home a sensational late winner for the visitors in Glasgow as they sought just a second away win of the season and rare victory at this venue.</description>
+<enclosure url="https://media.zenfs.com/en/bbc_us_articles_995/22e82eb98f8d67f74582917b68b2d7fe.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/bbc_us_articles_995/22e82eb98f8d67f74582917b68b2d7fe.jpg" medium="image"/>
+</item>
+<item>
+<title>Free-scoring Seagulls strike again</title>
+<link>https://sports.yahoo.com/soccer/articles/free-scoring-seagulls-strike-again-173228922.html</link>
+<guid isPermaLink="false">ebe9e8631ffebc7234996e0c5d4ad955a16573727559d86868bac536660aba97</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:32:28 +0000</pubDate>
+<description>[Getty Images] Questions were raised at the start of the season about whether Brighton had a squad capable of competing across four competitions - having qualified for the Uefa Conference League. But as the turn of the year approaches, Brighton are flying high, silencing their doubters and on track to qualify for the Champions League.</description>
+<enclosure url="https://media.zenfs.com/en/bbc_us_articles_995/2e1225dde89a31b29fb55fd0f788d9b2.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/bbc_us_articles_995/2e1225dde89a31b29fb55fd0f788d9b2.jpg" medium="image"/>
+</item>
+<item>
+<title>Bournemouth latest: Rose ready to move on from Evanilson incident</title>
+<link>https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
+<guid isPermaLink="false">0841767a73cb6b0bda3ef5418abe9cfbef1ed4d305df577a5a701fff3c78de21</guid>
 <source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:50:00 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 17:30:00 +0000</pubDate>
 <description></description>
-<enclosure url="https://e2.365dm.com/26/10/1920x1080/skysports-julio-enciso-premier-league_7392882.jpg?20261031164032" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/10/1920x1080/skysports-julio-enciso-premier-league_7392882.jpg?20261031164032" medium="image"/>
+<enclosure url="https://e0.365dm.com/26/08/1920x1080/skysports-bournemouth-club_7326690.jpg?20260820165020" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/08/1920x1080/skysports-bournemouth-club_7326690.jpg?20260820165020" medium="image"/>
 </item>
 <item>
-<title>LeBron James answers if Lakers fans appreciated him enough after boos</title>
-<link>https://sports.yahoo.com/nba/articles/lebron-james-answers-lakers-fans-125000603.html</link>
-<guid isPermaLink="false">fddf94071ff361f3b8931e609795f3bafdb4d557841da6c804083b3c1abb42af</guid>
-<source>Yahoo Sports</source>
+<title>Minnesota Wild latest news: Live updates from Michael Russo and Joe Smith</title>
+<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
+<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
+<source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:50:00 +0000</pubDate>
-<description>It wasn’t quite the Lakers homecoming that LeBron James was expecting. LeBron James put up 24 points, 12 boards, 6 assists, a steal, and 3 turnovers in 32 minutes (+8) on Christmas Day as Philly blew out the Lakers 126–104.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/f073e699cb272a420d728df71493badc.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/f073e699cb272a420d728df71493badc.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:27:26 +0000</pubDate>
+<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_xdtwnQJsbKj2_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_xdtwnQJsbKj2_1440x960.jpg" medium="image"/>
 </item>
 <item>
-<title>Patriots superfan Dave Portnoy announces Drake Maye news has ‘ruined’ Buffalo Bills fans’ Christmas</title>
-<link>https://sports.yahoo.com/nfl/articles/patriots-superfan-dave-portnoy-announces-125000722.html</link>
-<guid isPermaLink="false">0ec88d2f5bb3c9e76cf000d4a22441c98da6b5d056c3b08c8adcafe4e9d78075</guid>
-<source>Yahoo Sports</source>
+<title>Ipswich show signs of life in draw with Brentford</title>
+<link>https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610</link>
+<guid isPermaLink="false">1df3b17132603444b6c3e9d020561b88dd6e064c787676770ed5a24844f837c3</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:50:00 +0000</pubDate>
-<description>The Buffalo Bills got an extremely impressive win against the Denver Broncos on Christmas Day, but Dave Portnoy claims one piece of news has ruined it. Josh Allen pulled off a heroic comeback against the Denver Broncos to all but guarantee the first seed in the AFC for the Buffalo Bills.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/5aa260ad8c6a8434b21b4413a3dc05da.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/5aa260ad8c6a8434b21b4413a3dc05da.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:05:00 +0000</pubDate>
+<description>Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634" medium="image"/>
 </item>
 <item>
-<title>NHL Trade Rumors: Insider names “stylistically better fit” for Wild after failed Dylan Larkin pursuit</title>
-<link>https://sports.yahoo.com/nhl/articles/nhl-trade-rumors-insider-names-124737091.html</link>
-<guid isPermaLink="false">573aa5fd53c93f5635271371fdc201ba6b2755f8eace95d50a8bc0d45d4ed64c</guid>
-<source>Yahoo Sports</source>
+<title>Everton continue to slide after worrying Sunderland defeat</title>
+<link>https://www.skysports.com/football/everton-vs-sunderland/report/559607</link>
+<guid isPermaLink="false">732bb41d6b333d3a7ce9cfd5f4e6ea7e0fc428e77e333f30c2180b6250e80932</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:47:37 +0000</pubDate>
-<description>Dylan Larkin may have been Minnesota’s preferred center during its trade pursuit, but NHL insider Frank Seravalli believes Ryan O’Reilly could suit the Wild even better. Speaking on the Frankly Hockey podcast, Seravalli pointed to the Nashville Predators center as a player who fits the physical style Minnesota wants to play.</description>
-<enclosure url="https://media.zenfs.com/en/college_football_network_979/6acd1ad7351b90e88913fd55bf795a46.png" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/college_football_network_979/6acd1ad7351b90e88913fd55bf795a46.png" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:02:00 +0000</pubDate>
+<description>Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454" medium="image"/>
 </item>
 <item>
-<title>Fans torch Les Snead as Rams’ playoff hopes hang by a thread after Christmas loss</title>
-<link>https://sports.yahoo.com/nfl/articles/fans-torch-les-snead-rams-124638866.html</link>
-<guid isPermaLink="false">bae6db7ed84e2fbfcf302e77fa2b27723029759833da5a6ad0a19c60004186be</guid>
-<source>Yahoo Sports</source>
+<title>Ipswich latest: Aluko 'preparing for Chelsea' until he's told otherwise</title>
+<link>https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
+<guid isPermaLink="false">bf669f8dc26c2d5654c39b73328abb56a03bf2226bd5df4aafd15b425b1f04ea</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:46:38 +0000</pubDate>
-<description>Los Angeles Rams general manager Les Snead has earned praise for his aggressive approach to roster-building, but the team’s disappointing campaign has turned that once-celebrated boldness into a punching bag. Fans have not hidden their displeasure with the Rams’ dismal season. Their playoff odds are hanging by a thread after losing to the Seattle […] The post Fans torch Les Snead as Rams’ playoff hopes hang by a thread after Christmas loss appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/05b62103fb2c12f39484d57dcabb669b.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/05b62103fb2c12f39484d57dcabb669b.jpg_up.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123" medium="image"/>
 </item>
 <item>
-<title>Nick Nurse reveals what he said to LeBron James about Bronny just before he got back on</title>
-<link>https://sports.yahoo.com/nba/articles/nick-nurse-reveals-said-lebron-124500950.html</link>
-<guid isPermaLink="false">062aa8f0fc0e191f770958bd59edd1295f37dc10c72828d2a958e37364bc956f</guid>
-<source>Yahoo Sports</source>
+<title>Fulham thrashed by Brighton as fans turn on Arbeloa</title>
+<link>https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608</link>
+<guid isPermaLink="false">9bb45fa5fbf21f768b5cf2d2f3aad4801fa6d792ec87aba0b3819de2c42eb7c8</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:45:00 +0000</pubDate>
-<description>LeBron James and his son Bronny made NBA history by becoming the first father-and-son duo to face each other. The Philadelphia 76ers picked up an impressive 126-104 win over the Los Angeles Lakers at Crypto.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/42861a575899a523b211df87cb01d31a.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/42861a575899a523b211df87cb01d31a.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-yasin-ayari-brighton_7441871.jpg?20261226165436" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-yasin-ayari-brighton_7441871.jpg?20261226165436" medium="image"/>
 </item>
 <item>
-<title>‘I didn’t twist anybody’s leg’ - Zaire Franklin denies he made a ‘dirty’ move on Kyle Monangai</title>
-<link>https://sports.yahoo.com/nfl/articles/didn-t-twist-anybody-leg-124000076.html</link>
-<guid isPermaLink="false">e082986e1c8363039b77288f2e6060db82b0cde4d37be5a2c43b5d414504ab30</guid>
-<source>Yahoo Sports</source>
+<title>Preston strike late to hold Derby</title>
+<link>https://www.skysports.com/football/preston-north-end-vs-derby-county/report/560768</link>
+<guid isPermaLink="false">5405aec0c8bbb3a2bc9e6fd375fce5f5060ed796cb38caff1cb5b760dddb438e</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:40:00 +0000</pubDate>
-<description>Green Bay Packers star Zaire Franklin responds after playing a role in Chicago Bears RB Kyle Monangai’s injury. The Chicago Bears have officially clinched a playoff berth in the 2026-27 NFL season following their Christmas Day win over the Green Bay Packers.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/257f32236e79cc3dc7c1237cd5ead298.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/257f32236e79cc3dc7c1237cd5ead298.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Alfie Devine scored a last-minute leveller in a huge clash at the bottom of the Sky Bet Championship as Preston drew 1-1 with Derby at Deepdale.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-preston-derby_7441810.jpg?20261226153934" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-preston-derby_7441810.jpg?20261226153934" medium="image"/>
 </item>
 <item>
-<title>Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits</title>
-<link>https://sports.yahoo.com/soccer/articles/sky-blues-vs-blues-lampard-123716061.html</link>
-<guid isPermaLink="false">a9ee5c8325cbab976a4364e649ea534e65f63b718c5a40394308e53bf104265f</guid>
-<source>Yahoo Sports</source>
+<title>Millwall earn narrow win at Cardiff</title>
+<link>https://www.skysports.com/football/cardiff-city-vs-millwall/report/560764</link>
+<guid isPermaLink="false">1a277d68748a4351ec702cd60365ec6b7380f5d3d1567e3c789bf03839c3b081</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:37:16 +0000</pubDate>
-<description>Frank Lampard has reflected on how his Chelsea icon status shapes life in the dugout as The Sky Blues prepare to host The Blues. He weighed outside scrutiny against behind-the-scenes recruiting advantages.</description>
-<enclosure url="https://media.zenfs.com/en/goal_com_505/39918a759f4033b9f371c507f2a1f7fa.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/goal_com_505/39918a759f4033b9f371c507f2a1f7fa.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Belgian Mathis Servais marked his first start for Millwall with a first-half winner against Cardiff.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-millwall-fc_7441829.jpg?20261226161402" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-millwall-fc_7441829.jpg?20261226161402" medium="image"/>
 </item>
 <item>
-<title>Emmanuel Acho explains why the Seahawks are now ‘scarier’ than the 49ers</title>
-<link>https://sports.yahoo.com/nfl/articles/emmanuel-acho-explains-why-seahawks-123500038.html</link>
-<guid isPermaLink="false">9dfaba94eda3e6963677a8403bd0f812c1ee2300c6d13a420d86b7a984c3f0e0</guid>
-<source>Yahoo Sports</source>
+<title>Wolves pegged back twice to be denied by Swansea</title>
+<link>https://www.skysports.com/football/wolverhampton-wanderers-vs-swansea-city/report/560773</link>
+<guid isPermaLink="false">e4620e9527ff7651df4b742ff25d9015f37ae009102a1bd06751da38476a51e3</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:35:00 +0000</pubDate>
-<description>The Seattle Seahawks are heating up just at the right time in the season, with a Christmas Day win over the Los Angeles Rams extending their winning streak to four games. Victory over the Rams on Friday has put Seattle in a great spot to secure a spot in the postseason over the next two weeks.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/362a4d7a6a6afd195bfcdfe25c6fc4d7.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/362a4d7a6a6afd195bfcdfe25c6fc4d7.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Wolves missed the chance to go level on points with Championship leaders Middlesbrough after Swansea snatched a last-gasp 2-2 draw at Molineux.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-swansea-wolves_7441882.jpg?20261226170433" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-swansea-wolves_7441882.jpg?20261226170433" medium="image"/>
 </item>
 <item>
-<title>“Brock Purdy Has Surpassed Patrick Mahomes as a Current Player”: Ryan Clark Makes Bold Claim About 49ers QB Ahead of Chiefs Showdown</title>
-<link>https://sports.yahoo.com/nfl/articles/brock-purdy-surpassed-patrick-mahomes-123439341.html</link>
-<guid isPermaLink="false">2e1c68d06952ce1a5a873e01ca8d904ff16ce992ca285e5c128ab8e1e81675c2</guid>
-<source>Yahoo Sports</source>
+<title>Wrexham battle to win at Stoke</title>
+<link>https://www.skysports.com/football/stoke-city-vs-wrexham/report/560771</link>
+<guid isPermaLink="false">46a73beed1b718e9fd1fe99dc965656e198440c53e468d5e538805a0929419ec</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:34:39 +0000</pubDate>
-<description>The San Francisco 49ers and Kansas City Chiefs will face off in a blockbuster Week 16 clash on Sunday. While Brock Purdy has helped San Francisco establish itself as one of the NFL’s top teams, Patrick Mahomes and the Chiefs have struggled in recent weeks.</description>
-<enclosure url="https://media.zenfs.com/en/college_football_network_979/5cba6eeacc5b77324127143c61f2023d.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/college_football_network_979/5cba6eeacc5b77324127143c61f2023d.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>In-form Wrexham bolstered their play-off hopes with a battling 2-1 win at fellow promotion hopefuls Stoke in the Sky Bet Championship.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-wrexham-stoke_7441832.jpg?20261226161730" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-wrexham-stoke_7441832.jpg?20261226161730" medium="image"/>
 </item>
 <item>
-<title>Cooper Flagg Is Turning His Filter Down To Low</title>
-<link>https://sports.yahoo.com/nba/articles/cooper-flagg-turning-filter-down-123300372.html</link>
-<guid isPermaLink="false">a5cab6f48480f63e2e63c509bedb7a0d47cb255bd14133009a9cbcfe721ce6cb</guid>
-<source>Yahoo Sports</source>
+<title>Birmingham back to winning ways at Blackburn</title>
+<link>https://www.skysports.com/football/blackburn-rovers-vs-birmingham-city/report/560762</link>
+<guid isPermaLink="false">4f84fd25033c1311e44c1a6f939dd6ee77c122a23f870189c84db87e4238bc2f</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:33:00 +0000</pubDate>
-<description>One sure sign Cooper Flagg has settled into the league: he’s talking more smack.</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/a860c8fee2c3941a38be38a616c71c5b.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/a860c8fee2c3941a38be38a616c71c5b.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Birmingham scored late in both halves to secure a battling 2-0 win as Blackburn finished with 10 men.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441880.jpg?20261226170140" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441880.jpg?20261226170140" medium="image"/>
 </item>
 <item>
-<title>NFL vs NBA: Who won Christmas Day 2026?</title>
-<link>https://sports.yahoo.com/nfl/articles/nfl-vs-nba-won-christmas-123245495.html</link>
-<guid isPermaLink="false">7bbced5e5afe4654b8fe96d6d50030aace016efbae027c16f2fe8422443b31bf</guid>
-<source>Yahoo Sports</source>
+<title>Watford battle back to hold Pompey in eight-goal epic</title>
+<link>https://www.skysports.com/football/portsmouth-vs-watford/report/560767</link>
+<guid isPermaLink="false">122011b9f84ed54b60ce4c49aa99e48013a885f94e1db24b2a6daf93eac9dab3</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:32:45 +0000</pubDate>
-<description>The NFL and NBA both delivered strong Christmas Day slates, but on-field quality and television ratings tell two different stories.</description>
-<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/07da924b25969904c8759e4ea7fc4e40.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/07da924b25969904c8759e4ea7fc4e40.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Iker Bravo saved a point for relegation-threatened Watford as they fought back from 3-0 and 4-2 down against Portsmouth to claim a 4-4 draw.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441903.jpg?20261226171219" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441903.jpg?20261226171219" medium="image"/>
+</item>
+<item>
+<title>West Brom held at Lincoln</title>
+<link>https://www.skysports.com/football/lincoln-city-vs-west-bromwich-albion/report/560766</link>
+<guid isPermaLink="false">e2b7f047bfcfdd811e9159401d35674685dfa1e231006c52a03e8b13c3a565fe</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>West Brom missed out on the chance to go level on points with Championship leaders Middlesbrough as they were held to a 0-0 draw at struggling Lincoln.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-lincoln-west-brom_7441812.jpg?20261226154226" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-lincoln-west-brom_7441812.jpg?20261226154226" medium="image"/>
+</item>
+<item>
+<title>West Ham denied Boxing Day win by Norwich</title>
+<link>https://www.skysports.com/football/west-ham-united-vs-norwich-city/report/560772</link>
+<guid isPermaLink="false">083ebc79f7ee66ff6d74b35af1d7f485ad0eec9f0e15fe3e1b5fbaccdcdcb462</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7441791.jpg?20261226151552" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7441791.jpg?20261226151552" medium="image"/>
+</item>
+<item>
+<title>Godden nets twice as Charlton see off Southampton</title>
+<link>https://www.skysports.com/football/charlton-athletic-vs-southampton/report/560765</link>
+<guid isPermaLink="false">98c8e9cdd4aa0d4ee4b6cbf9d9d1b869ccf937df8c41db4530fbf5f652ec7f57</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>Matt Godden struck twice as Charlton claimed a 2-1 win against Southampton to extend their unbeaten home run to five matches.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7441883.jpg?20261226170435" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7441883.jpg?20261226170435" medium="image"/>
+</item>
+<item>
+<title>Root gets all-clear after second Test injury scare</title>
+<link>https://www.skysports.com/cricket/news/12123/13627549/joe-root-scans-give-england-captain-the-all-clear-after-injury-scare-during-second-test-vs-south-africa</link>
+<guid isPermaLink="false">c0751d7628f7fa3392aad831c30b48129d6894803052ad86a2d7a258cbfc6cdd</guid>
+<source>Sky Sports Cricket</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<description>England captain Joe Root need not worry about landing on a metal peg on the boundary in Centurion again as they will all be removed ahead of the second day's play against South Africa.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7441628.jpg?20261226115451" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7441628.jpg?20261226115451" medium="image"/>
+</item>
+<item>
+<title>Maddison lifts Spurs above Bournemouth</title>
+<link>https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613</link>
+<guid isPermaLink="false">4c7a2dcf014d17cb57031e876d3c494e2422abd47d04ef1b270e0777e8086043</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:55:00 +0000</pubDate>
+<description>James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837" medium="image"/>
+</item>
+<item>
+<title>Tottenham 1 Bournemouth 0: Just how important is Maddison? Do Spurs need to sign a striker in January?</title>
+<link>https://www.nytimes.com/athletic/7884597/2026/12/26/tottenham-bournemouth-result-win-maddison-goal-talking-points</link>
+<guid isPermaLink="false">dfcb22d14c1f1951cee59d2e32300f762c3f199cfc2834e3f90a42ca2336bf1e</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:54:02 +0000</pubDate>
+<description>Our writers analyse the key talking points from Tottenham's home victory against Bournemouth</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26113450/GettyImages-2311790911-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26113450/GettyImages-2311790911-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Red Wings vs. Predators: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889416/2026/12/26/red-wings-vs-predators-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">e46a76b11638b1ea03ef975aad1df1dbf3295adba4d14a5530fddf95592ff16f</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:52:43 +0000</pubDate>
+<description>Find out how to watch the Detroit Red Wings play the Nashville Predators, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26115242/BVOObuS.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26115242/BVOObuS.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Penguins vs. Hurricanes: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889414/2026/12/26/penguins-vs-hurricanes-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">524638708ee1823fd7b7090ee6726c482c07953df770c8881f87de0db81563a6</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:52:41 +0000</pubDate>
+<description>Find out how to watch the Pittsburgh Penguins play the Carolina Hurricanes, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26115240/HSxCaCG.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26115240/HSxCaCG.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Islanders vs. Bruins: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889409/2026/12/26/islanders-vs-bruins-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">f4acdfecf5e729bfba53f7ac7febb14c633e5dd9bb7fc0fe4c272d3534bd1442</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:49:22 +0000</pubDate>
+<description>Find out how to watch the New York Islanders play the Boston Bruins, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114921/lcmAk8M.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114921/lcmAk8M.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Jets vs. Wild: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889407/2026/12/26/jets-vs-wild-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">201126587bcea950027980800e8631924083841c646c8b9b2992aa6413bc4616</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:47:57 +0000</pubDate>
+<description>Find out how to watch the Winnipeg Jets play the Minnesota Wild, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114757/JTlVZVP.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114757/JTlVZVP.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Lightning vs. Panthers: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889404/2026/12/26/lightning-vs-panthers-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">cc146d1a267f25a99bcf505a87aaa307df79b9e7b0cc49d4420621c027698120</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:47:38 +0000</pubDate>
+<description>Find out how to watch the Tampa Bay Lightning play the Florida Panthers, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114738/WYPqQJa.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114738/WYPqQJa.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Maple Leafs vs. Canadiens: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889399/2026/12/26/maple-leafs-vs-canadiens-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">596218593c8dcc32bc5357b07f58c267a30e972e4c602479369ed6ac978726db</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:46:46 +0000</pubDate>
+<description>Find out how to watch the Toronto Maple Leafs play the Montreal Canadiens, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114645/wP0Uxve.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114645/wP0Uxve.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Devils vs. Sabres: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889397/2026/12/26/devils-vs-sabres-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">cc4880c7c55dc79d90cf222bdeb1da676b80ac3b78e07cf9fac2d8c2c0d880fd</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:45:29 +0000</pubDate>
+<description>Find out how to watch the New Jersey Devils play the Buffalo Sabres, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114528/EEsOcxW.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26114528/EEsOcxW.jpg" medium="image"/>
+</item>
+<item>
+<title>NBA Christmas live updates: New-look Nuggets beat Warriors; LeBron James torments Lakers in LA return; Wemby saves Spurs</title>
+<link>https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3</link>
+<guid isPermaLink="false">fc236e569f0896280f02d1e6eae9b2e3c62e2c2abadbc75d35d12520cbccf039</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:41:28 +0000</pubDate>
+<description>LeBron James and the 76ers routed the Lakers 126-104 in James' return to Los Angeles, turning around a double-digit deficit. Meanwhile, Victor Wembanyama scored 41 against the Knicks, while the Celtics pummeled Miami and Oklahoma City outlasted Minnesota.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/q59CFAVcmiV3_g7MyjOGj879G_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/q59CFAVcmiV3_g7MyjOGj879G_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>Unai Emery says Alejandro Garnacho has asked to leave Aston Villa</title>
+<link>https://www.nytimes.com/athletic/7889321/2026/12/26/alejandro-garnacho-villa-emery</link>
+<guid isPermaLink="false">7160b402335d1d4f8df77c0383cdfed5f723effc1d8dee80e215f39f1bc35c7b</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:56:39 +0000</pubDate>
+<description>Garnacho, 22, has been left out of Villa's last eight matchday squads while on loan from Chelsea.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26105130/garnacho-dec-26-e1798300320584.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26105130/garnacho-dec-26-e1798300320584.jpg" medium="image"/>
+</item>
+<item>
+<title>Hull hit post after Isak misses big early chance for Liverpool LIVE!</title>
+<link>https://www.skysports.com/football/hull-city-vs-liverpool/live/559609</link>
+<guid isPermaLink="false">dfb41f043a0cb5ad5074227c7f12f11531d9db96b69daec045e5672687f3d074</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:55:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7441966.jpg?20261226174641" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7441966.jpg?20261226174641" medium="image"/>
+</item>
+<item>
+<title>Alexei confirms form with Mydaddypaddy in Christmas Hurdle cracker</title>
+<link>https://www.skysports.com/racing/news/12040/13627536/kempton-alexei-confirms-form-with-mydaddypaddy-in-christmas-hurdle-cracker-after-sinnatra-impresses-for-skeltons</link>
+<guid isPermaLink="false">5c4e007460fcf0a79d0436071e2a08afcd45fc07a7f30dd44d680681e8c99528</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:53:00 +0000</pubDate>
+<description>Alexei confirmed the form of his Fighting Fifth win over Mydaddypaddy in the Ladbrokes Christmas Hurdle at Kempton as he provided his jockey Brendan Powell with the first Grade One success of his career.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-alexei-racing_7441825.jpg?20261226160442" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-alexei-racing_7441825.jpg?20261226160442" medium="image"/>
+</item>
+<item>
+<title>A 76ers-Lakers NBA Finals? Both teams must improve to get there</title>
+<link>https://www.nytimes.com/athletic/7888840/2026/12/26/lakers-76ers-christmas-nba-finals</link>
+<guid isPermaLink="false">da3bb3b42c91fcd8a6864a6ab4d587f072135f5adf6eb07ae32bde87d39fd32a</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:41:50 +0000</pubDate>
+<description>Neither the Lakers nor the 76ers were at full strength on Christmas. LA's flaws that could stop them from a deep run were more apparent.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26092414/2026-12-25T205609Z_1478424761_MT1USATODAY30662026_RTRMADP_3_NBA-PHILADELPHIA-76ERS-AT-LOS-ANGELES-LAKERS-scaled-e1798299600328.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26092414/2026-12-25T205609Z_1478424761_MT1USATODAY30662026_RTRMADP_3_NBA-PHILADELPHIA-76ERS-AT-LOS-ANGELES-LAKERS-scaled-e1798299600328.jpg" medium="image"/>
+</item>
+<item>
+<title>The Cricket Briefing: England seize the initiative as South Africa lean on Bavuma</title>
+<link>https://www.nytimes.com/athletic/7885480/2026/12/26/cricket-south-africa-england-bavuma-robinson-briefing</link>
+<guid isPermaLink="false">b0fcc7373497a0a2fb1e1ec1cf591f997c09fd1b8363a8af6a6c4a3fa8536fc0</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:40:20 +0000</pubDate>
+<description>The tourists made good use of helpful early conditions in Centurion and bowled South Africa out before the close, having lost the toss</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090719/GettyImages-2310782994-scaled-e1798295441640.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090719/GettyImages-2310782994-scaled-e1798295441640.jpg" medium="image"/>
+</item>
+<item>
+<title>England shred SA top order before battling Bavuma fifty and Root injury scare</title>
+<link>https://www.skysports.com/cricket/news/12040/13627528/england-shred-south-africa-top-order-on-day-one-of-second-test-before-battling-temba-bavuma-fifty-and-joe-root-scare</link>
+<guid isPermaLink="false">76d06aed910c3c6071d447b5a6f31c551d40e4ee6598d21c4f518cd42f5329c9</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:37:00 +0000</pubDate>
+<description>England shredded South Africa's top order before a Joe Root injury scare and a gritty Temba Bavuma half-century as the hosts were bowled out for 247 on day one of the second Test at Centurion.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-england_7441532.jpg?20261226090354" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-england_7441532.jpg?20261226090354" medium="image"/>
+</item>
+<item>
+<title>Aston Villa latest: Emery confirms Garnacho wants to leave</title>
+<link>https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">4980c5114d940b47b9b74ed083d731f122034f2bdf7542eeb0659aced1bf7c4c</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:34:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826" medium="image"/>
+</item>
+<item>
+<title>You’re in the fantasy football playoffs. Now go win Week 16 with these tips</title>
+<link>https://www.nytimes.com/athletic/7888412/2026/12/26/fantasy-football-playoffs-tips-to-win-week-16</link>
+<guid isPermaLink="false">c7f49ab5c0c738420c3532ff169ab8febe66a9c5dec95a667ced2b07c9aed310</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:30:27 +0000</pubDate>
+<description>During the fantasy football playoffs, when every week is crucial, here's what you need to know to fight for the title.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25175021/AP26356746661987-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25175021/AP26356746661987-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Roberto Martinez attends Celtic vs. Motherwell in first match since USMNT appointment</title>
+<link>https://www.nytimes.com/athletic/7889201/2026/12/26/roberto-martinez-celtic-motherwell-usmnt-coach</link>
+<guid isPermaLink="false">434f64a93bffa25c09f7ad2073a558693a7c7bd59ea77756eca08b1b0e53c339</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:23:02 +0000</pubDate>
+<description>The coach was at Celtic Park on Boxing Day with United States national team defender Cameron Carter-Vickers captaining the hosts.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26101413/GettyImages-2310789105-scaled-e1798298075778.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26101413/GettyImages-2310789105-scaled-e1798298075778.jpg" medium="image"/>
+</item>
+<item>
+<title>Top 10 World Juniors performance by Oilers players and what to expect this year</title>
+<link>https://www.nytimes.com/athletic/7888794/2026/12/26/edmonton-oilers-world-juniors-canada-prospects</link>
+<guid isPermaLink="false">5f329c9dd937fcf9ee49f04f40d3a74328de66b745c678792971d114e8a06013</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:15:58 +0000</pubDate>
+<description>Four prospects are playing at this year’s tournament where Oilers players have a long history of success.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26094608/GettyImages-2290050336-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26094608/GettyImages-2290050336-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Leeds latest: Farke on 'heartbreaking' Gruev error at Villa</title>
+<link>https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">34a06abbf25bda1086ae4bc71196434737ebc74c8f3328e6099bae254b447bda</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:11:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402" medium="image"/>
+</item>
+<item>
+<title>Lulamba strikes King George gold at Kempton</title>
+<link>https://www.skysports.com/racing/news/12040/13627475/kempton-lulamba-clinches-king-george-vi-chase-gold-for-nicky-henderson-and-nico-de-boinville</link>
+<guid isPermaLink="false">42e8fc0c0de8421f7a39f2cc8f1968dd1c2b540625b66688dc4dd66a09807fc0</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:10:00 +0000</pubDate>
+<description>Lulamba turned the Ladbrokes King George VI Chase at Kempton Park into a Boxing Day procession with a spectacular victory.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-lulamba-racing_7441783.jpg?20261226150715" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-lulamba-racing_7441783.jpg?20261226150715" medium="image"/>
+</item>
+<item>
+<title>Man Utd latest: Martinez could be back to face Sunderland, says Pochettino</title>
+<link>https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">672f9bf13c282492265dc9fba3b4c2155075c8beab4f0c86019778fa713e7c13</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:55:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625" medium="image"/>
+</item>
+<item>
+<title>Mauricio Pochettino says any Manchester United signings need to 'perform quickly'</title>
+<link>https://www.nytimes.com/athletic/7889147/2026/12/26/mauricio-pochettino-manchester-united-transfers</link>
+<guid isPermaLink="false">22b9bd0c0451b8f56cc96e8784cffe6731d6377500454d83fd209d95dbd2470f</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:38:21 +0000</pubDate>
+<description>"I think they need to come and to perform," Pochettino said. "That is why we are working so hard to try to identify the right profile."</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090540/pochettino-dec-26.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090540/pochettino-dec-26.jpg" medium="image"/>
+</item>
+<item>
+<title>How to watch Bengals vs. Colts: TV channel and streaming options for December 26</title>
+<link>https://www.nytimes.com/athletic/7889220/2026/12/26/bengals-vs-colts-stream-how-to-watch-dec-26</link>
+<guid isPermaLink="false">a794bfa322463da2489dff3e970e71699c12466f84ffd30b17f06cd39cbf510a</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:31:36 +0000</pubDate>
+<description>Find out how to watch the Cincinnati Bengals play the Indianapolis Colts, with time, TV channel and streaming information.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26113837/VUcDNQc.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26113837/VUcDNQc.jpg" medium="image"/>
+</item>
+<item>
+<title>Aston Villa 2 Leeds 0: Gruev scores horror own goal as Farke's side come unstuck</title>
+<link>https://www.nytimes.com/athletic/7884595/2026/12/26/aston-villa-2-leeds-united-0-gruev-jackson</link>
+<guid isPermaLink="false">1c1ef1eac880cb8d773770d985dbda1ce52b4b2f50d6e2e23c952f86ab2ac810</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:27:27 +0000</pubDate>
+<description>Beren Cross analyses the key talking points from Leeds United's 2-0 loss to Aston Villa</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090509/GettyImages-2311777364-scaled-e1798294005418.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26090509/GettyImages-2311777364-scaled-e1798294005418.jpg" medium="image"/>
+</item>
+<item>
+<title>Georgia safety Rasean Dinkins arrested, charged with speeding in Bulldogs' latest driving incident</title>
+<link>https://www.nytimes.com/athletic/7889068/2026/12/26/georgia-rasean-dinkins-arrested-speeding</link>
+<guid isPermaLink="false">c79601ee2e5d3b8532f65e60afc59e06987fc40c9add0d3790a2ecfa6eaf75eb</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:24:06 +0000</pubDate>
+<description>Dinkins’ incident is the 14th known arrest on driving-related charges to come out of the program since 2023. He was released Friday.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26074524/GettyImages-2307868665-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26074524/GettyImages-2307868665-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>English spinner Chohan taken to hospital after on-field collision in Big Bash</title>
+<link>https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league</link>
+<guid isPermaLink="false">00aeb107902efab9b943862059e710d9bb27750e1a9e2f3ba384cea0f34ed5ff</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:50:00 +0000</pubDate>
+<description>English spin bowler Jafer Chohan was taken to hospital after colliding with a team-mate during Sydney Sixers' match against Brisbane Heat in the Big Bash League.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-jafer-chohan-big-bash-league_7441701.jpg?20261226134742" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-jafer-chohan-big-bash-league_7441701.jpg?20261226134742" medium="image"/>
+</item>
+<item>
+<title>Vancouver Canucks trade tiers: Ranking the market value of every player at the end of 2026</title>
+<link>https://www.nytimes.com/athletic/7881877/2026/12/26/vancouver-canucks-trade-tiers-value-2026</link>
+<guid isPermaLink="false">d6f650212ab7cc9163ec46b901acffa03f13d40f3511e9b9b281006565869363</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:15:29 +0000</pubDate>
+<description>What exactly can the rebuilding Canucks add to their coffers of draft picks and young players before the trade deadline?</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21174720/GettyImages-2304695831-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21174720/GettyImages-2304695831-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Patrick Mahomes has tormented the 49ers. Ranking their 10 toughest losses under Kyle Shanahan</title>
+<link>https://www.nytimes.com/athletic/7887912/2026/12/26/49ers-chiefs-history-kyle-shanahan-patrick-mahomes</link>
+<guid isPermaLink="false">85251a7b09d216424adee9b07c836b6d81c09d6c1628a0c73a79b3225df77e15</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:15:29 +0000</pubDate>
+<description>Of the 10 worst 49ers losses of the Kyle Shanahan era, four have come against one opponent. (Spoiler: It's the Chiefs)</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25182601/AP24294791543466-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25182601/AP24294791543466-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>'Sorry Daddy!' - Jake Paul suffers ultimate boxing karma in KO loss</title>
+<link>https://www.skysports.com/watch/video/13627493/jake-paul-suffers-ultimate-boxing-karma-in-ko-loss-to-cedric-doumbe-sorry-daddy</link>
+<guid isPermaLink="false">3f8ec7a544e2b0396bdb9a5286eb1d5b76959283eb59c81d2c2bb95ca591473f</guid>
+<source>Sky Sports Boxing</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:03:00 +0000</pubDate>
+<description>Cedric Doumbe made Jake Paul keep to his word following the KO defeat on Christmas Eve.</description>
+<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7441682.jpg?20261226131431" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7441682.jpg?20261226131431" medium="image"/>
 </item>
 <item>
 <title>The Aaron Gordon trade has given the Nuggets a jolt they sorely needed</title>
@@ -147,204 +939,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/26053757/GettyImages-2311742726-scaled-e1798281542405.jpg" medium="image"/>
 </item>
 <item>
-<title>Fans respond to Ryan Clark's suggestion that Brock Purdy has surpassed Patrick Mahomes 'as a current player'</title>
-<link>https://sports.yahoo.com/nfl/articles/fans-respond-ryan-clarks-suggestion-123000226.html</link>
-<guid isPermaLink="false">fa845dce0061cf03a520c50bf7abc129d8218071f49c57b858d22415871fbf23</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:30:00 +0000</pubDate>
-<description>The San Francisco 49ers and the Kansas City Chiefs go head-to-head this weekend and Ryan Clark has suggested that Brock Purdy has surpassed Patrick Mahomes as a current player ahead of their tie. The 49ers have already secured a postseason berth in 2026 with Purdy leading the line, while the Chiefs are fifth in the AFC playoff picture right now.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/aa8df9abf7f978c43acb791b326a5a7c.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/aa8df9abf7f978c43acb791b326a5a7c.jpg" medium="image"/>
-</item>
-<item>
-<title>Are Juventus close to rediscovering any sort of a magic formula?</title>
-<link>https://sports.yahoo.com/soccer/articles/juventus-close-rediscovering-sort-magic-123000442.html</link>
-<guid isPermaLink="false">e5fdfadd7b2e7e99b25174e2600fa18f29346818054b3637728a6af38ea62a07</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:30:00 +0000</pubDate>
-<description>There were positives signs against Roma. But there’s also been losses like against Monza.</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/e4433ce33cdac7655d58f9b37547b6d7.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/e4433ce33cdac7655d58f9b37547b6d7.jpg" medium="image"/>
-</item>
-<item>
-<title>Bayern Munich’s 2027 summer tour will start foray into new, unexplored markets</title>
-<link>https://sports.yahoo.com/soccer/articles/bayern-munich-2027-summer-tour-123000179.html</link>
-<guid isPermaLink="false">6ad07361a4ff1334209eb293b0d26e3bfef4dc5896e6f24c70e6ed8e4ed8cf20</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:30:00 +0000</pubDate>
-<description>Bayern continue to look for new opportunities to grow (and earn more money).</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/85a7a1323e7fee8187ba13f04b021d28.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/85a7a1323e7fee8187ba13f04b021d28.jpg" medium="image"/>
-</item>
-<item>
-<title>Agent Moises! Chelsea star Caicedo reveals his secret role in Romeo Lavia transfer as midfield partnership blossoms</title>
-<link>https://sports.yahoo.com/soccer/articles/agent-moises-chelsea-star-caicedo-122950749.html</link>
-<guid isPermaLink="false">d6b8e9c8a8895b036c258e3e06aa3286e803e3819130bc465d6de8d8e9d31ad5</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:29:50 +0000</pubDate>
-<description>Moises Caicedo has opened up about the blossoming partnership he has formed with Romeo Lavia in the heart of the Chelsea midfield this season. The Ecuadorian international revealed that their connection started long before they stepped onto the pitch together at Stamford Bridge, dating back to their time on the south coast.</description>
-<enclosure url="https://media.zenfs.com/en/goal_com_505/cebf6e022521707079c1f1c093dd3e94.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/goal_com_505/cebf6e022521707079c1f1c093dd3e94.jpg" medium="image"/>
-</item>
-<item>
-<title>'May you score at least 78': Why Javed Akhtar wants Smriti Mandhana to achieve this special feat against South Africa</title>
-<link>https://sports.yahoo.com/general/articles/may-score-least-78-why-122800524.html</link>
-<guid isPermaLink="false">b5ec3689e2a1914ac859072c3bb95c997adeead104ab390c701774241738b8b8</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:28:00 +0000</pubDate>
-<description>Smriti Mandhana is 77 runs away from becoming the first cricketer to reach 5,000 T20I runs. Javed Akhtar has wished her success ahead of Saturday’s series opener. She has scored 4,923 runs in 182 matches, including two centuries and 37 half-centuries. As India’s captain against South Africa, Mandhana could also match Virat Kohli’s record of 39 T20I scores above fifty.</description>
-<enclosure url="https://media.zenfs.com/en/willow_sports_articles_673/23158289f28923a9670e06d493cec7d0.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/willow_sports_articles_673/23158289f28923a9670e06d493cec7d0.jpg" medium="image"/>
-</item>
-<item>
-<title>Real Madrid forward decides to stay at club in January amid strong AC Milan interest &amp;#8211; report</title>
-<link>https://sports.yahoo.com/soccer/articles/real-madrid-forward-decides-stay-122500125.html</link>
-<guid isPermaLink="false">d1c18454a51a51103b32e37c4bb3ee7eb9f1d0e2151eca525aac348da17f2d18</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:25:00 +0000</pubDate>
-<description>In a key development, GE Globo (h/t Le Journal du Real) reports that Endrick has decided to stay put at Real Madrid in the January transfer window, bringing an end to the chatter surrounding his futur...</description>
-<enclosure url="https://media.zenfs.com/en/madrid_universal_articles_561/13f0b44f9dcb3adf3d59362e926f0a92.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/madrid_universal_articles_561/13f0b44f9dcb3adf3d59362e926f0a92.jpg" medium="image"/>
-</item>
-<item>
-<title>YouTube Gold: Dennis The Menace</title>
-<link>https://sports.yahoo.com/nba/articles/youtube-gold-dennis-menace-122300502.html</link>
-<guid isPermaLink="false">6113e079502335d3a2da48ceb24e4cddca53d836f2cdeae060bc1f6a34ffeb14</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:23:00 +0000</pubDate>
-<description>Dennis Rodman is most remembered as one of the biggest oddballs to ever play in the NBA. Between his attention-seeking fashion statements and emulation of his former squeeze Madonna, and her genius for self-promotion, people forget that Rodman was an incredible basketball player. Rodman was immensely talented, of course, but so are a lot of […]</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/e65417043efc44ff92700d2269888d91.png_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/e65417043efc44ff92700d2269888d91.png_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Nine points in nine days will bring title winning cheer</title>
-<link>https://sports.yahoo.com/soccer/articles/nine-points-nine-days-bring-122200882.html</link>
-<guid isPermaLink="false">48a4147213cd7bcab6e4e615d52e6189f49d844abfab24e3408afca8632df323</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:22:00 +0000</pubDate>
-<description>Let’s kickstart a vital week with three points…2nd December 2026; Dens Park, Dundee, Scottish Premiership , Dundee versus Celtic; Camilo Duran of Celtic celebrates after he scores from the penalty...</description>
-<enclosure url="https://media.zenfs.com/en/the_celtic_star_articles_180/71381a2acca32f6406cae1f02b501726.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_celtic_star_articles_180/71381a2acca32f6406cae1f02b501726.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Mike McCarthy Is Not Beating Any of the Allegations,’ ‘Showing Us in 4K’ — Former Steeler Puts PIT HC on Blast All Over Again, Says Aaron Rodgers Was Right</title>
-<link>https://sports.yahoo.com/nfl/articles/mike-mccarthy-not-beating-allegations-122128500.html</link>
-<guid isPermaLink="false">deb77b3177ff054716622da93799f98a2d571a96529696ae2c894c4ab5573ffa</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:21:28 +0000</pubDate>
-<description>Christmas came with a full plate of football on Friday, and “The Pivot Podcast,” the show former Pittsburgh Steelers safety Ryan Clark hosts with Fred Taylor and Channing Crowder, dropped a holiday episode to go with it, in what was an opportune moment to go over everything that transpired when Pittsburgh stumbled to a 13-13 overtime tie with the Ravens in Week 15. Clark put Steelers head coach Mike McCarthy on blast for a laundry list of reasons, not least the slipup involving Will Howard.</description>
-<enclosure url="https://media.zenfs.com/en/pro_football_network_512/36672077d45e310f3027a5521544f9e1.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/pro_football_network_512/36672077d45e310f3027a5521544f9e1.jpg" medium="image"/>
-</item>
-<item>
-<title>Castro tempted by River Plate</title>
-<link>https://sports.yahoo.com/soccer/articles/castro-tempted-river-plate-122100766.html</link>
-<guid isPermaLink="false">4e0f20dc7204e59b7fd96b2ab48fc47f1120a52a1bc3467d2a08cb29334c1ffb</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:21:00 +0000</pubDate>
-<description>Just a few months after arriving in the capital, Santiago Castro has landed on River Plate’s radar. The Argentine club is seeking attacking reinforcements for the 2027 season, and the former Bologna...</description>
-<enclosure url="https://media.zenfs.com/en/romapress_articles_142/234aca7677d794a0875b20315f199edb.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/romapress_articles_142/234aca7677d794a0875b20315f199edb.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Feyenoord announce Pascal Jansen as new boss with 18-month contract</title>
-<link>https://sports.yahoo.com/soccer/articles/feyenoord-announce-pascal-jansen-boss-122100062.html</link>
-<guid isPermaLink="false">fdeeaad94a0e11b92eb3321d7679ac07e3bf26719a9385c31809aed488fd6e55</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:21:00 +0000</pubDate>
-<description>In something of a festive announcement, Pascal Jansen has been declared the new Feyenoord boss. The 53-year-old will take the reins after Giovanni van Bronckhorst’s mutual departure.The London-born ...</description>
-<enclosure url="https://media.zenfs.com/en/get_belgian_and_dutch_football_news_262/cd0ccb4122eccc24dc163ff65718b831.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/get_belgian_and_dutch_football_news_262/cd0ccb4122eccc24dc163ff65718b831.jpg" medium="image"/>
-</item>
-<item>
-<title>Packers’ Jordan Love toasted for ‘special’ game by ex-Saints tackle</title>
-<link>https://sports.yahoo.com/nfl/articles/packers-jordan-love-toasted-special-122048720.html</link>
-<guid isPermaLink="false">970f48001d50f71774b28ec4bd12553dd0fc6f2cc1597c3853a5effda9b3a6ac</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:20:48 +0000</pubDate>
-<description>Green Bay Packers Jordan Love may not have gotten the result he wanted against the Chicago Bears , but his performance still earned recognition from a respected former NFL player. Despite Green Bay’s narrow Christmas Day defeat , the Packers quarterback received an encouraging message from former New Orleans Saints offensive tackle Terron Armstead, […] The post Packers’ Jordan Love toasted for ‘special’ game by ex-Saints tackle appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/f086a575639630e15ed0b8c64a815045.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/f086a575639630e15ed0b8c64a815045.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Caleb Williams shares 'emotional' appreciation for Ben Johnson with Michael Irvin</title>
-<link>https://sports.yahoo.com/nfl/articles/caleb-williams-shares-emotional-appreciation-122000865.html</link>
-<guid isPermaLink="false">ff39de333cde90c04d5d60e06449cf91bcb9ecf3063df5d6254c389cba539134</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:20:00 +0000</pubDate>
-<description>Caleb Williams has nothing but good things to say about his head coach Ben Johnson, giving a wholesome answer to Michael Irvin about their relationship. Caleb Williams and Ben Johnson have developed a close relationship since the 40-year-old became the Chicago Bears head coach, with Johnson challenging his quarterback to become more disciplined and efficient.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/ebd32e72599f31db279ccd449b11ec04.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/ebd32e72599f31db279ccd449b11ec04.jpg" medium="image"/>
-</item>
-<item>
-<title>Unai Emery explains Alysson absence against Leeds in Aston Villa blow</title>
-<link>https://sports.yahoo.com/soccer/articles/unai-emery-explains-alysson-absence-120758939.html</link>
-<guid isPermaLink="false">002fa2de9995c04fd69d652c8702706de2010c50aa4df8efe1c016f909a34ede</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:19:24 +0000</pubDate>
-<description>The in-form Brazilian has scored eight times for Villa this season but misses out due to a ‘personal issue’</description>
-<enclosure url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/6a7a9d8c11383ca91bc9d2c19f865208.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/6a7a9d8c11383ca91bc9d2c19f865208.jpg" medium="image"/>
-</item>
-<item>
-<title>Phillies news: Joey Wendle, Chris Bassitt, prospects</title>
-<link>https://sports.yahoo.com/mlb/articles/phillies-news-joey-wendle-chris-121809033.html</link>
-<guid isPermaLink="false">2076eff68d353878a0fbb7f457f72b3657442f50a6d2ed361356cbe6c4d08cab</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:18:09 +0000</pubDate>
-<description>Time to chill</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/6de68bb7c8820a49b423a46202d0992c.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/6de68bb7c8820a49b423a46202d0992c.jpg" medium="image"/>
-</item>
-<item>
-<title>Josh Allen Christmas heroics get perfect Hailee Steinfeld reaction</title>
-<link>https://sports.yahoo.com/nfl/articles/josh-allen-christmas-heroics-perfect-121742746.html</link>
-<guid isPermaLink="false">8abe2343843fc03c55fcd4be0d7503830e0f696ce07d3dc92a1f7ea2fcc7cca4</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:17:42 +0000</pubDate>
-<description>Buffalo Bills superstar Josh Allen pulled off a Christmas miracle, and wife Hailee Steinfeld had a brilliant response.</description>
-<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/bc82746a5b6aa7a9a61bb9c5b28be159.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/bc82746a5b6aa7a9a61bb9c5b28be159.jpg" medium="image"/>
-</item>
-<item>
-<title>Richard Sherman says it'll be hard for Bills to 'live with' not allowing James Cook historic touchdown attempt</title>
-<link>https://sports.yahoo.com/nfl/articles/richard-sherman-says-itll-hard-121516755.html</link>
-<guid isPermaLink="false">167060d84a4b6d0e66a10516aec4c3e83c1f4882b1274fbde26b41f29f070533</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:15:16 +0000</pubDate>
-<description>Richard Sherman doesn’t agree with the Buffalo Bills denying James Cook the opportunity to make history as a running back. Cook had the opportunity to break the NFL record for consecutive games with a rushing touchdown by producing his 13th in the Bills’ win over the Chicago Bears.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/4f3c072630d2075152fce250e3c3237f.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/4f3c072630d2075152fce250e3c3237f.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Who allowed this?’ – NFL fans react to national anthem before Seahawks-Rams</title>
-<link>https://sports.yahoo.com/nfl/articles/allowed-nfl-fans-react-national-121500258.html</link>
-<guid isPermaLink="false">f74ccbdca5a56c49143b3d28d41633a9a486fe791fd11e85bb2de0ac893d3eba</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:15:00 +0000</pubDate>
-<description>The Seattle Seahawks and Los Angeles Rams put on an NFC West battle to bring a close to Christmas Day, but not all fans were impressed going into the game. Both the Seahawks and the Rams played their roles in the tense affair in the Pacific Northwest, with the reigning Super Bowl champions coming out on top.</description>
-<enclosure url="https://media.zenfs.com/en/hitc_articles_832/fbf93def8b53ba9ec9ec7b941b0b7eea.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/hitc_articles_832/fbf93def8b53ba9ec9ec7b941b0b7eea.jpg" medium="image"/>
-</item>
-<item>
 <title>Should the Warriors roll the dice on an Anthony Davis trade? Here are the pros and cons</title>
 <link>https://www.nytimes.com/athletic/7888384/2026/12/26/warriors-anthony-davis-trade-pros-cons-stephen-curry</link>
 <guid isPermaLink="false">8a6d40bca31bd5d7214862668b94cb6035c1fdc8b6958cbac572f6169b8e25f9</guid>
@@ -354,28 +948,6 @@
 <description>Davis has the talent to help the Warriors, but acquiring him would come with a high cost.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25165133/GettyImages-2310603174-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25165133/GettyImages-2310603174-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Everton vs Sunderland: Starting Lineups, TV and Live Streams, How to Watch Online</title>
-<link>https://sports.yahoo.com/soccer/articles/everton-vs-sunderland-starting-lineups-121110977.html</link>
-<guid isPermaLink="false">182734f532f8c6ecddf527ffce6bd1699df18a0340e2ce582f097862920489e0</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:11:10 +0000</pubDate>
-<description>The Toffees are hosting Sunderland desperately looking to get back to form</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/a41651be37b9ec771517c7313054c245.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/a41651be37b9ec771517c7313054c245.jpg" medium="image"/>
-</item>
-<item>
-<title>PROFILE | Are we witnessing the Illia Zabarnyi-Marquinhos transition at PSG?</title>
-<link>https://sports.yahoo.com/soccer/articles/profile-witnessing-illia-zabarnyi-marquinhos-121000740.html</link>
-<guid isPermaLink="false">82fe2c933e2fbb555fa63a37ed558a1c26513e36fbafc4d4c228efa8cca328ef</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 12:10:00 +0000</pubDate>
-<description>Illia Zabarnyi’s move to Paris Saint-Germain has not quite gone to script. When he arrived in the summer of 2025 off the back of an excellent season alongside Dean Huijsen in the AFC Bournemouth def...</description>
-<enclosure url="https://media.zenfs.com/en/get_french_football_news_702/6ea93879a8625183c8a1c901ec3a5676.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/get_french_football_news_702/6ea93879a8625183c8a1c901ec3a5676.jpg_up.jpg" medium="image"/>
 </item>
 <item>
 <title>Donte DiVincenzo is back: The emotions, the work and the emoji behind his fast return</title>
@@ -444,17 +1016,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25233456/2026-12-25T212750Z_233895610_MT1USATODAY30661991_RTRMADP_3_NBA-PHILADELPHIA-76ERS-AT-LOS-ANGELES-LAKERS-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Sheff Utd take the lead against Middlesbrough LIVE!</title>
-<link>https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770</link>
-<guid isPermaLink="false">eef299846af5b635a8d04a4348c043bd5f58dfbba1b6fe95caab012678ab3aef</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 11:10:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-patrick-bamford-sheffield-united_7441652.jpg?20261226124407" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-patrick-bamford-sheffield-united_7441652.jpg?20261226124407" medium="image"/>
-</item>
-<item>
 <title>Bills' DJ Moore rebounds from injury, plays hero with epic catch: 'Pure willpower'</title>
 <link>https://www.nytimes.com/athletic/7888762/2026/12/26/josh-allen-dj-moore-bills-broncos</link>
 <guid isPermaLink="false">f55ff72bb2dc47dadb633072502716218c6659d9147f4369a5269a588f5526a5</guid>
@@ -486,28 +1047,6 @@
 <description>With Friday’s loss, the Heat have now lost two games in a row for the first time since their 0-4 start.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25202532/GettyImages-2310747753-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25202532/GettyImages-2310747753-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>NBA Christmas live updates: New-look Nuggets beat Warriors; LeBron James torments Lakers in LA return; Wemby saves Spurs</title>
-<link>https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3</link>
-<guid isPermaLink="false">fc236e569f0896280f02d1e6eae9b2e3c62e2c2abadbc75d35d12520cbccf039</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 11:00:06 +0000</pubDate>
-<description>LeBron James and the 76ers routed the Lakers 126-104 in James' return to Los Angeles, turning around a double-digit deficit. Meanwhile, Victor Wembanyama scored 41 against the Knicks, while the Celtics pummeled Miami and Oklahoma City outlasted Minnesota.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/q59CFAVcmiV3_g7MyjOGj879G_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/q59CFAVcmiV3_g7MyjOGj879G_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>Villa lead Leeds through Jackson LIVE!</title>
-<link>https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604</link>
-<guid isPermaLink="false">35cb57052982fdaa3bfaffd89b0bccd57842ec5252184c9de23d59e1ef2af2a2</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-nicolas-jackson-premier-league_7441659.jpg?20261226125142" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-nicolas-jackson-premier-league_7441659.jpg?20261226125142" medium="image"/>
 </item>
 <item>
 <title>Broncos' record close-game streak ends, but title hopes remain intact</title>
@@ -609,21 +1148,10 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23104742/GettyImages-2310548844-scaled-e1798041039281.jpg" medium="image"/>
 </item>
 <item>
-<title>Highlights: Four wickets! England make excellent start to second Test!</title>
-<link>https://www.skysports.com/watch/video/13627466/highlights-four-wickets-england-make-blistering-start-to-second-test</link>
-<guid isPermaLink="false">5c6439014e31ac56970ca3e1b23f8b42dfb63878df437344e9ec3170b2fab9ac</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 10:03:00 +0000</pubDate>
-<description>Highlights from the morning session of the opening day of the second Test in Centurion.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-highlights-robinson_7441573.jpg?20261226100308" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-highlights-robinson_7441573.jpg?20261226100308" medium="image"/>
-</item>
-<item>
 <title>Doumbe: KSI face-off shows Paul really underestimated me</title>
-<link>https://www.skysports.com/boxing/news/12040/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory</link>
-<guid isPermaLink="false">835a600210ca18860f9360a85d8a8f8969a8040a4fbd47d2b285688c268b031b</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/boxing/news/12183/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory</link>
+<guid isPermaLink="false">f2572f37c35ab02fe1a09239c31bb61f8135b351af1b07bcd48d6d0785992a88</guid>
+<source>Sky Sports Boxing</source>
 <category>sports</category>
 <pubDate>Sat, 26 Dec 2026 09:50:00 +0000</pubDate>
 <description>French kickboxing star Cedric Doumbe handed Jake Paul a heavy knockout loss when they boxed in Dubai on Christmas Eve.</description>
@@ -631,18 +1159,7 @@
 <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-jake-paul-cedric-doumbe_7441542.jpg?20261226092903" medium="image"/>
 </item>
 <item>
-<title>LeBron James plays against son in historic NBA first</title>
-<link>https://www.skysports.com/nba/news/12040/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104</link>
-<guid isPermaLink="false">3e4375aa45ae4426d9eea7a4fb82985ac050e5fbec1eddeb9ef1b0d0528d505f</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 09:30:00 +0000</pubDate>
-<description>LeBron James and his son Bronny James made NBA history when they played against each other on Christmas Day.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-bronny-james-lebron-james_7441526.jpg?20261226085243" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-bronny-james-lebron-james_7441526.jpg?20261226085243" medium="image"/>
-</item>
-<item>
-<title>Spurs latest: We will spend money in January, says De Zerbi</title>
+<title>Spurs latest: Marmoush left out to improve 'physical condition', says De Zerbi</title>
 <link>https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
 <guid isPermaLink="false">8fc52795153ba4372601ba1f5767b61adf0b1a08cea45bf13f4abc67cf63f23a</guid>
 <source>Sky Sports Premier League</source>
@@ -654,9 +1171,9 @@
 </item>
 <item>
 <title>Australia reach 81-3 as rain affects third Test against New Zealand</title>
-<link>https://www.skysports.com/cricket/news/12040/13627453/kyle-jamieson-takes-100th-test-wicket-for-new-zealand-as-australia-reach-81-3-as-rain-affects-first-day-of-third-test</link>
-<guid isPermaLink="false">c3c56a1eb8b6585e7afd4b63ba67afb687825431558f432a8a3be5a0239b2241</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/cricket/news/12123/13627453/kyle-jamieson-takes-100th-test-wicket-for-new-zealand-as-australia-reach-81-3-as-rain-affects-first-day-of-third-test</link>
+<guid isPermaLink="false">6203ad9bf3c3f2d08fb75941b49f226b1d4a0a3036ad0c700805d1ea19fb939c</guid>
+<source>Sky Sports Cricket</source>
 <category>sports</category>
 <pubDate>Sat, 26 Dec 2026 08:27:00 +0000</pubDate>
 <description>Kyle Jamieson led New Zealand's dominant pace attack as Australia edged cautiously to 81-3 on the first day of the Boxing Day Test at the Melbourne Cricket Ground on Saturday.</description>
@@ -664,32 +1181,10 @@
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-kyle-jamieson-new-zealand_7441514.jpg?20261226091727" medium="image"/>
 </item>
 <item>
-<title>History! LeBron and Bronny James become first father-son duo to face each other in NBA</title>
-<link>https://www.skysports.com/watch/video/13627451/philadelphia-76ers-los-angeles-lakers-nba-highlights</link>
-<guid isPermaLink="false">56a57bac043fa4f99de421977ecb4e19f3dcf1541cc7b60df982603dc57fcd96</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 08:18:00 +0000</pubDate>
-<description>Highlights from the NBA game between the Philadelphia 76ers and Los Angeles Lakers, where LeBron James came up against his son Bronny James, creating NBA history.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-lakers-76ers-lebron-james_7441518.jpg?20261226083613" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-lakers-76ers-lebron-james_7441518.jpg?20261226083613" medium="image"/>
-</item>
-<item>
-<title>Lampard offers Alonso backing ahead of Chelsea reunion</title>
-<link>https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future</link>
-<guid isPermaLink="false">a52b7de07e4a2976fb6ce5a34ce53579d2b8aa3843b03e84024cbded76bd34cf</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-<description>Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.</description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138" medium="image"/>
-</item>
-<item>
 <title>Scorecard: South Africa vs England, second Test, Centurion</title>
 <link>https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54</link>
 <guid isPermaLink="false">a852d94758cde8e24765057279f57a57931ce9b60f40f1da9c5c62db91fd5739</guid>
-<source>Sky Sports Football</source>
+<source>Sky Sports Cricket</source>
 <category>sports</category>
 <pubDate>Sat, 26 Dec 2026 07:50:00 +0000</pubDate>
 <description>Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.</description>
@@ -730,180 +1225,26 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/22050146/cozierbuon.png" medium="image"/>
 </item>
 <item>
-<title>Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest</title>
-<link>https://www.nytimes.com/athletic/7873514/2026/12/26/forest-january-transfer-dealsheet-latest-on-aina-future-and-mamardashvili-interest</link>
-<guid isPermaLink="false">7b61a42d386ad3bf459987fc6532aecb46de4095f3d6cd39454485f16b38c8cc</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:43 +0000</pubDate>
-<description>What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20100127/ainamarma.png" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20100127/ainamarma.png" medium="image"/>
-</item>
-<item>
-<title>Leeds January Transfer DealSheet: Latest on Bahoya and other plans ahead of window</title>
-<link>https://www.nytimes.com/athletic/7869998/2026/12/26/leeds-january-transfer-dealsheet</link>
-<guid isPermaLink="false">9f0c070e4936e8ec17e1e45ef730fe54cc9e6ea91e689df660b829b15920b55b</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:39 +0000</pubDate>
-<description>What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/22115303/farkeboyah.png" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/22115303/farkeboyah.png" medium="image"/>
-</item>
-<item>
-<title>Liverpool January Transfer DealSheet: Latest on Araujo and Camara ahead of window</title>
-<link>https://www.nytimes.com/athletic/7874999/2026/12/26/liverpool-january-transfer-latest-dealsheet-2027</link>
-<guid isPermaLink="false">f231343da3a687290223eafddf0a58d5573a8d22a1aa86fffac90a49cdde2e37</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:27 +0000</pubDate>
-<description>The Athletic has the latest on Liverpool's January plans ahead of the transfer window</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/19115550/liverpoolDS.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/19115550/liverpoolDS.jpg" medium="image"/>
-</item>
-<item>
-<title>Aston Villa January Transfer DealSheet: Latest on Garnacho, Buendia and Guessand ahead of window</title>
-<link>https://www.nytimes.com/athletic/7845205/2026/12/26/aston-villa-transfers-january-plans</link>
-<guid isPermaLink="false">5f3a5eabea85dde5a6309e94779e4ae7363b1f9d9937b9027026a431c38a78ce</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:26 +0000</pubDate>
-<description>What positions are they looking at? Will anyone move out on loan? Do they need to sell?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20091618/garnavbuendia.png" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20091618/garnavbuendia.png" medium="image"/>
-</item>
-<item>
-<title>Tottenham Hotspur January Transfer DealSheet: Latest on striker hopes for the window</title>
-<link>https://www.nytimes.com/athletic/7884375/2026/12/26/tottenham-january-transfer-dealsheet-latest-news</link>
-<guid isPermaLink="false">f8a4213b9174a7854841e6a94ff6815645113b7ca25e52c5e9d375fb900a6aa2</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:25 +0000</pubDate>
-<description>Richarlison has left, Dominic Solanke is out of form and Omar Marmoush has scored once all season. Can De Zerbi strengthen his attack?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24114958/GettyImages-2310834269-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24114958/GettyImages-2310834269-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Man City January Transfer DealSheet: Latest on appeal impact ahead of the window</title>
-<link>https://www.nytimes.com/athletic/7872790/2026/12/26/man-city-january-transfer-dealsheet-latest-2027</link>
-<guid isPermaLink="false">0e6c2d803eba96b2062cdf6cc299e42168b5aad8b8fbbd720e274542f5c1574f</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:25 +0000</pubDate>
-<description>This is the latest on Manchester City's transfer plans for the January window</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21075717/GettyImages-2310690644-scaled-e1797857895863.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21075717/GettyImages-2310690644-scaled-e1797857895863.jpg" medium="image"/>
-</item>
-<item>
-<title>Arsenal January Transfer DealSheet: Latest on Antonio Nusa and Breno Sales ahead of window</title>
-<link>https://www.nytimes.com/athletic/7881374/2026/12/26/arsenal-january-transfer-dealsheet-latest-on-antonio-nusa-and-breno-sales-ahead-of-window</link>
-<guid isPermaLink="false">a31fc327d739d89745ef00cc72fc833209ebbeb590f121f10172c61d021f215c</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:14 +0000</pubDate>
-<description>What positions will they be looking at in January? Which players do they want? Do they need to sell? Will anyone move out on loan?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21131844/NusaSales.png" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21131844/NusaSales.png" medium="image"/>
-</item>
-<item>
-<title>Chelsea January Transfer DealSheet: Latest on Scott and Kone ahead of window</title>
-<link>https://www.nytimes.com/athletic/7877336/2026/12/26/chelsea-transfer-dealsheet-january-2027</link>
-<guid isPermaLink="false">335c838cfd639761fbac3660c14bff3ad7fedeee2d8a23dc1fc258b2fc032d03</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:13 +0000</pubDate>
-<description>This is the latest on Chelsea's plans ahead of the January transfer window</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20114704/chelseads.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20114704/chelseads.jpg" medium="image"/>
-</item>
-<item>
-<title>Newcastle January Transfer DealSheet: Latest on Younes Ebnoutalib interest</title>
-<link>https://www.nytimes.com/athletic/7880321/2026/12/26/newcastle-january-transfer-latest-2027-dealsheet</link>
-<guid isPermaLink="false">6732de684dca7ec16f0725a80207176a97563f357376d481df1b1b013dc4b9c8</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:08 +0000</pubDate>
-<description>This is the latest news on Newcastle's situation ahead of the January transfer window</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21112604/GettyImages-2307788254-scaled-e1797870388545.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21112604/GettyImages-2307788254-scaled-e1797870388545.jpg" medium="image"/>
-</item>
-<item>
-<title>Real Madrid January Transfer DealSheet: Are the Spanish giants still thinking about Nico Paz?</title>
-<link>https://www.nytimes.com/athletic/7875151/2026/12/26/real-madrid-transfer-january-window-mourinho</link>
-<guid isPermaLink="false">113500f771d4855ab3cf92b941437e4e6a7ba4f1c30f965cb5073ad5ce4ab305</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:40:05 +0000</pubDate>
-<description>Real Madrid are generally reluctant to spend in the January transfer window. Will that change under Jose Mourinho this year?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/19130206/GettyImages-2309166137.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/19130206/GettyImages-2309166137.jpg" medium="image"/>
-</item>
-<item>
-<title>Seahawks pounce on Rams' costly gamble to strengthen playoff position</title>
-<link>https://www.skysports.com/nfl/news/12040/13627441/nfl-seattle-seahawks-pounce-on-los-angeles-rams-costly-gamble-to-win-20-13-and-strengthen-playoff-position</link>
-<guid isPermaLink="false">00e64297827a4dea2d82309627df5d7b1b88059446b4f218ed9e9dcd3ececf79</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:31:00 +0000</pubDate>
-<description>The Seattle Seahawks defeated the Los Angeles Rams 20-13 in a game which swung on a stuffed Matthew Stafford sneak on fourth down early in the fourth quarter.</description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-jaxon-smith-njigba_7441482.jpg?20261226074734" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-jaxon-smith-njigba_7441482.jpg?20261226074734" medium="image"/>
-</item>
-<item>
-<title>South Africa 152-5 at tea as Bavuma fifty leads rebuild vs England LIVE!</title>
-<link>https://www.skysports.com/cricket/live-blog/12040/13627435/south-africa-vs-england-second-test-day-one-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion</link>
-<guid isPermaLink="false">f1a6cd79aca8bfbe8e253d4c8760d3e056d224c4f5465962c0fa62490a1a34a2</guid>
-<source>Sky Sports Football</source>
+<title>Robinson burst sets up brilliant day for England - as it happened</title>
+<link>https://www.skysports.com/cricket/live-blog/12123/13627435/south-africa-vs-england-second-test-day-one-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion</link>
+<guid isPermaLink="false">98fe12107d60f1a3c1d7d93f6fed92843e39e46a2db776ee087c51edafc481f8</guid>
+<source>Sky Sports Cricket</source>
 <category>sports</category>
 <pubDate>Sat, 26 Dec 2026 07:15:00 +0000</pubDate>
 <description></description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-temba-bavuma-south-africa-test-cricket_7441597.jpg?20261226110154" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-temba-bavuma-south-africa-test-cricket_7441597.jpg?20261226110154" medium="image"/>
-</item>
-<item>
-<title>NFL ATS picks, expert predictions: Week 16 bets and trends for every game</title>
-<link>https://www.nytimes.com/athletic/7887856/2026/12/26/nfl-ats-picks-expert-predictions-bets-trends-for-every-week-16-game</link>
-<guid isPermaLink="false">520e238872ad1e9a5c3cd96350cbb0fa205d9a36bbe0facc6ef2f0db0e9c4390</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:00:05 +0000</pubDate>
-<description>Get ready for the rest of NFL Week 16 action with Nick Kostos' picks and David Bearman's stats to know for every remaining game.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24164816/GettyImages-2311399673-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24164816/GettyImages-2311399673-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Self: I like getting compared to Littler</title>
-<link>https://www.skysports.com/darts/news/12040/13627376/archie-self-says-i-like-getting-compared-to-luke-littler-ahead-of-third-round-tie-against-andrew-gilding-at-world-darts-championship</link>
-<guid isPermaLink="false">487122a99d7c8ef90229a2bb4810ea1c432643c307f1d85aad79af743929291a</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
-<description>Teenager Archie Self has admitted he likes getting compared to Luke Littler as he looks to continue his remarkable run at the World Darts Championship.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-darts-archie-self_7441297.jpg?20261225114153" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-darts-archie-self_7441297.jpg?20261225114153" medium="image"/>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-england-test-cricket_7441601.jpg?20261226110615" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-ollie-robinson-england-test-cricket_7441601.jpg?20261226110615" medium="image"/>
 </item>
 <item>
 <title>Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?</title>
-<link>https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace</link>
-<guid isPermaLink="false">b97b6a05bbf47b47d4668ecbc6e8c4fad9ff79faa23e9ead29744ae01cceb6b5</guid>
-<source>Sky Sports Football</source>
+<link>https://news.sky.com/story/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace-13627181</link>
+<guid isPermaLink="false">bb73cb0c08358f9eb9abd1a7eff5360007a83c845bafed6b8db95fcb071352c6</guid>
+<source>Sky News Sports</source>
 <category>sports</category>
 <pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
 <description>Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.</description>
-<enclosure url="https://e1.365dm.com/26/11/1920x1080/skysports-darts-grand-slam-of-darts_7402173.jpg?20261109133829" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/11/1920x1080/skysports-darts-grand-slam-of-darts_7402173.jpg?20261109133829" medium="image"/>
-</item>
-<item>
-<title>How a must-have Christmas game came to be regarded as a sport: 'It is just a lot of fun'</title>
-<link>https://www.nytimes.com/athletic/7865317/2026/12/26/subbuteo-table-football-popularity</link>
-<guid isPermaLink="false">7e2d73480e3ac132360759764b924c3122ef0fda06af03ee9cfd8adaa016cf10</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:30:27 +0000</pubDate>
-<description>Table football has been quietly making a comeback, to such an extent that in some countries it is regarded as a sport</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23103830/GettyImages-166656970.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23103830/GettyImages-166656970.jpg" medium="image"/>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skysports-darts-grand-slam-of-darts_7402173.jpg?20261109133829" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skysports-darts-grand-slam-of-darts_7402173.jpg?20261109133829" medium="image"/>
 </item>
 <item>
 <title>Seahawks ruin Rams' postseason hopes with 20-13 win on Christmas: Latest updates and reaction</title>
@@ -915,61 +1256,6 @@
 <description>Jaxon Smith-Njigba shredded the Rams secondary, totaling nine catches for 121 yards with a touchdown.</description>
 <enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/rcN4xg0iGoLo_PHAcC8AA0qBG_1440x960.jpg" type="image/jpeg"/>
 <media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/rcN4xg0iGoLo_PHAcC8AA0qBG_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>Wrexham DealSheet: Focus on forwards and loans, with Nickson at forefront of deals</title>
-<link>https://www.nytimes.com/athletic/7831109/2026/12/26/wrexham-january-transfer-news-strikers</link>
-<guid isPermaLink="false">4a26641dfc2291f95ed9e3c58de45111a911902507158298171e793ec1811487</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:23:09 +0000</pubDate>
-<description>Wrexham are looking to bolster their promotion claims with some attacking options after injuries to key players</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2025/10/01015041/GettyImages-2243864747-scaled-e1761976301519.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2025/10/01015041/GettyImages-2243864747-scaled-e1761976301519.jpg" medium="image"/>
-</item>
-<item>
-<title>Barcelona January Transfer DealSheet: Will Hansi Flick's free-scoring side strengthen at the back?</title>
-<link>https://www.nytimes.com/athletic/7880893/2026/12/26/barcelona-transfer-dealsheet-balde-flick-deco</link>
-<guid isPermaLink="false">8e2552ba3dcc25b8a0fa26f4c34a367458ea1b137d9a07a85e620cf9d98bf4c5</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:20:56 +0000</pubDate>
-<description>Hansi Flick's side are flying high in La Liga and making progress in the Champions League. Are there still plans to strengthen?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21094835/GettyImages-2310108972-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/21094835/GettyImages-2310108972-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Crystal Palace January Transfer DealSheet: Can they source at least one centre-back and some pace?</title>
-<link>https://www.nytimes.com/athletic/7883179/2026/12/26/crystal-palace-transfers-defender-pace-dealsheet</link>
-<guid isPermaLink="false">efd093ed1302ef590a42d0550276ee20c2bc77763db693d8367fc905a32d6c97</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:20:49 +0000</pubDate>
-<description>Thomas Frank will have to create room in his 25-man Premier League squad to make the necessary mid-season additions</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23113606/1223_PalaceDealSheet.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23113606/1223_PalaceDealSheet.jpg" medium="image"/>
-</item>
-<item>
-<title>Everton January Transfer DealSheet: Will they sign a striker with TFG exploring a sale?</title>
-<link>https://www.nytimes.com/athletic/7862777/2026/12/26/everton-january-transfer-dealsheet-tfg</link>
-<guid isPermaLink="false">b5f8aa094f670c6fb4fa9d01d4110ea159e690299535089055fc86cf180b0b9c</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:16:58 +0000</pubDate>
-<description>Things are far from certain behind the scenes at Everton but they need reinforcements. Will they get them?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/15052912/GettyImages-2307419612-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/15052912/GettyImages-2307419612-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Elite clubs have a striker problem. They are obsessed with potential over potency</title>
-<link>https://www.nytimes.com/athletic/7884943/2026/12/26/manchester-united-hojlund-chelsea-jackson-delap</link>
-<guid isPermaLink="false">b36468350d4f5f2dfaee1f35ff2c06809bc9394c34dcc7a086881915d16011e9</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 05:12:39 +0000</pubDate>
-<description>Manchester United are struggling for goals. The number of reliable, available options may be even smaller than they imagined</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24120848/hojlund-jackson.png" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24120848/hojlund-jackson.png" medium="image"/>
 </item>
 <item>
 <title>Connections: Sports Edition today: Hints and answers for Dec. 26, 2026, puzzle No. 824</title>
@@ -992,17 +1278,6 @@
 <description>Seattle earns its fourth straight win and is in prime position to lock up an NFC wild-card spot.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25225846/GettyImages-2311732287-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25225846/GettyImages-2311732287-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Minnesota Wild demolished by Kings: Live updates from Michael Russo and Joe Smith</title>
-<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
-<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 04:08:58 +0000</pubDate>
-<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_xdtwnQJsbKj2_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_xdtwnQJsbKj2_1440x960.jpg" medium="image"/>
 </item>
 <item>
 <title>How the Bears held out for crucial win over NFC North rival Packers on Christmas Day</title>
@@ -1137,17 +1412,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25140833/GettyImages-2311686547.jpg" medium="image"/>
 </item>
 <item>
-<title>Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining</title>
-<link>https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk</link>
-<guid isPermaLink="false">d5e7c2423cd185b2e6ec724414a278613bea2a0a50fa17adcc802dd91f8ca0fd</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 25 Dec 2026 16:35:00 +0000</pubDate>
-<description>The top stories and transfer rumours from Saturday's newspapers...</description>
-<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824" medium="image"/>
-</item>
-<item>
 <title>Tulsa basketball player, home for Christmas, details time in ICE detention: 'I was freaking out'</title>
 <link>https://www.nytimes.com/athletic/7888120/2026/12/25/tulsa-brent-moss-ice-detention-home-christmas</link>
 <guid isPermaLink="false">2af97b14cb971d8b00c169f9079528fb00b7242bcf7f5af4cacba0017f25326d</guid>
@@ -1181,17 +1445,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/25044346/GettyImages-2310551004-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Aston Villa latest: Buendia pens new Villa deal</title>
-<link>https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
-<guid isPermaLink="false">dc62125ba36b5cb6ca6e00ddf7b972207214ced460d80c3f1ad2a28c0786a2de</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 25 Dec 2026 10:03:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826" medium="image"/>
-</item>
-<item>
 <title>Aston Villa's Emiliano Buendia signs new contract through to 2029</title>
 <link>https://www.nytimes.com/athletic/7887485/2026/12/25/emiliano-buendia-aston-villa-contract</link>
 <guid isPermaLink="false">32b81e2dbe45fbfc814854f16a2493580df205e3976724c5ad5007de5fe04f21</guid>
@@ -1203,10 +1456,21 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24083211/GettyImages-2307901279-scaled.jpg" medium="image"/>
 </item>
 <item>
+<title>Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day</title>
+<link>https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">bd6f7757791a77915965b29ee4d39001795add73ae447c2b6e3f21ecb3863480</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Fri, 25 Dec 2026 09:45:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104" medium="image"/>
+</item>
+<item>
 <title>England's Tribe ruled out of Test series after emergency eye surgery</title>
-<link>https://www.skysports.com/cricket/news/12040/13627356/south-africa-vs-england-cricket-asa-tribe-ruled-out-of-rest-of-test-series-after-illness-and-eye-surgery</link>
-<guid isPermaLink="false">e9675b0fc353c46b3b5ebd23470c2dabd7262298514ee0841ec5b3c5febea699</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/cricket/news/12123/13627356/south-africa-vs-england-cricket-asa-tribe-ruled-out-of-rest-of-test-series-after-illness-and-eye-surgery</link>
+<guid isPermaLink="false">076da0e661a652e93c6a40081f31b3c14d348f2edc5b004a02e737267f48a924</guid>
+<source>Sky Sports Cricket</source>
 <category>sports</category>
 <pubDate>Fri, 25 Dec 2026 09:30:00 +0000</pubDate>
 <description>Asa Tribe has been ruled out of the rest of England's series against South Africa after emergency eye surgery.</description>
@@ -1214,10 +1478,21 @@
 <media:content url="https://e0.365dm.com/26/11/1920x1080/skysports-asa-tribe-england-lions-cricket_7417863.jpg?20261127140118" medium="image"/>
 </item>
 <item>
+<title>Sunderland latest: Le Bris talks up Hume's influence</title>
+<link>https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">a0e88d7b3fc8524ba4e50bb0e69bc9dff47d53dfacffb9e89eade9c31fe67f17</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Fri, 25 Dec 2026 09:28:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538" medium="image"/>
+</item>
+<item>
 <title>Highlights: Jake Paul suffers HUGE KO loss on return to the ring!</title>
 <link>https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring</link>
 <guid isPermaLink="false">7cee766c54d77e862f99893a54939f288d0f01f26333c716350532be42eb96ab</guid>
-<source>Sky Sports Football</source>
+<source>Sky Sports Boxing</source>
 <category>sports</category>
 <pubDate>Fri, 25 Dec 2026 09:28:00 +0000</pubDate>
 <description>Jake Paul lost in spectacular fashion to Cedric Doumbe after being caught by a massive left hook in round 6. Watch Jake Paul v Cedric Doumbe exclusively on DAZN.</description>
@@ -1226,9 +1501,9 @@
 </item>
 <item>
 <title>Archer 'up for the challenge' of new bowling role</title>
-<link>https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day</link>
-<guid isPermaLink="false">c5cce7be2a201bd17dcb0924f6ab4d43c1db50b03c7e2199e060c230677b66c6</guid>
-<source>Sky Sports Football</source>
+<link>https://www.skysports.com/cricket/news/12123/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day</link>
+<guid isPermaLink="false">4560c0928984d5db91b28a5edf2283a5a29c97f38551cbb5f51b61a474f0de29</guid>
+<source>Sky Sports Cricket</source>
 <category>sports</category>
 <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description>Fast bowler Jofra Archer says he is "open for the challenge" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.</description>
@@ -1245,17 +1520,6 @@
 <description>England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...</description>
 <enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138" type="image/jpeg"/>
 <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138" medium="image"/>
-</item>
-<item>
-<title>'Very dangerous' Van Veen 'confident' of denying Littler three-peat</title>
-<link>https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler</link>
-<guid isPermaLink="false">1fcae636c657da0e6238e9bcd6064172cf407e68a5c978b32ff5e7da32ca17ae</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
-<description>Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701" medium="image"/>
 </item>
 <item>
 <title>Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing</title>
@@ -1533,17 +1797,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24064411/GettyImages-2267266913-1-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor</title>
-<link>https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours</link>
-<guid isPermaLink="false">db7bbd4fdc2e0bd86c143d6dd804727c9331812c7c0db3f1a011f45126ab901e</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906" medium="image"/>
-</item>
-<item>
 <title>Who was 2026's biggest sporting superstar?</title>
 <link>https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026</link>
 <guid isPermaLink="false">710da7a6adf39d72f5442aeeef6e96844ec13c45c8edda79e1130f5334b29a13</guid>
@@ -1566,17 +1819,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723" medium="image"/>
 </item>
 <item>
-<title>Ipswich fail to reach agreement with England's Barry as new head coach</title>
-<link>https://www.skysports.com/football/news/11661/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor</link>
-<guid isPermaLink="false">82c31056a8fdff8efbb92e33d4c8da9f43d64407930c4cab844286cf70382014</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 11:55:00 +0000</pubDate>
-<description>Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.</description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216" medium="image"/>
-</item>
-<item>
 <title>Anthony Barry's Ipswich move off, to remain as England assistant coach</title>
 <link>https://www.nytimes.com/athletic/7885700/2026/12/24/anthony-barry-ipswich-england-manager</link>
 <guid isPermaLink="false">ed1e573db7c09755a3ff62b315d3315c97717b4a7be7aa1e58c26e4b09ce6578</guid>
@@ -1586,6 +1828,17 @@
 <description>The 40-year-old was a candidate to replace Gary O’Neil, who was sacked by Ipswich on Sunday.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24053121/GettyImages-2206793327-scaled-e1798108311232.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/24053121/GettyImages-2206793327-scaled-e1798108311232.jpg" medium="image"/>
+</item>
+<item>
+<title>Chelsea latest: Penders signs contract extension</title>
+<link>https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">f624ce674540d0601d2c171aa6b7e31067c0d51e026614edbe5f17884d8b8e0b</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Thu, 24 Dec 2026 11:38:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829" medium="image"/>
 </item>
 <item>
 <title>Everton approach for Sporting's Luis Suarez rejected as David Moyes clears air with Thierno Barry</title>
@@ -1633,25 +1886,14 @@
 </item>
 <item>
 <title>Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?</title>
-<link>https://www.skysports.com/football/news/11661/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points</link>
-<guid isPermaLink="false">32d96bfaacbd03d27ebf924aeb2c2238915ff2a9cb21152b6355312c19e6afbd</guid>
-<source>Sky Sports Premier League</source>
+<link>https://news.sky.com/story/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points-13626705</link>
+<guid isPermaLink="false">6fbd8ed17a8f708b08f79c48cb2e9fb85ff636a7676363ea38b3f6021174ddbe</guid>
+<source>Sky News Sports</source>
 <category>sports</category>
 <pubDate>Thu, 24 Dec 2026 10:30:00 +0000</pubDate>
 <description></description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529" medium="image"/>
-</item>
-<item>
-<title>Arsenal may reignite Vinicius Jr interest in January</title>
-<link>https://www.skysports.com/football/news/11661/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january</link>
-<guid isPermaLink="false">3e28aae44b14d058172eddb1023aa472a7444012d7a0a538d27edefcfdc9612c</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 09:31:00 +0000</pubDate>
-<description>Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.</description>
-<enclosure url="https://e2.365dm.com/26/10/1920x1080/skysports-vinicius-jr-real-madrid_7379399.jpg?20261017202815" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/10/1920x1080/skysports-vinicius-jr-real-madrid_7379399.jpg?20261017202815" medium="image"/>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529" medium="image"/>
 </item>
 <item>
 <title>Liverpool working to appoint Manu Fajardo as technical director</title>
@@ -1665,17 +1907,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23100342/GettyImages-2293208450-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Is it time for Donnarumma to be replaced as Man City No 1?</title>
-<link>https://www.skysports.com/football/news/11661/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes</link>
-<guid isPermaLink="false">b646debe9ee46fe5e89c225fa13f5c66e4135659bc6e3bb5ff8a048845ecab2f</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-<description>Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.</description>
-<enclosure url="https://e0.365dm.com/26/09/1920x1080/skysports-gianluigi-donnarumma_7351973.jpg?20260915093227" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/09/1920x1080/skysports-gianluigi-donnarumma_7351973.jpg?20260915093227" medium="image"/>
-</item>
-<item>
 <title>Do Arsenal have a midfield dilemma?</title>
 <link>https://www.skysports.com/football/news/11661/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle</link>
 <guid isPermaLink="false">0b8465f215640d0dc7b609fa318574eeae53aad116c05521986573e3674d7c81</guid>
@@ -1685,17 +1916,6 @@
 <description>Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?</description>
 <enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217" type="image/jpeg"/>
 <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg?20261223105217" medium="image"/>
-</item>
-<item>
-<title>Take the Sky Sports football Christmas quiz!</title>
-<link>https://www.skysports.com/football/news/11661/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026</link>
-<guid isPermaLink="false">11d50cae8ee77afcf8c682e91e4b347370bb85c02f8e220fc9a8454a87ace904</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
-<description>The festive season is upon us - but how much can you remember from football over the last 12 months?</description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419" medium="image"/>
 </item>
 <item>
 <title>Sky Sports' big quiz of the year: How much can you remember from 2026?</title>
@@ -1819,83 +2039,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23173749/GettyImages-1918198089-scaled-e1798065498642.jpg" medium="image"/>
 </item>
 <item>
-<title>Villanova basketball player Devin Royal arrested after allegedly driving 143 mph, refusing to pull over</title>
-<link>https://www.nytimes.com/athletic/7886588/2026/12/23/devin-royal-villanova-speeding-charges-ohio-state</link>
-<guid isPermaLink="false">a6e061195335cd6829a2cd48d3f439ae5677a124c73e299d238ad4f3543a424e</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 00:10:20 +0000</pubDate>
-<description>Royal is facing five charges, including two felonies, after late-night chase.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23165338/2026-12-22T234837Z_1707548936_MT1USATODAY30650719_RTRMADP_3_NCAA-BASKETBALL-PROVIDENCE-AT-VILLANOVA-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23165338/2026-12-22T234837Z_1707548936_MT1USATODAY30650719_RTRMADP_3_NCAA-BASKETBALL-PROVIDENCE-AT-VILLANOVA-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Liberty GM Jonathan Kolb arrested for alleged larceny after dispute</title>
-<link>https://www.nytimes.com/athletic/7886833/2026/12/23/liberty-gm-jonathan-kolb-arrested-larceny-dispute</link>
-<guid isPermaLink="false">9f7311282fd77cab317bb52c02df042bb7dfecfecb8376aab40d72c56b0a8f97</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 23:57:28 +0000</pubDate>
-<description>Liberty team owners said they "stand behind" Kolb.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23183742/GettyImages-2211462027-scaled-e1798069106172.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23183742/GettyImages-2211462027-scaled-e1798069106172.jpg" medium="image"/>
-</item>
-<item>
-<title>Rams WR Davante Adams out for Christmas showdown with Seahawks</title>
-<link>https://www.nytimes.com/athletic/7886723/2026/12/23/davante-adams-injury-status-rams-seahawks</link>
-<guid isPermaLink="false">fc1cf901427dc0b0c1d044620e70b62a0bbc8be9e353363aa46f195871a3ee90</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 22:51:14 +0000</pubDate>
-<description>Adams, who turns 34 on Thursday, will not be available for the Rams' critical matchup with the division-rival Seahawks.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23173703/AP26287681674746-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23173703/AP26287681674746-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Former Netherlands international Quincy Promes has prison sentence extended to eight years</title>
-<link>https://www.nytimes.com/athletic/7886732/2026/12/23/quincy-promes-prison-sentence-extended</link>
-<guid isPermaLink="false">90aaed150b53c8b2d781bb3d5ff2c0622b075537e72afd5898ddfccfde9af9c0</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 22:49:51 +0000</pubDate>
-<description>The 34-year-old was capped 50 times, making his last international appearance in 2021.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23173921/GettyImages-1240986362-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23173921/GettyImages-1240986362-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Rob Manfred, in letter to members of Congress, says MLB has operated at a loss</title>
-<link>https://www.nytimes.com/athletic/7886592/2026/12/23/rob-manfred-letter-to-congress</link>
-<guid isPermaLink="false">6b027f5a144ebeae0e9cc26283b18c1b3d7e532f876bd74f3bc4a8a2ede9c8be</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 22:01:41 +0000</pubDate>
-<description>Manfred did not provide most of the detailed financial information that 12 House Democrats had requested this month.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23162341/GettyImages-2307766664-1.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/23162341/GettyImages-2307766664-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Eagles QB Joe Milton suffers high ankle sprain, out for rest of season</title>
-<link>https://www.nytimes.com/athletic/7879429/2026/12/23/eagles-joe-milton-high-ankle-sprain-injury-2</link>
-<guid isPermaLink="false">35d2305c18102917e9db5f282da72719adf7e22edd85f930a11c1fbcee60d4e2</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 21:38:08 +0000</pubDate>
-<description>Tanner McKee will return to the starting lineup against the Texans on Christmas Eve with Milton’s season over.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20193453/GettyImages-2310750425-1-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20193453/GettyImages-2310750425-1-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Unlicensed gambling firms to be banned from football sponsorships</title>
-<link>https://www.skysports.com/football/live-blog/11661/12507208/football-latest-news-gossip</link>
-<guid isPermaLink="false">9955a03b147091113cf204b1fcffba7b42a206ee85d8216cd4b8e282e43c3f74</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-oscar-mingueza-crystal-palace_7441574.jpg?20261226100500" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-oscar-mingueza-crystal-palace_7441574.jpg?20261226100500" medium="image"/>
-</item>
-<item>
 <title>Hitchens to fight Rodriguez on February 5 live on Sky Sports</title>
 <link>https://www.skysports.com/boxing/news/12183/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports</link>
 <guid isPermaLink="false">244b4dbeb3446642e8e913e1b3c624778a5660629d89767f77ee2261de48b8a4</guid>
@@ -1995,17 +2138,6 @@
 <media:content url="https://e2.365dm.com/26/11/1920x1080/skysports-chantelle-cameron_7405790.jpg?20261125134501" medium="image"/>
 </item>
 <item>
-<title>PL Predictions: How will your team fare on Boxing Day?</title>
-<link>https://www.skysports.com/football/news/11661/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more</link>
-<guid isPermaLink="false">15330d178456e17157fa88d50b0ffa046d5b52fee2328bae4806c67a6aa71f75</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-<description>Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .</description>
-<enclosure url="https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906" medium="image"/>
-</item>
-<item>
 <title>'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela</title>
 <link>https://www.skysports.com/watch/video/13626897/sky-sports-cricket-podcast-michael-atherton-reveals-his-unexpected-meeting-with-nelson-mandela</link>
 <guid isPermaLink="false">3adcb68e3dfb5956d6718b883048dbe98ba3ddd696305db608fa5dadd54997c7</guid>
@@ -2037,17 +2169,6 @@
 <description>Kell Brook will come out of retirement to fight Chris Eubank Jr in a super-middleweight contest on March 6 at the AO Arena in Manchester.</description>
 <enclosure url="https://e2.365dm.com/26/11/1920x1080/skysports-chris-eubank-jr-kell-brook_7408044.jpg?20261116184309" type="image/jpeg"/>
 <media:content url="https://e2.365dm.com/26/11/1920x1080/skysports-chris-eubank-jr-kell-brook_7408044.jpg?20261116184309" medium="image"/>
-</item>
-<item>
-<title>Why Manzambi is such a fun addition to the Premier League</title>
-<link>https://www.skysports.com/football/news/11661/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league</link>
-<guid isPermaLink="false">72105b1ee78cf3968745550f06055250457f399409ff45c5ae4262cc58e936f0</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
-<description>If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at Chelsea .</description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247" medium="image"/>
 </item>
 <item>
 <title>Every Premier League club's January transfer plans revealed</title>
@@ -2105,39 +2226,6 @@
 <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-nathan-lyon-australia_7439812.jpg?20261222103920" medium="image"/>
 </item>
 <item>
-<title>Tommy DeVito, Patriots shock Chiefs on 'Monday Night Football' with last-minute TD: Live updates and reaction</title>
-<link>https://www.nytimes.com/athletic/live-blogs/patriots-vs-chiefs-live-score-updates-nfl-mnf-result/oWNSJ59h0YZN</link>
-<guid isPermaLink="false">fb03d6d1adf3c60a06c2bdddfbd93c6a5367599595d08248d5d547248d486d9e</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Tue, 22 Dec 2026 06:00:59 +0000</pubDate>
-<description>DeVito connected with Hunter Henry on a game-winning touchdown pass with eight seconds left to bolster New England's playoff chances</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/oWNSJ59h0YZN_m7EvWFGOG1xi_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/oWNSJ59h0YZN_m7EvWFGOG1xi_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>2026 NFL playoff standings: Bears secure playoff berth</title>
-<link>https://news.sky.com/story/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california-13623739</link>
-<guid isPermaLink="false">9640dcd85e9779513a8f969aca5c215d53f22b7bdd8b1cf3433c35292a249fa2</guid>
-<source>Sky News Sports</source>
-<category>sports</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<description>Which teams are on course to reach the 2026 NFL playoffs? We look at the standings on the road to Super Bowl LXI in Inglewood, California...</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-caleb-williams-nfl_7441456.jpg?20261226010422" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-caleb-williams-nfl_7441456.jpg?20261226010422" medium="image"/>
-</item>
-<item>
-<title>NFL news live updates: Davante Adams set for Rams return, injury news, standings, latest reaction to Week 15 results</title>
-<link>https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-15-results-standings/SqLzIEnLxqNT</link>
-<guid isPermaLink="false">e84beddbdc5162206234d3435ca23ea943aa16d6ad3cc2c9a771f6cd12b8ca82</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Tue, 22 Dec 2026 01:10:11 +0000</pubDate>
-<description>Follow our live NFL coverage, as we bring you all the news and fallout from this week’s games.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/SqLzIEnLxqNT_Feo7NBnvhXwO_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/SqLzIEnLxqNT_Feo7NBnvhXwO_1440x960.jpg" medium="image"/>
-</item>
-<item>
 <title>Mayer explains Cameron feud: 'I was surprised at how angry she got'</title>
 <link>https://www.skysports.com/boxing/news/12183/13626576/mikaela-mayer-explains-how-chantelle-cameron-feud-ignited-before-and-after-fight-i-was-surprised-at-how-angry-she-got</link>
 <guid isPermaLink="false">2bae91fcb4633b1f8935eea9e9a278494f981c17cedf5604c3e16e55560008fe</guid>
@@ -2169,6 +2257,17 @@
 <description></description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555" medium="image"/>
+</item>
+<item>
+<title>Merson: Man Utd's next two games are their biggest in 20 years</title>
+<link>https://www.skysports.com/football/news/11661/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson</link>
+<guid isPermaLink="false">c54de63a376a2d5bf6fe0d00b4bde5f1bac0b4bc374c219eaa58e6d9d6b459d3</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>Paul Merson says Man Utd's next two games are their biggest in two decades.</description>
+<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901" medium="image"/>
 </item>
 <item>
 <title>New Zealand beat Australia in Test for first time in 15 years after tense finish</title>
@@ -2204,28 +2303,6 @@
 <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england_7435822.jpg?20261217165102" medium="image"/>
 </item>
 <item>
-<title>Root: England can't get carried away after 'brilliant' victory</title>
-<link>https://www.skysports.com/cricket/news/12123/13626057/joe-root-warns-england-cant-get-carried-away-after-brilliant-victory-over-south-africa-in-first-test</link>
-<guid isPermaLink="false">96366cb24d287b10155a06f37ee9fba32542a674bfeae53aec2bd5fe1c90c410</guid>
-<source>Sky Sports Cricket</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
-<description>England captain Joe Root has warned his side to not "get carried away" after claiming a "brilliant" first Test victory over South Africa in Johannesburg.</description>
-<enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-england_7438583.jpg?20261220165456" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-england_7438583.jpg?20261220165456" medium="image"/>
-</item>
-<item>
-<title>'Seriously professional England earn one of best overseas wins'</title>
-<link>https://www.skysports.com/cricket/news/12123/13626140/england-thump-south-africa-nasser-hussain-michael-atherton-and-james-anderson-assess-one-of-best-overseas-wins</link>
-<guid isPermaLink="false">7e304c1909bd3680502e1fdb0af84cfe9a420da04c4933bd5bd4627bc2498b08</guid>
-<source>Sky Sports Cricket</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 16:30:00 +0000</pubDate>
-<description>Stephen Fleming could barely have dreamt of a better start to his tenure as England Test coach - a 218-run win over a South Africa side ranked No 1 in the world.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-ollie-robinson-marques-ackerman_7438078.jpg?20261220085614" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-ollie-robinson-marques-ackerman_7438078.jpg?20261220085614" medium="image"/>
-</item>
-<item>
 <title>Miller stops Yoka after climbing off the canvas</title>
 <link>https://www.skysports.com/boxing/news/12183/13626155/jarrell-miller-stops-tony-yoka-after-climbing-off-the-canvas-in-dramatic-heavyweight-fight-in-ghana</link>
 <guid isPermaLink="false">1a1183b9fc8139c19a6ef0eaff0046bf300d37a3f4d04b90672b3804a2e40f24</guid>
@@ -2237,17 +2314,6 @@
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-boxing-jarrell-miller_7438989.jpg?20261220231340" medium="image"/>
 </item>
 <item>
-<title>England claim thumping first Test win over South Africa</title>
-<link>https://www.skysports.com/cricket/news/12123/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series</link>
-<guid isPermaLink="false">66ef06d5b6dca91b4be0ba76a36ca863e4dc770dc4019402fb6e46506c251ea1</guid>
-<source>Sky Sports Cricket</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 14:43:00 +0000</pubDate>
-<description>England wrapped up an emphatic 218-run victory over South Africa in Johannesburg to take a 1-0 lead in the three-match series and start Stephen Fleming's reign as head coach with a win.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7438213.jpg?20261220131856" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7438213.jpg?20261220131856" medium="image"/>
-</item>
-<item>
 <title>Murray hails 'amazing' Wawrinka after star-studded farewell match</title>
 <link>https://www.skysports.com/tennis/news/12110/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer</link>
 <guid isPermaLink="false">18c64b747dc51b340e8b081445c6d28c7f65badf9ec806617b90a13b8e170467</guid>
@@ -2257,17 +2323,6 @@
 <description>Andy Murray said Stan Wawrinka's "amazing" career should leave the three-time Grand Slam champion with "no regrets", after the Swiss player bid farewell to tennis in a star-studded exhibition doubles match in Geneva.</description>
 <enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-andy-murray-rodger-federer_7438112.jpg?20261220103918" type="image/jpeg"/>
 <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-andy-murray-rodger-federer_7438112.jpg?20261220103918" medium="image"/>
-</item>
-<item>
-<title>Haney calls out Garcia after beating Paro to unify titles</title>
-<link>https://www.skysports.com/boxing/news/12183/13625992/devin-haney-calls-out-ryan-garcia-after-defeating-liam-paro-by-unanimous-decision-to-wbo-ibf-welterweight-world-boxing-titles</link>
-<guid isPermaLink="false">eec4e7716cc75f0921cef8a48501700f5e9c777238d511b890824124083581b8</guid>
-<source>Sky Sports Boxing</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 07:33:00 +0000</pubDate>
-<description>Devin Haney beat Liam Paro by unanimous decision to unify the WBO and IBF welterweight titles - and then called out Ryan Garcia for his next fight.</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-devin-haney-boxing_7438053.jpg?20261220081836" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-devin-haney-boxing_7438053.jpg?20261220081836" medium="image"/>
 </item>
 <item>
 <title>F1 2026: The season review podcast</title>
@@ -2411,17 +2466,6 @@
 <description>McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.</description>
 <enclosure url="https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757" type="image/jpeg"/>
 <media:content url="https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757" medium="image"/>
-</item>
-<item>
-<title>Premier League predictor - play and see how the table could look!</title>
-<link>https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results</link>
-<guid isPermaLink="false">a4ff45bfccf7741419fa62c8f4359b827e1c0fe5fdc51da955965e058cf5e249</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327" medium="image"/>
 </item>
 <item>
 <title>Aston Martin sign Wheatley as new team boss in Newey reunion</title>
@@ -2620,5 +2664,27 @@
 <description>Keep up to speed with all the signings, departures and overseas players in county cricket for the 2027 season.</description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-duan-jansen-south-africa-odi-cricket_7440968.jpg?20261224114027" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-duan-jansen-south-africa-odi-cricket_7440968.jpg?20261224114027" medium="image"/>
+</item>
+<item>
+<title>Watch FREE PL goals and highlights for every match in 2026/27 season</title>
+<link>https://www.skysports.com/football/live-blog/11661/13568761/watch-premier-league-goals-and-highlights-free-online-for-every-match-in-2026-27-season</link>
+<guid isPermaLink="false">667721073eb6ba612a2ba8e2f2b66f7b4326033111e8bbd778c4d0a3ad54cc61</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Fri, 31 Jul 2026 13:05:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/09/1920x1080/skysports-premier-league-arsenal_7355376.jpg?20260918130029" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/09/1920x1080/skysports-premier-league-arsenal_7355376.jpg?20260918130029" medium="image"/>
+</item>
+<item>
+<title>Villa leapfrog Leeds into fifth after calamitous Gruev own goal</title>
+<link>https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604</link>
+<guid isPermaLink="false">62b220be317bb0fef464938bb97403630e457c4b93c90602eed1efae575091df</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Sun, 26 Jul 2026 14:23:00 +0000</pubDate>
+<description>Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545" medium="image"/>
 </item>
 </channel></rss>
