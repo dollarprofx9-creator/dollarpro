@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>The Obscure Federal Program That May Shape the Future of U.S. Science</title>
+<link>https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html</link>
+<guid isPermaLink="false">5bc872e57feedc5df9ce550c8d6d7124acf114141861faf84e0932fa8a4096f9</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Sun, 27 Dec 2026 00:43:01 +0000</pubDate>
+<description>X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.</description>
+<enclosure url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" medium="image"/>
+</item>
+<item>
 <title>On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit</title>
 <link>https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026</link>
 <guid isPermaLink="false">3b24a082b440b2a2cd84069249eb80e7c4c03a9267ac11eabc1de978393ee3ed</guid>
@@ -915,17 +926,6 @@
 <description>Interactions between raccoons and people are slowly changing the animals’ genetics. But, experts warn, they remain wild animals.</description>
 <enclosure url="https://static01.nyt.com/images/2026/12/19/multimedia/19sci-killer-raccoon-stillpromo/19sci-killer-raccoon-stillpromo-mediumSquareAt3X.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/images/2026/12/19/multimedia/19sci-killer-raccoon-stillpromo/19sci-killer-raccoon-stillpromo-mediumSquareAt3X.jpg" medium="image"/>
-</item>
-<item>
-<title>E.P.A. Weakens Limits on Pollution From Trucks</title>
-<link>https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html</link>
-<guid isPermaLink="false">4ea2a34c327ab4c533dc3e77174e0a60b5b9e289747b6f54f5bf205b900c90df</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Sat, 19 Dec 2026 02:17:18 +0000</pubDate>
-<description>A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.</description>
-<enclosure url="https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg" medium="image"/>
 </item>
 <item>
 <title>Space Station Festivities</title>
