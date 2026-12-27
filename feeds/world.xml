@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>US Navy warship spotted near Cuba</title>
+<link>https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986</link>
+<guid isPermaLink="false">d8fb1a3e4c612eeaff79ba22e7a8f06531fa8c37f506eb78669cf278fc3dc108</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 20:33:41 +0000</pubDate>
+<description>The Pentagon said the U.S. is conducting "training events" in the area.</description>
+<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Serbia's student movement declares victory of candidate Radomir Saicic in presidential election</title>
+<link>https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite</link>
+<guid isPermaLink="false">c5ea8dde176eb87bf1654d62cfb2a5b724723e5af2662479c3cf96e734e94b4e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 19:33:40 +0000</pubDate>
+<description>Serbia’s student movement declared on Sunday that its candidate, 65-year-old chemistry professor Radomir Saicic, had won the country’s presidential election with 86.6 percent of the ballots, although final official results were not yet released. The three-way race was overshadowed by a recent arms factory blast that killed at least 20 people and injured nearly 1,800.</description>
+<enclosure url="https://s.france24.com/media/display/e38d5d0a-0231-11f2-b6d0-dda51d11c6f2/w:1024/p:16x9/AP26361705228602.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e38d5d0a-0231-11f2-b6d0-dda51d11c6f2/w:1024/p:16x9/AP26361705228602.jpg" medium="image"/>
+</item>
+<item>
+<title>The number of confirmed Ebola cases in Congo tops 14,000, government says</title>
+<link>https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says</link>
+<guid isPermaLink="false">0139c8b9b1b8fff212cabe89b0ac15e1e2fe257b950600193693b1b7af1654a5</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 19:07:38 +0000</pubDate>
+<description>On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg" medium="image"/>
+</item>
+<item>
+<title>Inside the student movement reshaping Serbia</title>
+<link>https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia</link>
+<guid isPermaLink="false">2380b869178f7a13e8b3d6eaeda026bdf595d37db660956dfaf10553a68846f7</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 19:06:15 +0000</pubDate>
+<description>Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković.</description>
+<enclosure url="https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg" medium="image"/>
+</item>
+<item>
 <title>Hasina faces arrest threat from Bangladeshi government</title>
 <link>https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government</link>
 <guid isPermaLink="false">27238764a606155622c43f25ced3d32d29ffc0bb9693daeaed443392d1c6d3d0</guid>
@@ -13,6 +57,17 @@
 <description>Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather. France 24 correspondent Novodita Kumari reports the latest.</description>
 <enclosure url="https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>At least 21 die in stampede before rapper's concert, say authorities</title>
+<link>https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876</link>
+<guid isPermaLink="false">a2cb208bc29227e6e07af879138f7d1a4e7e31082a22a930fecd3bb57e7c49fa</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 15:55:00 +0000</pubDate>
+<description>At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918" medium="image"/>
 </item>
 <item>
 <title>Israel kills Hezbollah military chief in major attack in Lebanon</title>
@@ -57,17 +112,6 @@
 <description>The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday.</description>
 <enclosure url="https://s.france24.com/media/display/d94d6820-0200-11f2-ab53-93f4f5b28d02/w:1024/p:16x9/83cc4a494e8c4040d2fbef65b0443ad472548542.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/d94d6820-0200-11f2-ab53-93f4f5b28d02/w:1024/p:16x9/83cc4a494e8c4040d2fbef65b0443ad472548542.jpg" medium="image"/>
-</item>
-<item>
-<title>Vodafone hit by cyber attack</title>
-<link>https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846</link>
-<guid isPermaLink="false">c178ffcbc49114d94430b990f52cd0c4ab348e63e061ba9f0e7a2a889bfaa261</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 14:20:00 +0000</pubDate>
-<description>Vodafone was hit by a cyber attack before Christmas that could have compromised information about tens of thousands of customers, the telecoms giant has revealed.</description>
-<enclosure url="https://e3.365dm.com/25/10/1920x1080/skynews-vodafone-internet_7050532.jpg?20251014092305" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/25/10/1920x1080/skynews-vodafone-internet_7050532.jpg?20251014092305" medium="image"/>
 </item>
 <item>
 <title>Hezbollah commander killed near Beirut</title>
@@ -167,6 +211,17 @@
 <description>The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors for good on Sunday after 170 years of business.</description>
 <enclosure url="https://s.france24.com/media/display/d9706a8a-d237-11f1-a7bb-bf69a9ce9852/w:1024/p:16x9/192c39288ce960fa87f09c5d46641ed9a4298040.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/d9706a8a-d237-11f1-a7bb-bf69a9ce9852/w:1024/p:16x9/192c39288ce960fa87f09c5d46641ed9a4298040.jpg" medium="image"/>
+</item>
+<item>
+<title>‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled</title>
+<link>https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111</link>
+<guid isPermaLink="false">290bb42ff8c5765b17b1316306350308910a4cf25e3b5a9f4728ba2c1eae282a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 27 Dec 2026 10:15:12 +0000</pubDate>
+<description>Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of "This Week," AI: The Promise &amp; the Peril.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>At least 21 killed in stadium crush before French rapper's Cameroon concert</title>
@@ -334,17 +389,6 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg" medium="image"/>
 </item>
 <item>
-<title>'There is video evidence' of fatal police shooting of Utah woman, police chief says</title>
-<link>https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720</link>
-<guid isPermaLink="false">28a31221c805a33a7be463a321d23c0257b1092d66c9809ff99a0e989d77322b</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 01:27:18 +0000</pubDate>
-<description>Katherine "Katie" Timmerman was killed Dec. 15 in Burns, Oregon.</description>
-<enclosure url="https://s.abcnews.com/images/US/Katie-Timmerman-ht-gmh-261223_1798060169607_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/Katie-Timmerman-ht-gmh-261223_1798060169607_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Diesel barrels to Cuba seized as US builds up forces</title>
 <link>https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764</link>
 <guid isPermaLink="false">f477ce366c33b3717eb6b28bd79fa43a60f42815171ebc29f4b68ee6af90fab3</guid>
@@ -362,20 +406,9 @@
 <source>NPR News</source>
 <category>world</category>
 <pubDate>Sat, 26 Dec 2026 23:30:51 +0000</pubDate>
-<description>The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.</description>
+<description>A powerful nor'easter will "explosively intensify," bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.</description>
 <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg" type="image/jpeg"/>
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg" medium="image"/>
-</item>
-<item>
-<title>US Navy warship spotted near Cuba</title>
-<link>https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986</link>
-<guid isPermaLink="false">d8fb1a3e4c612eeaff79ba22e7a8f06531fa8c37f506eb78669cf278fc3dc108</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 23:01:29 +0000</pubDate>
-<description>The Pentagon said the U.S. is conducting "training events" in the area.</description>
-<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Wave of US military aircrafts deploy near Cuba as fears of strike grow</title>
@@ -387,17 +420,6 @@
 <description>The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday, amid growing speculation that the United States could launch an operation to oust the communist Cuban government.</description>
 <enclosure url="https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg" medium="image"/>
-</item>
-<item>
-<title>Four killed, including three children, in stabbing in Florida apartment</title>
-<link>https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590</link>
-<guid isPermaLink="false">7b35830520afcfc2823a1d38fb8f489a40a33e4cdb540ba5a0a6d73ea9affb96</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 22:10:19 +0000</pubDate>
-<description>Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said</description>
-<enclosure url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Countdown to 2027 begins in earnest</title>
@@ -420,28 +442,6 @@
 <description>Thousands took part in protests that led to clashes with police in Tel Aviv on Saturday night during demonstrations called by former Israeli premier Benjamin Netanyahu against his successor Gadi Eisenkot's government.</description>
 <enclosure url="https://s.france24.com/media/display/f19881b6-0170-11f2-a591-93f4f5b28d02/w:1024/p:16x9/7d85711406f0d6d4ef9ece176b8a9a22e8ec49fe.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/f19881b6-0170-11f2-a591-93f4f5b28d02/w:1024/p:16x9/7d85711406f0d6d4ef9ece176b8a9a22e8ec49fe.jpg" medium="image"/>
-</item>
-<item>
-<title>Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends</title>
-<link>https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends</link>
-<guid isPermaLink="false">7784cd4d137bd5835185a2b17aaa8403e3c20f1c19b1445794f81cc87e8432f9</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 21:11:33 +0000</pubDate>
-<description>Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a "massive" new strike.</description>
-<enclosure url="https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg" medium="image"/>
-</item>
-<item>
-<title>Hezbollah supporters keep up Beirut airport roads blockade in fresh protests</title>
-<link>https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests</link>
-<guid isPermaLink="false">5d01e67d8c073424fb730e5d39a6370d218d926749eab1ecbda0dc725a76db50</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 19:35:39 +0000</pubDate>
-<description>Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.</description>
-<enclosure url="https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Biggest travel trends for 2027</title>
@@ -488,15 +488,15 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg" medium="image"/>
 </item>
 <item>
-<title>Almost 40 people killed in crushes in Nigeria</title>
+<title>More than 50 people killed in three crushes in Nigeria</title>
 <link>https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546</link>
 <guid isPermaLink="false">7b556f93d1a886d1bf81846202be1d5d38882913ecb2aae4f1e16d99c7893246</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Sat, 26 Dec 2026 16:32:00 +0000</pubDate>
-<description>Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727" medium="image"/>
+<description>More than 50 people have been killed in three crushes in Nigeria over the Christmas period.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-bauchi-nigeria-stampede_7442579.jpg?20261227174809" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-bauchi-nigeria-stampede_7442579.jpg?20261227174809" medium="image"/>
 </item>
 <item>
 <title>Flood warnings and colder weather after wet and windy Boxing Day</title>
@@ -508,17 +508,6 @@
 <description>Several flood warnings are in place after heavy downpours and blustery conditions spread across parts of the UK on Boxing Day.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-weather-rain_7442290.png?20261227075523" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-weather-rain_7442290.png?20261227075523" medium="image"/>
-</item>
-<item>
-<title>From flying docs to studious shepherds: 12 of our favorite Global South photos</title>
-<link>https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns</link>
-<guid isPermaLink="false">847b9fa40f06325c16c4338ae6f60615e8568156f2b2fa48f6f7fe79a52705ff</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 15:10:21 +0000</pubDate>
-<description>In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Smart money moves for 2027</title>
@@ -794,17 +783,6 @@
 <description>24/7 coverage of breaking news and live events</description>
 <enclosure url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel</title>
-<link>https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564</link>
-<guid isPermaLink="false">f7728ce9c249544a828d9226328c351e91f88704b10d3570671cfb25d510fc2a</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Mon, 21 Dec 2026 16:51:00 +0000</pubDate>
-<description>Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has "serious and dire ramifications" for the country.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204" medium="image"/>
 </item>
 <item>
 <title>Russian ​military aircraft suspected ‌of violating ​Finnish airspace</title>
