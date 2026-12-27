@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>The Obscure Federal Program That May Shape the Future of U.S. Science</title>
+<link>https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html</link>
+<guid isPermaLink="false">5bc872e57feedc5df9ce550c8d6d7124acf114141861faf84e0932fa8a4096f9</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Sun, 27 Dec 2026 13:25:20 +0000</pubDate>
+<description>X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.</description>
+<enclosure url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" medium="image"/>
+</item>
+<item>
+<title>Our 6 favorite astrophotos of 2026, captured by you</title>
+<link>https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you</link>
+<guid isPermaLink="false">6cccc162e266ef12d4f03b1cf4b34e6d8bd770672d01a7d3899d4df2a9817bff</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Sun, 27 Dec 2026 13:00:00 +0000</pubDate>
+<description>From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today</title>
+<link>https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today</link>
+<guid isPermaLink="false">c26f9e0d1eb1be441ffb36260efded15fcdb20bf86ad10b73c09fe9b41ad941f</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+<description>Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/3d8UT5CmYLHg3pfSCMjbo3-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/3d8UT5CmYLHg3pfSCMjbo3-1920-80.jpg" medium="image"/>
+</item>
+<item>
 <title>John Scalzi chooses his favourite science-fiction novel</title>
 <link>https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel</link>
 <guid isPermaLink="false">dd8cc40159b15cc4816835b77d7a7b3a66d88fe02b6de1217735f0e71ba07dec</guid>
@@ -46,17 +79,6 @@
 <description>President Trump has shaken the American research engine to its core.</description>
 <enclosure url="https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif" medium="image"/>
-</item>
-<item>
-<title>The Obscure Federal Program That May Shape the Future of U.S. Science</title>
-<link>https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html</link>
-<guid isPermaLink="false">5bc872e57feedc5df9ce550c8d6d7124acf114141861faf84e0932fa8a4096f9</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Sun, 27 Dec 2026 00:43:01 +0000</pubDate>
-<description>X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.</description>
-<enclosure url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" medium="image"/>
 </item>
 <item>
 <title>On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit</title>
@@ -893,28 +915,6 @@
 <description>Overlapping dimensions had been creating problems for the MCU long before "Avengers: Doomsday" made worlds collide.</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg" medium="image"/>
-</item>
-<item>
-<title>Don't miss the Ursid meteor shower peak overnight tonight! Here's what to expect</title>
-<link>https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect</link>
-<guid isPermaLink="false">bf9d186a9a9b6ef73a6a8f7f362aa1a0e5b3841e3838ae761fc69de3ee781616</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
-<description>The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg" medium="image"/>
-</item>
-<item>
-<title>SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)</title>
-<link>https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch</link>
-<guid isPermaLink="false">9dba5db315bc398962ae5bf9a13dd9b9fe1911d935d35f3630445eee783bce57</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
-<description>SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>Raccoons Got Rebranded as Cute Pets. Then One Killed a Baby.</title>
