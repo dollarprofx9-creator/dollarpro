@@ -4,114 +4,455 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>US launched 'precision strike against Cuba,' Trump says</title>
+<title>WATCH: The US and Cuba's complex history</title>
+<link>https://abcnews.com/video/139217350</link>
+<guid isPermaLink="false">640b00a0122d7ca0c77444ddc23e9c97284d6255554c451535493c5ecefb8b4a</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 18:46:21 +0000</pubDate>
+<description>Since the 1950's the relationship between Cuba and the U.S. has been fraught by political tension, economic sanctions and waves of migration. ABC News' Reena Roy has more.</description>
+<enclosure url="https://s.abcnews.com/images/International/261228_abcnl_12p_roy_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/261228_abcnl_12p_roy_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Could Cuba retaliate on US?</title>
+<link>https://abcnews.com/video/139207386</link>
+<guid isPermaLink="false">8cf79124033fa49cba6c84e0f67818f13a28a4c793a9a6cb700c487d8ad24df5</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 18:41:09 +0000</pubDate>
+<description>ABC News contributor Steve Ganyard reports on Cuba’s military capabilities and if there is a threat to the U.S. homeland.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261228_gma_ganyard_cuba_0704_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261228_gma_ganyard_cuba_0704_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>US stocks fall following US strikes on Cuba, pullback in big tech stocks</title>
+<link>https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696</link>
+<guid isPermaLink="false">85249e4326fd714eec3153281281aa4437b959001bb6aec99db83efdffa73d35</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 18:26:16 +0000</pubDate>
+<description>Stocks are down in afternoon trading on Wall Street after the U.S. announced strikes on Cuba’s drone and missile program</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_a810c9f2147ee8a8e9b1cfc45771f3fe_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_a810c9f2147ee8a8e9b1cfc45771f3fe_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'</title>
+<link>https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban?id=139205514</link>
+<guid isPermaLink="false">8e0f718853fb17a39e22249eb533580a9658e331b6071fb8507a20ca78fe5438</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 18:14:48 +0000</pubDate>
+<description>President Donald Trump said early Monday morning that the U.S. launched "a precision strike against Cuba to eliminate its offensive drone and missile program."</description>
+<enclosure url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/cuba-28-gty-gmh-261228_1798473917459_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Reaction on US attack on Cuba from lawmakers, public opinion</title>
+<link>https://abcnews.com/video/139207778</link>
+<guid isPermaLink="false">610b7213d9e9f6d1f99862b6f5b7c3801d7b671e575c9bacdaad9778b76d163f</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 17:46:20 +0000</pubDate>
+<description>ABC News’ Elizabeth Schulze is on Capitol Hill with the reaction from both sides of the aisle.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261228_gma_schulze_cuba_capitolhill1_0710_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261228_gma_schulze_cuba_capitolhill1_0710_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire</title>
+<link>https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire</link>
+<guid isPermaLink="false">a69477069902b3cf0afe6c2012ab4c5d070dd5cabb68d81846d90452718eaef1</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 17:07:01 +0000</pubDate>
+<description>Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing "a new massive strike" later this week.</description>
+<enclosure url="https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg" medium="image"/>
+</item>
+<item>
+<title>US strikes Cuba in a major escalation leading to a diplomatic rupture</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture</link>
+<guid isPermaLink="false">f1eb51680bc662fafd8a2a5c3448fccdb9f8d659aee91b27fbb471bb6d0e90dc</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 16:45:10 +0000</pubDate>
+<description>The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a "direct threat" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana and accused Washington of violating international law. We discuss the developments with our guest Stephen Wilkinson, chairman of the International Institute for the Study of Cuba at the University of Buckingham.</description>
+<enclosure url="https://s.france24.com/media/display/f831ee62-018a-11f2-8d38-b345180e84f4/w:1024/p:16x9/6745d734cb4d591828bd1e24e1a27339c527bbc8.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f831ee62-018a-11f2-8d38-b345180e84f4/w:1024/p:16x9/6745d734cb4d591828bd1e24e1a27339c527bbc8.jpg" medium="image"/>
+</item>
+<item>
+<title>Photos: See the aftermath and reaction to U.S. strikes on Cuba</title>
+<link>https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba</link>
+<guid isPermaLink="false">492e3f8a1d03a784b7d43c07a40c89f97e0a6bf53a9252a34be0cf41a64466cc</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 16:42:44 +0000</pubDate>
+<description>President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4574x3050+0+0/resize/4574x3050!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4c%2F63%2F3ef3fc804aef9fbb5a528e470cc0%2Fap26362465235142.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4574x3050+0+0/resize/4574x3050!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4c%2F63%2F3ef3fc804aef9fbb5a528e470cc0%2Fap26362465235142.jpg" medium="image"/>
+</item>
+<item>
+<title>No, Israel isn’t getting ready to ban Christianity</title>
+<link>https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity</link>
+<guid isPermaLink="false">1eff4dafa6309018323e62b7415db9d03c1552fed82c37e1714846f2f085751b</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 16:42:36 +0000</pubDate>
+<description>A series of posts that garnered more than a million views on X and Facebook after they were posted in early December 2026 claimed that Israel was planning to sentence people to prison for promoting Christianity. The posts featured a clip from a news report broadcast by the US TV channel Newsmax. However, these claims are lacking important context.</description>
+<enclosure url="https://s.france24.com/media/display/2a31216c-02c1-11f2-b70c-216aed18483f/w:1024/p:16x9/bill-en-1.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/2a31216c-02c1-11f2-b70c-216aed18483f/w:1024/p:16x9/bill-en-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Cuba: Trump issues stark warning after US airstrikes</title>
+<link>https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes</link>
+<guid isPermaLink="false">8cb56b0c383f3845eef8f8d4299e026deb326c1e3469ff2f4e15b65356ffddc9</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 16:38:37 +0000</pubDate>
+<description>US President Donald Trump warned Cuba on Monday that it would face a "crippling, devastating and overwhelming" attack if it retaliated for overnight US airstrikes on Havana. Hailing the strikes as a "complete success", Trump accused Cuba of covertly developing and testing an arsenal of sophisticated weapons, including aerial drones, missiles and unmanned underwater attack systems.</description>
+<enclosure url="https://s.france24.com/media/display/9e5fb390-02db-11f2-b011-93f4f5b28d02/w:1024/p:16x9/minitrump-1.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9e5fb390-02db-11f2-b011-93f4f5b28d02/w:1024/p:16x9/minitrump-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland</title>
+<link>https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says</link>
+<guid isPermaLink="false">239315d798089f4dd4ad3276a8fd696009b12d9589357dc52c7135ceb192fccd</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 16:27:24 +0000</pubDate>
+<description>Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a "technical malfunction", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.</description>
+<enclosure url="https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg" medium="image"/>
+</item>
+<item>
+<title>REPLAY - Trump hails "flawless performance" after US strikes on Cuba</title>
+<link>https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba</link>
+<guid isPermaLink="false">3beb3d9017681fc9767ad48d2dd58001aff51e027fbe5622a876c434915f51db</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:57:54 +0000</pubDate>
+<description>US President ​Donald Trump said on December 28 that he ​was ‌not "finished" ⁠with Cuba, suggesting that ‌additional attacks could take ⁠place if the island nation's leaders ​did not ‌capitulate to the administration's demands. "We're not finished," ‌Trump told reporters ​at his Mar-a-Lago estate in Florida on Monday. "We ​have done ​something that ​was a great attack. ​Venezuela was a great attack. Iran was a great attack."</description>
+<enclosure url="https://s.france24.com/media/display/b56f7b74-02d6-11f2-a5fa-dda51d11c6f2/w:1024/p:16x9/EN-20261228-154918-164052-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/b56f7b74-02d6-11f2-a5fa-dda51d11c6f2/w:1024/p:16x9/EN-20261228-154918-164052-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>US-Cuba: A history of tensions between two neighbours</title>
+<link>https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours</link>
+<guid isPermaLink="false">38a1a9680083d507d3840cf3506ee3cae074557cbbeef31ec000b1d2df085e8e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:24:19 +0000</pubDate>
+<description>Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another. Their relationship, however, has repeatedly brought them close to conflict. Solange Mougin looks back at decades of tensions between Washington and Havana.</description>
+<enclosure url="https://s.france24.com/media/display/1eb960be-02cc-11f2-a294-c96e65c7c051/w:1024/p:16x9/EN-20261228-131335-131537-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/1eb960be-02cc-11f2-a294-c96e65c7c051/w:1024/p:16x9/EN-20261228-131335-131537-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>US strikes Cuba: Military response would be 'suicide' for regime</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime</link>
+<guid isPermaLink="false">45677f152aba34b72994a8a7f826229dea39d090c3d0344b891107ac5cd3c5bb</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:22:10 +0000</pubDate>
+<description>The US has attacked a military shipyard in Cuba, with President Donald Trump saying the strike was aimed at destroying the island nation's drone and missile programme. We discuss this with our guest Christopher Sabatini, director of Chatham House's Latin America Programme.</description>
+<enclosure url="https://s.france24.com/media/display/99dc4c3e-02b8-11f2-9735-dda51d11c6f2/w:1024/p:16x9/EN-20261228-120316-121044-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/99dc4c3e-02b8-11f2-9735-dda51d11c6f2/w:1024/p:16x9/EN-20261228-120316-121044-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Americans in Cuba advised to 'shelter in place' following US strike</title>
+<link>https://abcnews.com/International/americans-cuba-advised-shelter-place-us-strike/story?id=139210882</link>
+<guid isPermaLink="false">a9ec64e2975879b425e25e8a557c1a1c2c6b73660a7ac8ed3f3021e7b452286b</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:21:04 +0000</pubDate>
+<description>The U.S. Embassy in Havana, Cuba, is advising all Americans on the island to "shelter in place and remain out of visibility" following a U.S. strike on Cuba early Monday.</description>
+<enclosure url="https://s.abcnews.com/images/International/cuba-18-gty-gmh-261228_1798462303604_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/cuba-18-gty-gmh-261228_1798462303604_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>US strikes on Cuba: "Washington is trying to find someone to negotiate with"</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with</link>
+<guid isPermaLink="false">09dfc561ebfea3bdb2c472857c8c5bfe6b65bd9c3d8c417daa049f6bd1291056</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:20:07 +0000</pubDate>
+<description>The United States has attacked a military shipyard in Cuba, with US President Donald Trump saying the strike was aimed at destroying the island nation's drone and missile programme. "The US is trying to find someone to negotiate with," says our guest Axel Gyldén, senior reporter at L'Express and author of The Double Life of Fidel Castro.</description>
+<enclosure url="https://s.france24.com/media/display/e1e53938-02cb-11f2-a064-b345180e84f4/w:1024/p:16x9/EN-20261228-150410-151452-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e1e53938-02cb-11f2-a064-b345180e84f4/w:1024/p:16x9/EN-20261228-150410-151452-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>US launches 'precision' strikes against Cuba, Trump says</title>
 <link>https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908</link>
 <guid isPermaLink="false">869597cb1ac0009ec181abad422f1eebe0691d470088a743d4671955ca201886</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 07:53:41 +0000</pubDate>
-<description>President Donald Trump said in a post to social media on Monday morning that the U.S. had launched "a precision strike against Cuba."</description>
-<enclosure url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 15:17:17 +0000</pubDate>
+<description>President Donald Trump said in a post to social media early on Monday morning that the U.S. launched "a precision strike against Cuba."</description>
+<enclosure url="https://s.abcnews.com/images/International/GettyImages-2310971956_1798450231012_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/GettyImages-2310971956_1798450231012_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>LIVE: US launches military strike on Cuba, Trump says</title>
-<link>https://abcnews.com/video/41463246</link>
-<guid isPermaLink="false">c4dde2f9d4430a48432ef223ef2dea7731f9a2b9448e21ee003bf7e7734a1e77</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Mon, 28 Dec 2026 07:45:48 +0000</pubDate>
-<description>24/7 coverage of breaking news and live events</description>
-<enclosure url="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Live: US military launches a precision strike against Cuba, Trump announces</title>
-<link>https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces</link>
-<guid isPermaLink="false">8a4cd97c89faf4f6c69378162bad7b8f635a788aa34fca924c43b8f363cf8426</guid>
+<title>US strikes on Cuba: Destroying drone programme is "a pretext"</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext</link>
+<guid isPermaLink="false">7f12d34465e124b227a5fcfa876d7d8f233674680e55723c47310b1afe17eca2</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 07:16:33 +0000</pubDate>
-<description>US President Donald Trump on Monday announced that the US military and Southern Command had launched a precision strike against Cuba. Follow our live blog for all the latest.</description>
-<enclosure url="https://s.france24.com/media/display/a270e2a0-9cf7-11f1-9ea6-005056a90284/w:1024/p:16x9/AP26166730562625.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a270e2a0-9cf7-11f1-9ea6-005056a90284/w:1024/p:16x9/AP26166730562625.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 15:16:32 +0000</pubDate>
+<description>The United States has attacked a military shipyard in Cuba, with US President Donald Trump saying it was meant to destroy the island nation’s drone and missile program. We discuss that with our guest Emily Morris from the University College London's Institute of The America (UCLIA)</description>
+<enclosure url="https://s.france24.com/media/display/5e128b48-02ca-11f2-b730-c96e65c7c051/w:1024/p:16x9/EN-20261228-140447-141242-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/5e128b48-02ca-11f2-b730-c96e65c7c051/w:1024/p:16x9/EN-20261228-140447-141242-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips</title>
-<link>https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips</link>
-<guid isPermaLink="false">f2395d92877eab9bca40f0ed88e4dcc609af9d33bc63cead563bc1552c9b4e1f</guid>
+<title>US-Cuba: Marco Rubio's relationship with the island</title>
+<link>https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island</link>
+<guid isPermaLink="false">7c57e1639dd2717ccc1924eae4fbb4d88fa21897bfe0a2de6480ba8b8af0f719</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:10:27 +0000</pubDate>
+<description>US Secretary of State Marco Rubio has said the Cuban people deserve "freedom, prosperity and peace" following the announcement that Donald Trump had ordered strikes on a military target in Havana. The Cuban American has previously described the country as a "failed state" that "has to change". Ellen Gainsford looks at Rubio's long-standing relationship with the communist island and his views on its future.</description>
+<enclosure url="https://s.france24.com/media/display/db0e73ac-02c8-11f2-83fa-216aed18483f/w:1024/p:16x9/EN-20261228-140304-140446-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/db0e73ac-02c8-11f2-83fa-216aed18483f/w:1024/p:16x9/EN-20261228-140304-140446-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Serbia election: Who is Radomir Saicic, the declared winner?</title>
+<link>https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner</link>
+<guid isPermaLink="false">a1d5c0704494f0e68522fcaad1a67daf9cc163608bf046bb01230418f3c9dc44</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:06:04 +0000</pubDate>
+<description>Official results are yet to be released in Serbia's presidential election, but the Student List has declared a sweeping victory for its candidate, Radomir Saicic. The announcement comes just two months after the movement brought an end to Aleksandar Vucic's 14-year political dominance. The 65-year-old former chemistry professor celebrated what he described as the first election in a long time to be held in a "normal, fair atmosphere". Eliza Herbert takes a closer look at the man who could soon lead Serbia.</description>
+<enclosure url="https://s.france24.com/media/display/992eef26-02c7-11f2-8c42-dda51d11c6f2/w:1024/p:16x9/EN-20261228-132001-132119-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/992eef26-02c7-11f2-8c42-dda51d11c6f2/w:1024/p:16x9/EN-20261228-132001-132119-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba</title>
+<link>https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba</link>
+<guid isPermaLink="false">b4e71a1dac21c68c64cb2d44e3c183ecbd69653477d6953facdd54d00f7936d9</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:04:27 +0000</pubDate>
+<description>Cuban-Americans gathered in Miami, Florida on Monday, chanting slogans in support of US President Donald Trump and calling for an end to communism in Cuba while waving US and Cuban flags, following recent US military strikes on the island.</description>
+<enclosure url="https://s.france24.com/media/display/43b01f54-02cf-11f2-9094-b345180e84f4/w:1024/p:16x9/mini-43.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/43b01f54-02cf-11f2-9094-b345180e84f4/w:1024/p:16x9/mini-43.jpg" medium="image"/>
+</item>
+<item>
+<title>US launches long-threatened attack on Cuban military targets</title>
+<link>https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets</link>
+<guid isPermaLink="false">7aed6edbc3e1c582eec9d3d6ff2d751a5aab7cfcc7d7319a315cf6e82c9c11b9</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 15:02:35 +0000</pubDate>
+<description>US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership. We discuss that with France 24 international Affairs editor Jamie Smith-Maillet and our guest David Dunn, professor in International politics at the University of Birmingham.</description>
+<enclosure url="https://s.france24.com/media/display/f468daba-02c6-11f2-9f4a-c96e65c7c051/w:1024/p:16x9/EN-20261228-130113-131537-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f468daba-02c6-11f2-9f4a-c96e65c7c051/w:1024/p:16x9/EN-20261228-130113-131537-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>World leaders react to U.S. attack on Cuba, predominantly with condemnation</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba</link>
+<guid isPermaLink="false">94b08bbc75d367c878312f7210365b170233ac95483c69c030c1b0b570f5ba82</guid>
 <source>NPR News</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 06:31:56 +0000</pubDate>
-<description>Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 15:00:24 +0000</pubDate>
+<description>From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched "a precision strike" against Cuba overnight.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg" medium="image"/>
 </item>
 <item>
-<title>Arsenal held to another draw as Premier League lead continues to shrink</title>
-<link>https://www.france24.com/en/tv-shows/sports/20261228-arsenal-held-to-another-draw-as-premier-league-lead-continues-to-shrink</link>
-<guid isPermaLink="false">3b18de668bf04495f3947938afbd97444c8517d6ee174d3e1f00eac5bd2eed60</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 28 Dec 2026 06:26:54 +0000</pubDate>
-<description>It is not the end to the year the Gunners had hoped for. Arsenal were held to another draw on Sunday against Crystal Palace (1-1), despite taking the lead in the 71st minute. The result allows Manchester City to close the gap to four points, piling further pressure on the Gunners.</description>
-<enclosure url="https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg" medium="image"/>
-</item>
-<item>
-<title>Ousted Bangladesh PM Hasina 'turned back from border crossing' ahead of planned return</title>
-<link>https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home</link>
-<guid isPermaLink="false">a3bd1aaf46c0086bb375425641774e8bf40f5cf24350e1aefcf58165b50880ff</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Mon, 28 Dec 2026 06:10:21 +0000</pubDate>
-<description>Ousted Bangladesh Prime Minister Sheikh Hasina said Monday she was turned back while trying to enter the country from India, where she has been living in exile for more than two years. Hasina had announced she would return to Bangladesh despite facing a death sentence.</description>
-<enclosure url="https://s.france24.com/media/display/74ca83a6-0282-11f2-9db0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T054610Z-1894801268-RC2TGPAKIS0D-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/74ca83a6-0282-11f2-9db0-93f4f5b28d02/w:1024/p:16x9/2026-12-28T054610Z-1894801268-RC2TGPAKIS0D-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg" medium="image"/>
-</item>
-<item>
-<title>6 hospitalized after shooting at Sikh temple in California: Sheriff</title>
-<link>https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332</link>
-<guid isPermaLink="false">d4c0d05fcceebad0b3ff203fe4d8638f2e5b7bfcc214f434bd29b21d0ed4a04f</guid>
+<title>WATCH: US attack on Cuba: Analysis</title>
+<link>https://abcnews.com/video/139208005</link>
+<guid isPermaLink="false">c8697170fdbf7c2f4acd01620688acd34ef98bb133079c6a3468ca27a3fdb87f</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 05:51:20 +0000</pubDate>
-<description>The San Joaquin County Sheriff's Office said one suspect was arrested.</description>
-<enclosure url="https://s.abcnews.com/images/US/police-lights-rf-gty-200410_hpMain_24_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/police-lights-rf-gty-200410_hpMain_24_16x9_1600.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 14:45:00 +0000</pubDate>
+<description>ABC News' chief Washington correspondent breaks down what Americans need to know about the U.S. strike on Cuba.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261228_gma_karl_cuba_analysis_0712_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261228_gma_karl_cuba_analysis_0712_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Serbia's student movement says its candidate Radomir Saicic won the presidential election</title>
-<link>https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629</link>
-<guid isPermaLink="false">25d343c3ee7c5b79e5e49cf3dd4fee2778ff440e4380a6e06d479eda6f847c4b</guid>
+<title>WATCH: On the ground in Little Havana</title>
+<link>https://abcnews.com/video/139207465</link>
+<guid isPermaLink="false">958bce8b381ec6adf7c52178e2c7fc6ea10dc413ef186738345eb1f6f23ffd45</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 04:03:55 +0000</pubDate>
-<description>The student movement in Serbia has declared victory for its candidate Radomir Saicic in the country's presidential election</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 14:39:21 +0000</pubDate>
+<description>Omar Villafranca is in Miami’s Little Havana, home to many Cuban exiles in the U.S., with reaction on the streets to the U.S. strike on Cuba.</description>
+<enclosure url="https://s.abcnews.com/images/GMA/261228_gma_villafranca_littlehavana_0706_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/GMA/261228_gma_villafranca_littlehavana_0706_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Haiti bars two former presidents and slain leader’s widow from 2027 elections</title>
-<link>https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred</link>
-<guid isPermaLink="false">01610a9595343843b8907a152620932d82bf6a9e9ee084b219bbe171d36070ea</guid>
+<title>Here's what to know about the US military strikes on Cuba</title>
+<link>https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba</link>
+<guid isPermaLink="false">85584c2af4663ccf09d611bec7544d35e05a0a7c5626fe242b0499e5f114cacd</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 03:49:30 +0000</pubDate>
-<description>Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates. Those excluded can appeal before the final list is published on January 18.</description>
-<enclosure url="https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 13:51:24 +0000</pubDate>
+<description>The US has attacked a military shipyard in Cuba, with President Donald Trump saying it was meant to destroy the island nation’s drone and missile program.</description>
+<enclosure url="https://s.france24.com/media/display/eef63d34-02b7-11f2-9647-c96e65c7c051/w:1024/p:16x9/EN-20261228-120134-120315-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/eef63d34-02b7-11f2-9647-c96e65c7c051/w:1024/p:16x9/EN-20261228-120134-120315-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>Explosions in south Beirut caused by factory chemical reaction, Hezbollah says</title>
-<link>https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says</link>
-<guid isPermaLink="false">cdc3dab9ec9671f0d9478e50ab0f012d4b03d667d59596fb477e24c94c1662cd</guid>
+<title>Powerful storms set to slam East and West coasts, making travel challenging</title>
+<link>https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676</link>
+<guid isPermaLink="false">b838d444a21338b4592cb9af310aa1a0be22b96bb9043f71bef3457aa9942bb4</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 13:49:37 +0000</pubDate>
+<description>A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.</description>
+<enclosure url="https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Seen and heard in Havana after US strikes on Cuba</title>
+<link>https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba</link>
+<guid isPermaLink="false">14822df13b76abd3251f520b4f95c3ed13487c4f8f04833d86891764a71ae0b0</guid>
 <source>France 24</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 03:33:01 +0000</pubDate>
-<description>A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes. Initial media reports citing unnamed sources suggested Israel had conducted new air strikes, which both an Israeli military official and Hezbollah quickly denied. Read our liveblog to see how the day's events unfolded.</description>
-<enclosure url="https://s.france24.com/media/display/3d2304a0-026e-11f2-a253-c96e65c7c051/w:1024/p:16x9/AP26362082603555.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3d2304a0-026e-11f2-a253-c96e65c7c051/w:1024/p:16x9/AP26362082603555.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 13:47:40 +0000</pubDate>
+<description>A US attack on military facilities in Havana's port sparked panic in the Cuban capital's historic Old Havana district on Monday, AFP journalists on the ground reported, although many residents were still unaware of the strikes as the city awoke.</description>
+<enclosure url="https://s.france24.com/media/display/3f088306-02c5-11f2-a354-dda51d11c6f2/w:1024/p:16x9/66807986ea09ad6625174b9f83b5e0e7aef2e02a.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/3f088306-02c5-11f2-a354-dda51d11c6f2/w:1024/p:16x9/66807986ea09ad6625174b9f83b5e0e7aef2e02a.jpg" medium="image"/>
+</item>
+<item>
+<title>US strikes Cuba, warns against retaliation</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation</link>
+<guid isPermaLink="false">5e41f57e7a17c5c4ae424d301dd975efc22bd43a4897eb6e52a7f7e3a8525df3</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 13:33:07 +0000</pubDate>
+<description>President Donald Trump said Monday the United States launched a strike against Cuba's drone and missile program, hitting a military facility and naval shipyard in Havana, after months of pressure on the island's communist government to leave power.</description>
+<enclosure url="https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg" medium="image"/>
+</item>
+<item>
+<title>US strikes on Cuba: The situation on the ground</title>
+<link>https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground</link>
+<guid isPermaLink="false">dbc8d61783e3b70ae19d2b5d6d805b57d648608b84e8a900b2f7619b226b0ff0</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 12:05:32 +0000</pubDate>
+<description>President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.</description>
+<enclosure url="https://s.france24.com/media/display/374e18b2-02aa-11f2-a034-c96e65c7c051/w:1024/p:16x9/EN-20261228-110113-111945-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/374e18b2-02aa-11f2-a034-c96e65c7c051/w:1024/p:16x9/EN-20261228-110113-111945-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Thousands of high street jobs at risk as Poundstretcher nears collapse</title>
+<link>https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056</link>
+<guid isPermaLink="false">cda22b5b73d9a3623afa96cd19d62fa0fb43a981168a1f4fa9cc353de66c73f8</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 12:05:00 +0000</pubDate>
+<description>Thousands of high street jobs are at risk as Poundstretcher, one of Britain's biggest discount chains, braces for collapse.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-poudstretcher-shop_7443010.jpg?20261228121358" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-poudstretcher-shop_7443010.jpg?20261228121358" medium="image"/>
+</item>
+<item>
+<title>Remembering the actors, writers and artists we lost in 2026</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026</link>
+<guid isPermaLink="false">e50871d5f76e8d03375f83b7f5985af9508c769a6a8e03efb304c813274ac409</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<description>As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2Fc8%2F3fcf2e1e4cd0a80dd94e50c0eb70%2F6-images.png" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2Fc8%2F3fcf2e1e4cd0a80dd94e50c0eb70%2F6-images.png" medium="image"/>
+</item>
+<item>
+<title>UK weather: What's the forecast leading up to New Year's Eve?</title>
+<link>https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041</link>
+<guid isPermaLink="false">7f21d8e1a0cecf242771a7f32044e5a130c9fbdc6f56df85e3ec63fa64051930</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:20:00 +0000</pubDate>
+<description>The UK is set for colder temperatures and possibly snow in the coming days, the Met Office has said.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-cold-millennium-bridge_7414298.jpg?20261123110038" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-cold-millennium-bridge_7414298.jpg?20261123110038" medium="image"/>
+</item>
+<item>
+<title>From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history</title>
+<link>https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history</link>
+<guid isPermaLink="false">7bb65b295f5205c036abe607be3afd21c13a41bcdea7a95462dd4e36668d5124</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:17:17 +0000</pubDate>
+<description>From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.</description>
+<enclosure url="https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg" medium="image"/>
+</item>
+<item>
+<title>Doctors describe their own distress trying to treat immigrant patients fearful of ICE</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury</link>
+<guid isPermaLink="false">8bdb109ecf91b3db6dd85a62f09a2b035dacaed834cde078f79e8a247d78502c</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F94%2F6eda90a44b169a1e54e9f54095ce%2Fweld-mobile-health-hurtado-1.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F94%2F6eda90a44b169a1e54e9f54095ce%2Fweld-mobile-health-hurtado-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Lost your mojo? Take inspiration from these resolute humans we profiled in 2026</title>
+<link>https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health</link>
+<guid isPermaLink="false">52381271803383dc46695abefddd3deac9266d44642b30f35401fd97f5dd9cef</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4824x2714+0+0/resize/4824x2714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F02%2F6103e9544ce49951d4b5e585a981%2Finspiring-quad2.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4824x2714+0+0/resize/4824x2714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F02%2F6103e9544ce49951d4b5e585a981%2Finspiring-quad2.jpg" medium="image"/>
+</item>
+<item>
+<title>Crime keeps falling. Researchers are studying ways to keep it that way</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines</link>
+<guid isPermaLink="false">a2ab4ac9f59e50ed4912328835661e789472abf8abbb29d44edc686225c7e2de</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6016x4016+0+0/resize/6016x4016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fcc%2Fa5851b9049328c008e51e3ad05ce%2Fgettyimages-2213338188.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6016x4016+0+0/resize/6016x4016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fcc%2Fa5851b9049328c008e51e3ad05ce%2Fgettyimages-2213338188.jpg" medium="image"/>
+</item>
+<item>
+<title>Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions</link>
+<guid isPermaLink="false">30796b4956a067e692893e25f8dea6134be42ab547e8736bdf3f6add9c4c932d</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4457x2972+0+0/resize/4457x2972!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa0%2F9f%2Fc7d5542a49389ecd43645d75afea%2Fap26274095205700.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4457x2972+0+0/resize/4457x2972!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa0%2F9f%2Fc7d5542a49389ecd43645d75afea%2Fap26274095205700.jpg" medium="image"/>
+</item>
+<item>
+<title>Could GLP-1s be a longevity drug — or is the hype ahead of the science?</title>
+<link>https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease</link>
+<guid isPermaLink="false">14d0afad1f4b5174c1dc248893b397c9c33aefa5dcc12d6abae933966e86bab2</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2F02%2F5ec5fc024039a67cfddf756dbdb5%2Fnpr-gpl1-1226.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2F02%2F5ec5fc024039a67cfddf756dbdb5%2Fnpr-gpl1-1226.jpg" medium="image"/>
+</item>
+<item>
+<title>Ousted PM vows to try again after failed attempt to return to Bangladesh</title>
+<link>https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998</link>
+<guid isPermaLink="false">f9cca62d07bfcbc9a638652c89764126a53a78527987379b2f75d7a560165289</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 06:25:00 +0000</pubDate>
+<description>Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206" medium="image"/>
+</item>
+<item>
+<title>WATCH: Astronauts perform emergency spacewalk</title>
+<link>https://abcnews.com/video/139200860</link>
+<guid isPermaLink="false">e1f09fd1860c53dbe99aa9685a908d67d197c3fe9a6a1d6a293afafd2eea802c</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 05:14:32 +0000</pubDate>
+<description>Two astronauts spent more than six hours outside the International Space Station to replace a critical cooling pump.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261227_wn_dymburt_emergency_spacewalk2_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261227_wn_dymburt_emergency_spacewalk2_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>'A war is not the answer': Trump urged not to invade Cuba as opposition grows</title>
@@ -125,15 +466,26 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544" medium="image"/>
 </item>
 <item>
-<title>US lawmakers warn against military action in Cuba as fears of attack grow</title>
-<link>https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action</link>
-<guid isPermaLink="false">e64ee6464c60e43e77f93e43d2fdb044d467ce86fd585542b2656ec6618dd9e1</guid>
-<source>France 24</source>
+<title>WATCH: Arizona community lights up the holidays for 11-year-old cancer patient</title>
+<link>https://abcnews.com/video/139200454</link>
+<guid isPermaLink="false">bfc83443f9937233e6e4615540b577592c8f9d679aa2115b35a3598cbc10bdb1</guid>
+<source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Mon, 28 Dec 2026 00:31:23 +0000</pubDate>
-<description>US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles.</description>
-<enclosure url="https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 01:18:37 +0000</pubDate>
+<description>"Arches for Ava" is a tunnel of Christmas-light arches along the sidewalk in front of Ava's house.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261227_wn_ender_christmas_lights10_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261227_wn_ender_christmas_lights10_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Christmas rescue on an icy lake</title>
+<link>https://abcnews.com/video/139200533</link>
+<guid isPermaLink="false">d2f6f5cd3e18292cc98fa6bc4c10721ab21adf21195c5cdc1e7605f12427f0ea</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Mon, 28 Dec 2026 01:18:21 +0000</pubDate>
+<description>A Minnesota couple taking the backroads in a snowstorm spotted two people stranded on the roof of a sinking car.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261227_wn_christmas_rescue14_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261227_wn_christmas_rescue14_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Trump refuses to sign AI chip export bill - as he calls Taiwan part of China</title>
@@ -147,39 +499,6 @@
 <media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038" medium="image"/>
 </item>
 <item>
-<title>Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence</title>
-<link>https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence</link>
-<guid isPermaLink="false">a76bc5f2620f6c2d3404c8d1d716d821bd0b30167d52207b1e0f113d7cd7d628</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 23:43:00 +0000</pubDate>
-<description>Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest.</description>
-<enclosure url="https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump says he will not sign bill tightening AI chip export restrictions</title>
-<link>https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions</link>
-<guid isPermaLink="false">87f1664e36887ff152314c89854248c1fd20f4dac2a0c4eefe268ec0d0a0a4d5</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 22:38:00 +0000</pubDate>
-<description>US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.</description>
-<enclosure url="https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg" medium="image"/>
-</item>
-<item>
-<title>Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions</title>
-<link>https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions</link>
-<guid isPermaLink="false">dc7caba33844f53fb3ad5bdf5d5fc8bba50bc3eea50b0e2a73f1bfd29bc94762</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 21:11:34 +0000</pubDate>
-<description>Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.</description>
-<enclosure url="https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg" medium="image"/>
-</item>
-<item>
 <title>Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon</title>
 <link>https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948</link>
 <guid isPermaLink="false">318a0b2970b0840e1d913d1661f217e89155ca65691d3d9b73ff89e2602782e8</guid>
@@ -191,50 +510,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-hezbollah_7442713.jpg?20261227214749" medium="image"/>
 </item>
 <item>
-<title>Serbia's student movement declares victory of candidate Radomir Saicic in presidential election</title>
-<link>https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite</link>
-<guid isPermaLink="false">c5ea8dde176eb87bf1654d62cfb2a5b724723e5af2662479c3cf96e734e94b4e</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 19:33:40 +0000</pubDate>
-<description>Serbia’s student movement declared on Sunday that its candidate, 65-year-old chemistry professor Radomir Saicic, had won the country’s presidential election with 86.6 percent of the ballots, although final official results were not yet released.</description>
-<enclosure url="https://s.france24.com/media/display/e38d5d0a-0231-11f2-b6d0-dda51d11c6f2/w:1024/p:16x9/AP26361705228602.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/e38d5d0a-0231-11f2-b6d0-dda51d11c6f2/w:1024/p:16x9/AP26361705228602.jpg" medium="image"/>
-</item>
-<item>
-<title>The number of confirmed Ebola cases in Congo tops 14,000, government says</title>
-<link>https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says</link>
-<guid isPermaLink="false">0139c8b9b1b8fff212cabe89b0ac15e1e2fe257b950600193693b1b7af1654a5</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 19:07:38 +0000</pubDate>
-<description>On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg" medium="image"/>
-</item>
-<item>
-<title>Inside the student movement reshaping Serbia</title>
-<link>https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia</link>
-<guid isPermaLink="false">2380b869178f7a13e8b3d6eaeda026bdf595d37db660956dfaf10553a68846f7</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 19:06:15 +0000</pubDate>
-<description>Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković.</description>
-<enclosure url="https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Hasina faces arrest threat from Bangladeshi government</title>
-<link>https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government</link>
-<guid isPermaLink="false">27238764a606155622c43f25ced3d32d29ffc0bb9693daeaed443392d1c6d3d0</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 15:59:07 +0000</pubDate>
-<description>Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather. France 24 correspondent Novodita Kumari reports the latest.</description>
-<enclosure url="https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg" medium="image"/>
-</item>
-<item>
 <title>At least 21 die in stampede before rapper's concert, say authorities</title>
 <link>https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876</link>
 <guid isPermaLink="false">a2cb208bc29227e6e07af879138f7d1a4e7e31082a22a930fecd3bb57e7c49fa</guid>
@@ -244,17 +519,6 @@
 <description>At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918" medium="image"/>
-</item>
-<item>
-<title>Israel kills Hezbollah military chief in major attack in Lebanon</title>
-<link>https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon</link>
-<guid isPermaLink="false">46216ceac0217e378216ecac387827fa9d9404e4eb7bec86a9d3f4d55f252ada</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 14:56:47 +0000</pubDate>
-<description>The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg" medium="image"/>
 </item>
 <item>
 <title>Two police officers seriously injured in double motorcycle crash</title>
@@ -279,180 +543,15 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-gainsborough-cordon_7441746.png?20261226141944" medium="image"/>
 </item>
 <item>
-<title>The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town</title>
-<link>https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town</link>
-<guid isPermaLink="false">18ef55ae390d80512ef0719653fd66f923894dd47fe775ce6c32de9498b87814</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 14:23:39 +0000</pubDate>
-<description>From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images.</description>
-<enclosure url="https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg" medium="image"/>
-</item>
-<item>
-<title>France designates de Gaulle home a historic monument</title>
-<link>https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument</link>
-<guid isPermaLink="false">15b3b586e9c761e8c7ac370d28ea39043f46478bf6571abd4446896225a6718e</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 14:21:48 +0000</pubDate>
-<description>The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday.</description>
-<enclosure url="https://s.france24.com/media/display/d94d6820-0200-11f2-ab53-93f4f5b28d02/w:1024/p:16x9/83cc4a494e8c4040d2fbef65b0443ad472548542.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/d94d6820-0200-11f2-ab53-93f4f5b28d02/w:1024/p:16x9/83cc4a494e8c4040d2fbef65b0443ad472548542.jpg" medium="image"/>
-</item>
-<item>
-<title>Hezbollah commander killed near Beirut</title>
-<link>https://www.france24.com/en/hezbollah-commander-killed-near-beirut</link>
-<guid isPermaLink="false">7817f5201c28059ca983a77ca3e47c17a1290282fc78c905911f52cf886efecd</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 13:36:18 +0000</pubDate>
-<description>The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.</description>
-<enclosure url="https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Ex PM Hasina to return to Bangladesh</title>
-<link>https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh</link>
-<guid isPermaLink="false">8afe04177bdab1e5e384c93cd63bb60afa4dfe974f73e4f571f0ab2776735b95</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 13:17:31 +0000</pubDate>
-<description>Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she denies. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather.</description>
-<enclosure url="https://s.france24.com/media/display/cd3f8a54-01f6-11f2-bd72-b345180e84f4/w:1024/p:16x9/EN-20261227-131411-131557-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/cd3f8a54-01f6-11f2-bd72-b345180e84f4/w:1024/p:16x9/EN-20261227-131411-131557-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Voting underway in Serbia</title>
-<link>https://www.france24.com/en/voting-underway-in-serbia</link>
-<guid isPermaLink="false">5d5110f1677579439b8918edb0802aeb303ce44b7d489dfd9b5fee05713cc7c3</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 13:16:36 +0000</pubDate>
-<description>Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemistry professor Radomir Saičić, is the frontrunner in a three-way race, which former leader Aleksandar Vučić’s party is boycotting. The vote comes just two weeks after explosions at an arms factory killed 20 people. Polls close at 8pm local time, with early results expected later this evening. France 24 correspondent Laurent Rouy tells us more.</description>
-<enclosure url="https://s.france24.com/media/display/96e8b746-01f6-11f2-a1ef-216aed18483f/w:1024/p:16x9/EN-20261227-130212-130517-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/96e8b746-01f6-11f2-a1ef-216aed18483f/w:1024/p:16x9/EN-20261227-130212-130517-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>US warship spotted off Cuba, Cuban president promises he will not surrender</title>
-<link>https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender</link>
-<guid isPermaLink="false">1920c666a9e3851aa48633bb07e4740a31600ba8bc7e696bc0b1e2b501cce4cd</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 13:15:52 +0000</pubDate>
-<description>Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more.</description>
-<enclosure url="https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared</title>
-<link>https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana</link>
-<guid isPermaLink="false">157cc4da037e5c4cf8cb4f38ca30441723c2127c594769e826af33fb24e79163</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-<description>Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg" medium="image"/>
-</item>
-<item>
-<title>El Nino to persist well into 2027</title>
-<link>https://www.france24.com/en/el-nino-to-persist-well-into-2027</link>
-<guid isPermaLink="false">d6b6bd3c81b569792af841513347d09c79f02c306342108aaf36ac6bf3ea617f</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 11:17:39 +0000</pubDate>
-<description>A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El Niño has been associated with heavy rainfall and flooding. In Paraguay, authorities announced on Saturday the evacuation of a town of 7,500 residents threatened with being cut off by rising waters from the Paraguay River. Liza Kaminov reports on the impact of the extreme weather across the region.</description>
-<enclosure url="https://s.france24.com/media/display/20b5adce-01e5-11f2-80b1-216aed18483f/w:1024/p:16x9/EN-20261227-111240-111438-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/20b5adce-01e5-11f2-80b1-216aed18483f/w:1024/p:16x9/EN-20261227-111240-111438-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Serbia to choose a president</title>
-<link>https://www.france24.com/en/serbia-to-choose-a-president</link>
-<guid isPermaLink="false">cc0d50d071aa8a1b8e47c9f8c1e3eb0172530cef212f9acf2221a940ec771f79</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 11:16:30 +0000</pubDate>
-<description>Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections. Radomir Saicic, backed by the Student List movement, is the frontrunner for the largely ceremonial role. The campaign has, however, been overshadowed by an explosion at a munitions factory earlier this month, which killed at least 20 people and left thousands homeless. Liza Kaminov reports.</description>
-<enclosure url="https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Premier League: Manchester City put pressure on Arsenal in Boxing Day return</title>
-<link>https://www.france24.com/en/tv-shows/sports/20261227-premier-league-manchester-city-put-pressure-on-arsenal-in-boxing-day-return</link>
-<guid isPermaLink="false">07105ee310856f876fffb45ee831f4d43c2b0f79c6dacd88256e4ac32f60cac0</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 11:11:36 +0000</pubDate>
-<description>For the grand return of England’s legendary December 26th matchday, the Premier League delivered a thrilling show, and Manchester City put pressure on league-leading Arsenal with a 2-1 victory over Newcastle.</description>
-<enclosure url="https://s.france24.com/media/display/9d94399a-01e1-11f2-81ce-216aed18483f/w:1024/p:16x9/Manchester-City-photo.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/9d94399a-01e1-11f2-81ce-216aed18483f/w:1024/p:16x9/Manchester-City-photo.jpg" medium="image"/>
-</item>
-<item>
-<title>Get stronger in 2027. Sign up for our 5-day Guide to Building Strength</title>
-<link>https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength</link>
-<guid isPermaLink="false">bb3617bd39618a7ed77d0fc7f05767d254811b2eb4c92dde777d9edccdde87c3</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
-<description>Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg" medium="image"/>
-</item>
-<item>
-<title>Quiz: It's our good news in global health exam! Please, no peeking at your phone!</title>
-<link>https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news</link>
-<guid isPermaLink="false">ada8bdaca974608fcd99e38b890f3fba2d1b8b58455865a4e3558bc7352fce3d</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
-<description>It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg" medium="image"/>
-</item>
-<item>
-<title>The president is now in charge of picking the head of the Copyright Office</title>
-<link>https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office</link>
-<guid isPermaLink="false">00702e9545253f6b34c641cc9877b84b60606902f68aa442daa9ef7db74d169d</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
-<description>Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg" medium="image"/>
-</item>
-<item>
-<title>Man charged with murder of woman on Christmas Day</title>
+<title>Man in court charged with murder of partner's friend on Christmas Day</title>
 <link>https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800</link>
 <guid isPermaLink="false">b4be0bc5b12df74f24a5196efb4bad4b11b746ce657f4d857efcbf811836bd99</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Sun, 27 Dec 2026 09:19:00 +0000</pubDate>
-<description>A 59-year-old man has been charged with murdering a woman in Hartlepool on Christmas Day.</description>
+<description>A 59-year-old man has appeared in court after being charged with murdering his partner's friend on Christmas Day.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-romaine-park-hartlepool_7442323.jpg?20261227093618" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-romaine-park-hartlepool_7442323.jpg?20261227093618" medium="image"/>
-</item>
-<item>
-<title>Serbia votes in presidential election in the wake of deadly factory blasts</title>
-<link>https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts</link>
-<guid isPermaLink="false">470ead3d9014b0cc8a1fe931199c50e05ee6424e27c9630456e72f0861a1c290</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 07:31:29 +0000</pubDate>
-<description>The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg" medium="image"/>
-</item>
-<item>
-<title>Israeli protest against new government turns violent as Eisenkot warns against incitement</title>
-<link>https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement</link>
-<guid isPermaLink="false">9d172b49c1aac7ab46604c9c2c6b9de4e556a376b9193423f0a7e8a01f679056</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sun, 27 Dec 2026 04:25:20 +0000</pubDate>
-<description>The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Countdown to 2027 begins in earnest</title>
@@ -510,17 +609,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-bauchi-nigeria-stampede_7442579.jpg?20261227174809" medium="image"/>
 </item>
 <item>
-<title>Flood warnings and colder weather after wet and windy Boxing Day</title>
-<link>https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539</link>
-<guid isPermaLink="false">545c0a1cf95b8870d9f684363f7efc6f27bfec77d680dabfe1115d81bfc04f9f</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sat, 26 Dec 2026 16:07:00 +0000</pubDate>
-<description>Several flood warnings are in place after heavy downpours and blustery conditions spread across parts of the UK on Boxing Day.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-weather-rain_7442290.png?20261227075523" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-weather-rain_7442290.png?20261227075523" medium="image"/>
-</item>
-<item>
 <title>WATCH: Smart money moves for 2027</title>
 <link>https://abcnews.com/video/139184760</link>
 <guid isPermaLink="false">ce07ad495ca544dc7c71d05b6c84c62adf894dca331b789056abf666aa5f0b03</guid>
@@ -546,7 +634,7 @@
 <title>Landslides in South America kill dozens</title>
 <link>https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444</link>
 <guid isPermaLink="false">918babfee942ee5f87625fcb7a9749f6e8c6980d1f1e7da76c60db62ad5ae79b</guid>
-<source>Sky News Home</source>
+<source>Sky News World</source>
 <category>world</category>
 <pubDate>Sat, 26 Dec 2026 07:45:00 +0000</pubDate>
 <description>Dozens of people have died following landslides in Peru and Ecuador.</description>
@@ -587,61 +675,6 @@
 <media:content url="https://s.abcnews.com/images/US/wirestory_3ab8e71b75a8093ef3158127dc5c51dc_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump says he'll sign chip export control bill that Congress passed unanimously</title>
-<link>https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009</link>
-<guid isPermaLink="false">250392ef09c9c58444c0203688b10b0d69dcd9b05605fdb31a6d42ecafa58702</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 05:50:25 +0000</pubDate>
-<description>President Trump said Thursday that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/trump-santa-norad-20261224-ap-jh_1798157010334_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/trump-santa-norad-20261224-ap-jh_1798157010334_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Miami Heat dancer collapses during performance</title>
-<link>https://abcnews.com/video/139175933</link>
-<guid isPermaLink="false">6c281d2b62ce7963efd05b38fdb38c236da27face66a5330621ef069ac69c80d</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 01:43:13 +0000</pubDate>
-<description>A scary and disturbing scene as a dancer with the Miami Heat collapses during a performance at half-time. Faith Abubey reports.</description>
-<enclosure url="https://s.abcnews.com/images/WNT/261224_wn_abubey_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261224_wn_abubey_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: How to save holiday leftovers and make last-minute sides</title>
-<link>https://abcnews.com/video/139173568</link>
-<guid isPermaLink="false">7b9f450c87be1d5b1b693fdd7959d9397a8d6789416d55d145aab842122b5b17</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 25 Dec 2026 00:20:11 +0000</pubDate>
-<description>Jamila Robinson, editor-in-chief of Bon Appétit and Epicurious, shares tips for keeping holiday leftovers fresh, last-minute side dishes and holiday etiquette.</description>
-<enclosure url="https://s.abcnews.com/images/US/261224_abcnl_6p_santa_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261224_abcnl_6p_santa_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: The Salvation Army is helping bring holiday gifts to nearly a million people</title>
-<link>https://abcnews.com/video/139173296</link>
-<guid isPermaLink="false">9178f319a0c8323c318c54815bba47cb74c7cf9208791a1395d6df3c9d9cb5ba</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 23:52:24 +0000</pubDate>
-<description>Capt. Brandon Gonzalez-Cottrel shares how The Salvation Army’s Angel Tree Program matches donors with families who need extra holiday support.</description>
-<enclosure url="https://s.abcnews.com/images/US/261224_abcnl_2p_cottrel_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261224_abcnl_2p_cottrel_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Tips to keep pets safe from holiday hazards</title>
-<link>https://abcnews.com/video/139174399</link>
-<guid isPermaLink="false">19761a43b33b0e896834c4aab91135bc6fed5524acdfd43540a9042d61d37e02</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 23:11:03 +0000</pubDate>
-<description>Dr. Tina Wismer with the ASPCA Poison Control discusses what to know about keeping every member of the household safe this holiday season.</description>
-<enclosure url="https://s.abcnews.com/images/US/261224_abcnl_4p_aspca_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/261224_abcnl_4p_aspca_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Administration must restore names of ICE detainees that 'disappeared' from database</title>
 <link>https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571</link>
 <guid isPermaLink="false">9b023b26963c5fbd6c045dabb18844c4602a3f649981fe0befd6d7ff0f37eaf0</guid>
@@ -651,39 +684,6 @@
 <description>The government must restore the names of thousands of migrant detainees that advocates say have "disappeared" from a database of people in ICE detention, a judge ruled.</description>
 <enclosure url="https://s.abcnews.com/images/US/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Wildlife officials were left in the dark when Trump upended an endangered species law</title>
-<link>https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612</link>
-<guid isPermaLink="false">bba7d9d9e3477e8ea9223b44e11a23d20b76aa556613db6c412f14f938ff4f80</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 21:08:30 +0000</pubDate>
-<description>Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Judge says man arrested by ICE on airport jetway can't be detained again</title>
-<link>https://abcnews.com/Politics/judge-man-arrested-ice-airport-jetway-detained/story?id=139172574</link>
-<guid isPermaLink="false">165ad24d471370907eb508a6f729a4ff3c87473620ecf414f52ad374ff0c98a5</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 20:55:41 +0000</pubDate>
-<description>The judge said Ricardo Larrondo Mendoza was unlawfully detained.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/ice-arrest-ht-gmh-261224_1798143800330_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/ice-arrest-ht-gmh-261224_1798143800330_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: National Geographic reveals top travel destinations for 2027</title>
-<link>https://abcnews.com/video/139167266</link>
-<guid isPermaLink="false">c3ee458cecc3aa4b855e5c1dff6aa17d458b6513d08c3bf81206c180c259f120</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 17:46:26 +0000</pubDate>
-<description>ABC News' Sam Champion highlights picks from National Geographic's annual "Best of the World" list, featuring scenic nature escapes to vibrant cities.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/261224_gma_champion_natgeo_839_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/261224_gma_champion_natgeo_839_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Thousands gather to mark Christmas Eve in Bethlehem</title>
@@ -697,17 +697,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235" medium="image"/>
 </item>
 <item>
-<title>Former defence secretary says he was summoned to appear in a Russian court on terrorism charges</title>
-<link>https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177</link>
-<guid isPermaLink="false">c8341f65c200b56811a84397b9aa14ea40e030b33831ee1e5278b52d469f6d5e</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Thu, 24 Dec 2026 07:18:00 +0000</pubDate>
-<description>Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow on terrorism charges on Thursday, after Russia launched legal proceedings against him.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255" medium="image"/>
-</item>
-<item>
 <title>Incoming Dem chairs call for investigation into Trump's Red Cross building deal</title>
 <link>https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602</link>
 <guid isPermaLink="false">425b8ccd4a4f296f9655b143a89c55013dbc87c6427f07e11ca88371c6be5002</guid>
@@ -717,17 +706,6 @@
 <description>The House Appropriations Committee's incoming chair wants a hearing on the deal.</description>
 <enclosure url="https://s.abcnews.com/images/Politics/Rosa-DeLauro-ap-gmh-261223_1798058981952_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Politics/Rosa-DeLauro-ap-gmh-261223_1798058981952_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Judge pauses administration's efforts to deport Somali refugees</title>
-<link>https://abcnews.com/US/judge-pauses-administrations-efforts-deport-somali-refugees/story?id=139151769</link>
-<guid isPermaLink="false">b9c28f16060fbfcf2cf2d6b9b6f7f4faac82d636a552de77e295363046c34b77</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 23 Dec 2026 20:55:41 +0000</pubDate>
-<description>A federal judge has paused the Trump administration's efforts to deport Somali refugees en masse, following a lawsuit brought by a group of advocacy organizations.</description>
-<enclosure url="https://s.abcnews.com/images/US/dhs-gty-gmh-261223_1798051751146_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/dhs-gty-gmh-261223_1798051751146_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>What to know about Trump's school choice tax credit</title>
@@ -750,17 +728,6 @@
 <description>Trump acknowledged that the controversial $25 million sale may not necessarily go through.</description>
 <enclosure url="https://s.abcnews.com/images/US/red-cross-dc-hq_1797921618072_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/red-cross-dc-hq_1797921618072_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Detectives investigating after man shot in the back</title>
-<link>https://news.sky.com/story/detectives-investigating-after-man-shot-in-the-back-13626839</link>
-<guid isPermaLink="false">a816e12cc11e0a74c05cec0e8b0e25b6babb5ef7f60259a58cea52cf7d6df269</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Tue, 22 Dec 2026 15:07:00 +0000</pubDate>
-<description>Police in a UK town are appealing for witnesses after a man was shot in the back.</description>
-<enclosure url="https://e3.365dm.com/26/10/1920x1080/skynews-northern-ireland-police_7380573.jpg?20261019110734" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/10/1920x1080/skynews-northern-ireland-police_7380573.jpg?20261019110734" medium="image"/>
 </item>
 <item>
 <title>Russian ​military aircraft suspected ‌of violating ​Finnish airspace</title>
