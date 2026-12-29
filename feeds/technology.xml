@@ -4,6 +4,83 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>AT&amp;T Review: Reliable Service, No Frills</title>
+<link>https://www.wired.com/review/att-wireless</link>
+<guid isPermaLink="false">3536e1d94b0fd68ec056af09c7994762ad79585b5398b93215d8747c0813e115</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 10:30:00 +0000</pubDate>
+<description>AT&amp;T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.</description>
+<enclosure url="https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg" medium="image"/>
+</item>
+<item>
+<title>UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed</title>
+<link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
+<guid isPermaLink="false">8ae73541b1f508c801419d8f5e0fe44cfc8d323967b0969d150c37a407778141</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 10:09:46 +0000</pubDate>
+<description>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, warned of a “massive adjustment”, as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/7b8001ab28eca8ff15610743007f8390c37a725f/1005_287_1985_1588/master/1985.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=79ff2649031ff984a57d57af50266f9d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/7b8001ab28eca8ff15610743007f8390c37a725f/1005_287_1985_1588/master/1985.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=79ff2649031ff984a57d57af50266f9d" medium="image"/>
+</item>
+<item>
+<title>Google finally pledges to stop Gemini breaking widely used cryptography</title>
+<link>https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography</link>
+<guid isPermaLink="false">200a835ac4d73c99e839747bf8b02fe98e14a0b90272269cb59555a44bc1dd81</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 10:06:37 +0000</pubDate>
+<description>Google is responding to the government's warnings around AI and cybersecurity.</description>
+<enclosure url="https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg" medium="image"/>
+</item>
+<item>
+<title>The Worst Hacks of 2026</title>
+<link>https://www.wired.com/story/the-worst-hacks-of-2026</link>
+<guid isPermaLink="false">a66e8dd70f2abcf317014e95f32c328f5b51018aadfd39fb7d92e836e6043a96</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+<description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
+<enclosure url="https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif" medium="image"/>
+</item>
+<item>
+<title>Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems</title>
+<link>https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472</link>
+<guid isPermaLink="false">ba82cc8019332904d8b21469ec7f8bba9189a88b420c1019fdc5fbc0c4d20533</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 09:28:00 +0000</pubDate>
+<description>Supply chains and vendors need plentiful standards and flexible access to several technologies</description>
+<enclosure url="https://image.theregister.com/?imageId=5312493&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5312493&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Millions of UK televisions may stop working in 2038 owing to Y2K-style bug</title>
+<link>https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug</link>
+<guid isPermaLink="false">cbb7695def924f4c57c6d333bb7146fcbcc0945ba4114a97a8a63a740682ef93</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 05:00:40 +0000</pubDate>
+<description>Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" medium="image"/>
+</item>
+<item>
+<title>Pentagon removes Chinese RAM manufacturer CXMT from its blacklist</title>
+<link>https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist</link>
+<guid isPermaLink="false">687780a8267d991529f0e674c200f45ca8fccc7019533c6625b86d0481d3952b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 02:51:38 +0000</pubDate>
+<description>The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.</description>
+<enclosure url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" medium="image"/>
+</item>
+<item>
 <title>Here's how much a cell phone plan cost in 2016 vs 2026</title>
 <link>https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026</link>
 <guid isPermaLink="false">e69628c22adaa1089e30dc4f66de589fea848a041f75edd8b4831a8f48f94369</guid>
@@ -13,6 +90,17 @@
 <description>While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.</description>
 <enclosure url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" medium="image"/>
+</item>
+<item>
+<title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
+<link>https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535</link>
+<guid isPermaLink="false">e2faa8532b104dac1651affe213c6949109ae1120f52fe4b5a30656c4d7909de</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 01:28:51 +0000</pubDate>
+<description>How many ineligible services fit on the head of a pin?</description>
+<enclosure url="https://image.theregister.com/?imageId=5318539&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318539&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>What actually happens when an EV runs out of battery power while you're driving?</title>
@@ -422,17 +510,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>In 2026 social media companies really started losing in court</title>
-<link>https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court</link>
-<guid isPermaLink="false">e7c8de0f63c61f6893d706fbe29dc56c7cbb10f8f68fe2a03de6fdfa54e4dba5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-<description>"The floodgates are absolutely open."</description>
-<enclosure url="https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg" medium="image"/>
-</item>
-<item>
 <title>The year AI broke our faith in the written world</title>
 <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
 <guid isPermaLink="false">9cddf240f6998b29f6b7a19daad0415ffda7892188244370af06c00f8117cdd6</guid>
@@ -607,17 +684,6 @@
 <description>This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=24720094c58a67a4c54a4c97f0cba048" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=24720094c58a67a4c54a4c97f0cba048" medium="image"/>
-</item>
-<item>
-<title>The purpose of the four colored dots button on your Samsung remote</title>
-<link>https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose</link>
-<guid isPermaLink="false">7e1176d9f2fa30b1ca0d35cdd2d65c7fac594535390a030cec42abf377f40f29</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 02:15:00 +0000</pubDate>
-<description>Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" medium="image"/>
 </item>
 <item>
 <title>Trump says he will not veto bill to toughen controls on AI chip exports</title>
@@ -807,17 +873,6 @@
 <media:content url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" medium="image"/>
 </item>
 <item>
-<title>The year the big tech backlash got real</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real</link>
-<guid isPermaLink="false">cfc83055cb3237569d07e221045e9a396cc448db767a9d57f25f28b40f3f4c83</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 16:00:26 +0000</pubDate>
-<description>Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=af5a994cb2bad46ed760ae59b74944b5" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=af5a994cb2bad46ed760ae59b74944b5" medium="image"/>
-</item>
-<item>
 <title>Massive missions and family play-alongs: 15 great games to binge on into next year</title>
 <link>https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions</link>
 <guid isPermaLink="false">7238c56bf860b8ca46d9adf0f0d4ad567da538c38f7bff98d99801dd4e47d303</guid>
@@ -862,17 +917,6 @@
 <media:content url="https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png" medium="image"/>
 </item>
 <item>
-<title>Cash for cachet: tech bros are buying their way into fashion and film</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley</link>
-<guid isPermaLink="false">c9ab3a397220e284a67e83145205f24680075d1d1478f9a95ea0de7a8194a887</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 11:00:22 +0000</pubDate>
-<description>As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume design is by Jonathan Anderson , who, as creative director of Dior, is a powerful arbiter of taste. Fashion’s sharpest eye has been hired to dress its least promising subject. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eceafe27e894c56e1922fed886a18b07" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eceafe27e894c56e1922fed886a18b07" medium="image"/>
-</item>
-<item>
 <title>Uuna Tek iAuto Real-Pen Handwriting Machine Review</title>
 <link>https://www.wired.com/review/uuna-tek-iauto-handwriting-machine</link>
 <guid isPermaLink="false">e8695c85d03702d8a5c91603c0e0ed94cdb0c47caeae45cc9083ad0dbcc95c91</guid>
@@ -906,17 +950,6 @@
 <media:content url="https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg" medium="image"/>
 </item>
 <item>
-<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
-<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
-<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
-<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
-</item>
-<item>
 <title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
 <link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change</link>
 <guid isPermaLink="false">f25f67a2da13a4bcaba38982b83bc471ac908d0eea935ec38e5b1236aade7d73</guid>
@@ -926,6 +959,17 @@
 <description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
 <enclosure url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" medium="image"/>
+</item>
+<item>
+<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
+<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
 </item>
 <item>
 <title>You’ll Need to Update Your Phone More Often Now</title>
@@ -959,6 +1003,17 @@
 <description>Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind</description>
 <enclosure url="https://image.theregister.com/?imageId=5308699&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5308699&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Western public opinion towards AI defined by distrust, survey finds</title>
+<link>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</link>
+<guid isPermaLink="false">4d4023a51b58a7a9c9f253398b1122bc1ee1bd8ccf2333e7e51d7679cd2cf888</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sat, 26 Dec 2026 08:08:11 +0000</pubDate>
+<description>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d7fa3ecaa2770f47cb54e53dbdb3abe" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d7fa3ecaa2770f47cb54e53dbdb3abe" medium="image"/>
 </item>
 <item>
 <title>King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’</title>
@@ -1080,17 +1135,6 @@
 <description>God rest ye merry gentlemen. Until 3am</description>
 <enclosure url="https://image.theregister.com/?imageId=5316966&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316966&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Most Britons uncomfortable over use of smart glasses, poll finds</title>
-<link>https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds</link>
-<guid isPermaLink="false">377307680777c8b864514cd0e02450b3224e683623aa3e0d14b650c3149a6d6b</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 25 Dec 2026 06:00:45 +0000</pubDate>
-<description>Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae9123eccd5a7a5e4f71b0837be6beef" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae9123eccd5a7a5e4f71b0837be6beef" medium="image"/>
 </item>
 <item>
 <title>Dutch court bans Meta 'pervert glasses'</title>
@@ -1566,17 +1610,6 @@
 <media:content url="https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png" medium="image"/>
 </item>
 <item>
-<title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
-<link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet</link>
-<guid isPermaLink="false">2fc406544d631c4bfdcb619860286ab9969fbbd0489eb13c71942fa073461bd0</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
-<enclosure url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" medium="image"/>
-</item>
-<item>
 <title>The Waymo Wars Are Just Beginning</title>
 <link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi</link>
 <guid isPermaLink="false">2b82a53eebae319c829f0dde76907f97379a7787e720010021dac6bea158d3ea</guid>
@@ -1586,6 +1619,17 @@
 <description>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
+<link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet</link>
+<guid isPermaLink="false">2fc406544d631c4bfdcb619860286ab9969fbbd0489eb13c71942fa073461bd0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
+<enclosure url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" medium="image"/>
 </item>
 <item>
 <title>Bose Lifestyle Ultra Speaker Review: Modern Makeover</title>
@@ -1632,17 +1676,6 @@
 <media:content url="https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg" medium="image"/>
 </item>
 <item>
-<title>I Put Both Meta’s and Google’s AI Agents on My Face</title>
-<link>https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off</link>
-<guid isPermaLink="false">230f065a009f2d0666bcac3fba073510dfa8517707f94d2cdbebb3c6b5e4b17f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
-<description>The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.</description>
-<enclosure url="https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg" medium="image"/>
-</item>
-<item>
 <title>A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde</title>
 <link>https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382</link>
 <guid isPermaLink="false">1a79accdab56cefac8f5582b6bf0afd656649d828846bb477a70cc63e4c834b9</guid>
@@ -1652,17 +1685,6 @@
 <description>Brit innovations from a London suburb. And Windows XP</description>
 <enclosure url="https://image.theregister.com/?imageId=5317386&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317386&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
-<link>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place</link>
-<guid isPermaLink="false">92cc124d0bad759363751d81f58963c690a4e6d9818a1a480898f5e38f81b9ab</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
-<description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
-<enclosure url="https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg" medium="image"/>
 </item>
 <item>
 <title>If someone you love is freaking out about AI, have them read this article</title>
@@ -1951,17 +1973,6 @@
 <media:content url="https://image.theregister.com/?imageId=249462&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search</title>
-<link>https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968</link>
-<guid isPermaLink="false">462ce2aa7605b339ec7c42b2abff455522df506ff853212318b3d3822f8b6372</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 17:33:00 +0000</pubDate>
-<description>Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more</description>
-<enclosure url="https://image.theregister.com/?imageId=1680907&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1680907&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>More ChatGPT users can try Skydive AI agent for free, with some caveats</title>
 <link>https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access</link>
 <guid isPermaLink="false">6857fbde64007ebe7781878646ee260a630f5512c40d32da7c5d426c3f43cba7</guid>
@@ -1971,17 +1982,6 @@
 <description>ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" medium="image"/>
-</item>
-<item>
-<title>Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain</title>
-<link>https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945</link>
-<guid isPermaLink="false">172521f9f136d68bae0618a0e77499bd5ce15fea0cfbfbfa06cd998b2aa5d34d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 16:31:00 +0000</pubDate>
-<description>AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead</description>
-<enclosure url="https://image.theregister.com/?imageId=259509&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=259509&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>
