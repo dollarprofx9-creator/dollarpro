@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Alain Carpentier Has Died. His Surgical Innovations Saved Millions.</title>
+<link>https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html</link>
+<guid isPermaLink="false">917d06896a4f978a1dbed7ae8088880f463ee0453324c72262095441ecdc96d7</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Mon, 28 Dec 2026 21:54:26 +0000</pubDate>
+<description>A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.</description>
+<enclosure url="https://static01.nyt.com/images/2026/12/24/multimedia/24obit-carpentier-02-wzpv/24obit-carpentier-02-wzpv-mediumSquareAt3X.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2026/12/24/multimedia/24obit-carpentier-02-wzpv/24obit-carpentier-02-wzpv-mediumSquareAt3X.jpg" medium="image"/>
+</item>
+<item>
+<title>NASA, Artemis Accords Partners Build Momentum for Lunar Exploration</title>
+<link>https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration</link>
+<guid isPermaLink="false">fdba417edb844592e2bc34344b828d03e46940c1f1f940acdab2d1e1dcc99cef</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Mon, 28 Dec 2026 20:58:44 +0000</pubDate>
+<description>NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048" medium="image"/>
+</item>
+<item>
 <title>From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data</title>
 <link>https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data</link>
 <guid isPermaLink="false">0de51d8c17be1e9d80db6259f56a578b766639224d4674f60346d7503ff1ffd5</guid>
@@ -92,15 +114,15 @@
 <media:content url="https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png" medium="image"/>
 </item>
 <item>
-<title>NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live</title>
+<title>NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test</title>
 <link>https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live</link>
 <guid isPermaLink="false">0e6ef98953919b8ca5eac5ebfc03711b4ff10b108355ea4f168e9b96b9d96e8c</guid>
 <source>Space.com</source>
 <category>science</category>
 <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-<description>NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg" medium="image"/>
+<description>NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>Queensland Pitch Drop Experiment Reaches Its 100th Anniversary</title>
@@ -543,17 +565,6 @@
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&amp;h=1282&amp;fit=clip" medium="image"/>
 </item>
 <item>
-<title>Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars</title>
-<link>https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars</link>
-<guid isPermaLink="false">617acfb039327dbce34cdd941b7eb102a5f458f4d81fd7c48c36f83851b21a31</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 23 Dec 2026 22:42:08 +0000</pubDate>
-<description>Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&amp;h=1024&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&amp;h=1024&amp;fit=clip" medium="image"/>
-</item>
-<item>
 <title>'Avengers: Doomsday' mid-credits and post-credits scenes explained</title>
 <link>https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained</link>
 <guid isPermaLink="false">d8bd63bc3b4a60088a55efb1f6d54a3ed71da907637f680cb4fb8ca4a523dafe</guid>
@@ -576,17 +587,6 @@
 <media:content url="https://cdn.mos.cms.futurecdn.net/AWPKig4Bpr8HM9oNtaandQ-1920-80.jpg" medium="image"/>
 </item>
 <item>
-<title>5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet</title>
-<link>https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet</link>
-<guid isPermaLink="false">f43e9aba784a2dbedde7951cf05860e3089092f643ffd28e4cf536faf684e2f2</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
-<description>NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png" medium="image"/>
-</item>
-<item>
 <title>100 new gravitational wave signals rang across the universe whispering the secrets of black holes</title>
 <link>https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes</link>
 <guid isPermaLink="false">a54e138283af3ca70963621998e130c28feb38468a89a1ad211193adc7e7dd9b</guid>
@@ -596,6 +596,17 @@
 <description>Scientists have "heard" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png" medium="image"/>
+</item>
+<item>
+<title>5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet</title>
+<link>https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet</link>
+<guid isPermaLink="false">f43e9aba784a2dbedde7951cf05860e3089092f643ffd28e4cf536faf684e2f2</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+<description>NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png" medium="image"/>
 </item>
 <item>
 <title>Christmas in Low Earth Orbit</title>
@@ -926,17 +937,6 @@
 <description>The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine</description>
 <enclosure url="https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp" type="image/jpeg"/>
 <media:content url="https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp" medium="image"/>
-</item>
-<item>
-<title>Cancer Research Has Been Disrupted Under Trump</title>
-<link>https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html</link>
-<guid isPermaLink="false">6efde4d7c5b44547236e6d7bbe37a5d947af3c8c9fe8a828f947385ab640c0ca</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Sun, 20 Dec 2026 18:38:26 +0000</pubDate>
-<description>At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.</description>
-<enclosure url="https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg" medium="image"/>
 </item>
 <item>
 <title>Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes</title>
