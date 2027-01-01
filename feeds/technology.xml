@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+<guid isPermaLink="false">866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+<description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Exotic quantum vortexes can be modeled with soap bubbles</title>
+<link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles</link>
+<guid isPermaLink="false">833c886cffe13f7874f3f27a51f4b0277fabaafd7acd7d96c986a9c0d27dcb1a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 19:01:50 +0000</pubDate>
+<description>Math describing a soap solution flowing past an obstacle matches quantum behavior.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Bacterial debris can reset cells' internal clocks</title>
+<link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks</link>
+<guid isPermaLink="false">8c602ccee16405240e9e4e036febf7aa086493cf0f2550c733c41d68b1a7d280</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 17:01:02 +0000</pubDate>
+<description>Different cells respond differently, and we don't know what mediates the effect.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+<description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach</title>
+<link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident</link>
+<guid isPermaLink="false">3c2e048a89177d104bce958f3d706d92d405a5f4fe74084452327e28c05a23b9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:50:29 +0000</pubDate>
+<description>The breach was discovered on December 15.</description>
+<enclosure url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" medium="image"/>
+</item>
+<item>
 <title>Meet Blood, an agent-first programming language coders actually enjoy</title>
 <link>https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</link>
 <guid isPermaLink="false">417f191f41c624de2d6d49fd347ec50b75c91c9ad72dffeff40de1c3419e8e58</guid>
@@ -246,13 +301,24 @@
 <media:content url="https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ade4721b9066639d7684aaaad3e8c188" medium="image"/>
 </item>
 <item>
-<title>Columbia Promo Codes: 15% Off | January 2027</title>
-<link>https://www.wired.com/story/columbia-promo-code</link>
-<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
+<title>50% Off DoorDash Promo Code | January 2027</title>
+<link>https://www.wired.com/story/doordash-promo-code</link>
+<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
+<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
+<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
+</item>
+<item>
+<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
+<link>https://www.wired.com/story/home-depot-promo-code</link>
+<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
@@ -266,6 +332,39 @@
 <description>Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.</description>
 <enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
+</item>
+<item>
+<title>TurboTax Full Service Coupons This January 2027</title>
+<link>https://www.wired.com/story/turbotax-coupon</link>
+<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Disney Plus Discount Codes: 52% Off January 2027</title>
+<link>https://www.wired.com/story/disney-plus-discounts</link>
+<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
+<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
+</item>
+<item>
+<title>Columbia Promo Codes: 15% Off | January 2027</title>
+<link>https://www.wired.com/story/columbia-promo-code</link>
+<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
 <item>
 <title>Google Workspace Promo Codes: 14% Off for January 2027</title>
@@ -323,50 +422,6 @@
 <media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
 </item>
 <item>
-<title>50% Off DoorDash Promo Code | January 2027</title>
-<link>https://www.wired.com/story/doordash-promo-code</link>
-<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
-<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
-</item>
-<item>
-<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
-<link>https://www.wired.com/story/home-depot-promo-code</link>
-<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
-</item>
-<item>
-<title>TurboTax Full Service Coupons This January 2027</title>
-<link>https://www.wired.com/story/turbotax-coupon</link>
-<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
-</item>
-<item>
-<title>Disney Plus Discount Codes: 52% Off January 2027</title>
-<link>https://www.wired.com/story/disney-plus-discounts</link>
-<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
-<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
-</item>
-<item>
 <title>30% Off Canon Promo Codes | January 2026</title>
 <link>https://www.wired.com/story/canon-promo-code</link>
 <guid isPermaLink="false">b7b297c4c57110a535ebb7e21ce3aa1ad5547e25ec9499eef52e4ec8f670dea2</guid>
@@ -378,26 +433,15 @@
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
 <item>
-<title>Squarespace Promo Codes: 20% Off in January 2027</title>
-<link>https://www.wired.com/story/squarespace-promo-code</link>
-<guid isPermaLink="false">55256078d050194f83531e6f3a6edf20b6885f87f579f1157a1880e62ae4a802</guid>
+<title>Dyson Promo Codes: 25% Off in January 2027</title>
+<link>https://www.wired.com/story/dyson-cordless-vacuum-promo-code</link>
+<guid isPermaLink="false">541a8b807b45fd0657ab58134dbe7c01c675234ea730a5025381c524458fd6bd</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
-</item>
-<item>
-<title>Whoop Promo Codes: 20% Off This January 2027</title>
-<link>https://www.wired.com/story/whoop-promo-code</link>
-<guid isPermaLink="false">7c04637af369d539c1abe707bdc74904b614218285b3ed90dd35c575f2c93897</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
-<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
+<description>Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.</description>
+<enclosure url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png" medium="image"/>
 </item>
 <item>
 <title>eBay Coupons: 20% Off in January 2027</title>
@@ -422,15 +466,26 @@
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
 <item>
-<title>Dyson Promo Codes: 25% Off in January 2027</title>
-<link>https://www.wired.com/story/dyson-cordless-vacuum-promo-code</link>
-<guid isPermaLink="false">541a8b807b45fd0657ab58134dbe7c01c675234ea730a5025381c524458fd6bd</guid>
+<title>Squarespace Promo Codes: 20% Off in January 2027</title>
+<link>https://www.wired.com/story/squarespace-promo-code</link>
+<guid isPermaLink="false">55256078d050194f83531e6f3a6edf20b6885f87f579f1157a1880e62ae4a802</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.</description>
-<enclosure url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png" medium="image"/>
+<description>Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
+</item>
+<item>
+<title>Whoop Promo Codes: 20% Off This January 2027</title>
+<link>https://www.wired.com/story/whoop-promo-code</link>
+<guid isPermaLink="false">7c04637af369d539c1abe707bdc74904b614218285b3ed90dd35c575f2c93897</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
+<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
 <item>
 <title>Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027</title>
@@ -895,17 +950,6 @@
 <media:content url="https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg" medium="image"/>
 </item>
 <item>
-<title>The EPA won’t pull the plug on its online archive just yet</title>
-<link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
-<guid isPermaLink="false">e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
-<description>After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>How to use your Android phone one-handed: 6 settings that make it easier</title>
 <link>https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility</link>
 <guid isPermaLink="false">135748ad495a5876d2213ffc8681548b457378ccc91273f9cfedd7dd7b5fda1d</guid>
@@ -1005,17 +1049,6 @@
 <media:content url="https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump signs ban on prediction market gambling involving war and death</title>
-<link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
-<guid isPermaLink="false">222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
-<description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?</title>
 <link>https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison</link>
 <guid isPermaLink="false">44ed1722ab4cad3f2a800940c34513717b498cf8a30af448ab458a261dd4c1a4</guid>
@@ -1080,17 +1113,6 @@
 <description>Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon</description>
 <enclosure url="https://image.theregister.com/?imageId=234630&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=234630&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</title>
-<link>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement</link>
-<guid isPermaLink="false">ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 15:23:46 +0000</pubDate>
-<description>Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>From GTA to gamer brain to retro C64s: our most popular gaming articles of the year</title>
@@ -1267,17 +1289,6 @@
 <description>Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump's paid access to Truth Social posts could be unconstitutional, judge says</title>
-<link>https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution</link>
-<guid isPermaLink="false">ee469e95dbb9737b80b7f386506004540c424a272783bff4e93de196e503110d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 10:49:52 +0000</pubDate>
-<description>Trump may not be able to sell early access to his Truth Social posts for much longer.</description>
-<enclosure url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" medium="image"/>
 </item>
 <item>
 <title>Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee</title>
@@ -1489,17 +1500,6 @@
 <media:content url="https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg" medium="image"/>
 </item>
 <item>
-<title>Getting Government Contracts Is the New Government Efficiency</title>
-<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
-<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
-</item>
-<item>
 <title>Get Ready for AI in Your Brain</title>
 <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
 <guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
@@ -1509,6 +1509,17 @@
 <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>Getting Government Contracts Is the New Government Efficiency</title>
+<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
+<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
+<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
 </item>
 <item>
 <title>AT&amp;T Review: Reliable Service, No Frills</title>
@@ -1674,28 +1685,6 @@
 <description>'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg</description>
 <enclosure url="https://image.theregister.com/?imageId=5318372&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318372&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Pigeons in mo-cap gear show how attention spreads predator alerts</title>
-<link>https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts</link>
-<guid isPermaLink="false">2e125ccb62e6ad8665c9ba122500ed69dbb464fc5901423aae7379af0732a169</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 14:00:34 +0000</pubDate>
-<description>Awareness of predators seems to spread like a contagion through gaze networks.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>2026 was the year that AI changed security forever</title>
-<link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever</link>
-<guid isPermaLink="false">ef8ec742d78d6dd3ff2b0021af89d06b0b1219cf70540c6333fef3ea08150b84</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-<description>The good, the bad, and the hype of AI's role in today's security regimens.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You</title>
