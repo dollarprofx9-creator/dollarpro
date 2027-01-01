@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Are Googlebooks powerful enough to replace your daily laptop?</title>
+<link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop</link>
+<guid isPermaLink="false">d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:00:00 +0000</pubDate>
+<description>Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?</description>
+<enclosure url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" medium="image"/>
+</item>
+<item>
+<title>No needle needed! Play your records with an iPhone camera and GPT instead</title>
+<link>https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770</link>
+<guid isPermaLink="false">2a0a85a8530537c8636fe65c3f4fd2cf2b260fdf04c36f3283bbc48692e35c80</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:42:50 +0000</pubDate>
+<description>Does vinyl still sound better when the music comes from pixels?</description>
+<enclosure url="https://image.theregister.com/?imageId=5318783&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318783&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>What made California storms bad enough to postpone the Rose Parade</title>
+<link>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</link>
+<guid isPermaLink="false">b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:24:54 +0000</pubDate>
+<description>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
 <title>New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators</title>
 <link>https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect</link>
 <guid isPermaLink="false">2d706569d87dbb1e2bf7a56f575c94fc3a79a9c816f52fc0ce41f3c68ce1fbd3</guid>
@@ -774,17 +807,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg" medium="image"/>
 </item>
 <item>
-<title>The year AI hacked it all</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-<guid isPermaLink="false">0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-<description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>MariaDB welcomes AI-assisted contributions, but wants humans accountable</title>
 <link>https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036</link>
 <guid isPermaLink="false">541773837b2d64b6493e4beda99479c8adc9b2b96d87f5b2b76d2820b6ab810c</guid>
@@ -807,17 +829,6 @@
 <media:content url="https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5414794569f3b2b08c47641bb3ef8f6c" medium="image"/>
 </item>
 <item>
-<title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
-<link>https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy</link>
-<guid isPermaLink="false">82a9876b36cf5e093873d2dc7a1a58b8197ec209afb6da2f59248df362637e29</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:30:00 +0000</pubDate>
-<description>Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.</description>
-<enclosure url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" medium="image"/>
-</item>
-<item>
 <title>Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot</title>
 <link>https://www.wired.com/story/best-pet-hair-vacuums</link>
 <guid isPermaLink="false">2d6a90e017770100f0b4c991e8309c8e6eeb38d878cf69b3c8358db6792b76c9</guid>
@@ -829,15 +840,15 @@
 <media:content url="https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg" medium="image"/>
 </item>
 <item>
-<title>AI Agents Are Destroying Online Privacy in Entirely New Ways</title>
-<link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy</link>
-<guid isPermaLink="false">53c01cd0dc2baef2497f1816cc6ab3a352e8fbd24b17f7d27246ab7fadd137be</guid>
+<title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
+<link>https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy</link>
+<guid isPermaLink="false">82a9876b36cf5e093873d2dc7a1a58b8197ec209afb6da2f59248df362637e29</guid>
 <source>Wired</source>
 <category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-<description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
-<enclosure url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" medium="image"/>
+<pubDate>Wed, 30 Dec 2026 11:30:00 +0000</pubDate>
+<description>Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.</description>
+<enclosure url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" medium="image"/>
 </item>
 <item>
 <title>Focal Diva Mezza Utopia Review: A Class of One</title>
@@ -849,6 +860,17 @@
 <description>The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.</description>
 <enclosure url="https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg" medium="image"/>
+</item>
+<item>
+<title>AI Agents Are Destroying Online Privacy in Entirely New Ways</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy</link>
+<guid isPermaLink="false">53c01cd0dc2baef2497f1816cc6ab3a352e8fbd24b17f7d27246ab7fadd137be</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+<description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
+<enclosure url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" medium="image"/>
 </item>
 <item>
 <title>The Year That MAHA Crashed and Burned</title>
@@ -937,17 +959,6 @@
 <description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
 <enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
-</item>
-<item>
-<title>The reason why some USB ports are white</title>
-<link>https://www.engadget.com/2354142/reason-why-usb-ports-white</link>
-<guid isPermaLink="false">0932f90e2a5fabe737825162aeca5a9865ac683d7955e6831e7ba40bf5061b56</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
 </item>
 <item>
 <title>Google cries thief as attacker steals code from two AI models</title>
@@ -1126,17 +1137,6 @@
 <media:content url="https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg" medium="image"/>
 </item>
 <item>
-<title>Getting Government Contracts Is the New Government Efficiency</title>
-<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
-<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
-</item>
-<item>
 <title>Get Ready for AI in Your Brain</title>
 <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
 <guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
@@ -1146,6 +1146,17 @@
 <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>Getting Government Contracts Is the New Government Efficiency</title>
+<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
+<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
+<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
 </item>
 <item>
 <title>AT&amp;T Review: Reliable Service, No Frills</title>
@@ -1960,17 +1971,6 @@
 <description>Catch a falling Starship, and then launch it again</description>
 <enclosure url="https://image.theregister.com/?imageId=5318276&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318276&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Former Acorn bigwig on taking the BBC Micro to market</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224</link>
-<guid isPermaLink="false">a2e2cc2a9d7c326ac38ecef38e25ebc5b8421abf35b828286f5c0463f120eeee</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 13:03:00 +0000</pubDate>
-<description>It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...</description>
-<enclosure url="https://image.theregister.com/?imageId=183275&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=183275&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
