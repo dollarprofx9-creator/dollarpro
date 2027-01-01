@@ -4,6 +4,237 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Meet Blood, an agent-first programming language coders actually enjoy</title>
+<link>https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</link>
+<guid isPermaLink="false">417f191f41c624de2d6d49fd347ec50b75c91c9ad72dffeff40de1c3419e8e58</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:30:00 +0000</pubDate>
+<description>Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.</description>
+<enclosure url="https://image.theregister.com/?imageId=5318780&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318780&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Meet the NSA's top secret hidden figures: the Queens of Code</title>
+<link>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code</link>
+<guid isPermaLink="false">38cf3dadcbeb78202845a486d8fc5ac71c00c05b1873716e87a95784724bc241</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:21:15 +0000</pubDate>
+<description>Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
+<link>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</link>
+<guid isPermaLink="false">2603d688092f125e24d39547b593395501010c464e5b63cea37cdaf01c027749</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 15:00:23 +0000</pubDate>
+<description>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more? Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e7f38f662ee22b9d39ccff826504fe6" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e7f38f662ee22b9d39ccff826504fe6" medium="image"/>
+</item>
+<item>
+<title>Inside the lobbying war over the US AI laws</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists</link>
+<guid isPermaLink="false">acf4378e6ca041ae43ecb075c05f1d3ee0125d303c4c96f008037db64972a378</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 15:00:22 +0000</pubDate>
+<description>Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business &amp; my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025. They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0da15a0f20ea381ff0582780841700a3" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0da15a0f20ea381ff0582780841700a3" medium="image"/>
+</item>
+<item>
+<title>China proposes law to curb runaway AI models, raising hope of US safety pact</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
+<guid isPermaLink="false">75c77e50ae18f584946ff9bc5bfab33902bbfeabcf4c1005d5654b178e718992</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:11:33 +0000</pubDate>
+<description>Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba162acf27e977ad6705dcc44d81c76d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba162acf27e977ad6705dcc44d81c76d" medium="image"/>
+</item>
+<item>
+<title>Disney rings in the new year with full trailer for Ahsoka S2</title>
+<link>https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2</link>
+<guid isPermaLink="false">2ba741122e35697ab5cd53f9aa0662ca1402a1bf684f784d0e43a43266cc130d</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:11:07 +0000</pubDate>
+<description>"I had a vision. I saw gods, wars, and the dark side."</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" medium="image"/>
+</item>
+<item>
+<title>Black Box: The Chatbots | The Line | Episode 5</title>
+<link>https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5</link>
+<guid isPermaLink="false">cf1b098d41075c2dbee8d8c70d0748438ed83ff5ca096dfc91f11a6e786da8ba</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:22 +0000</pubDate>
+<description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" medium="image"/>
+</item>
+<item>
+<title>Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs</title>
+<link>https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers</link>
+<guid isPermaLink="false">c600ca6bb2c3fa974db44e0dc890e2aad6330eea07cc9db551c8f659ae94f39d</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:20 +0000</pubDate>
+<description>Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c59be65033a4f64503799603d110290" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c59be65033a4f64503799603d110290" medium="image"/>
+</item>
+<item>
+<title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</title>
+<link>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</link>
+<guid isPermaLink="false">218057cd2064188df29e76c47cc499e458d1270d17cdf971db332b1609237b64</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+<description>The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Meet the new tech laws of 2027</title>
+<link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+<guid isPermaLink="false">739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>What to expect at CES 2027</title>
+<link>https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</link>
+<guid isPermaLink="false">bd284e6c4ff1b3346e99e8c36c5c6b28f99132257709dfee38741bac8191af5c</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Strange prehistoric squid was the chunkiest of its kind</title>
+<link>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind</link>
+<guid isPermaLink="false">2e2676f3fd0cbfacc4469e012187add8816d157764b232c090554a0f1ab50374</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>A "relict branch" of the squid family tree bulked up in a new environment.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+<link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing</link>
+<guid isPermaLink="false">2e1d2af3602328b6442017c45a51d529ba8caeb52a8905279452c0879447d1b3</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+<description>Physical AI trends to watch are remaking work, war, and robotics supply chains.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Hyte Y50 Review: A PC Case With Endless Aura</title>
+<link>https://www.wired.com/review/hyte-y50</link>
+<guid isPermaLink="false">b77684b57857e81d7f0e42edcd66e17f4914a2ce778a19b309fbc118698eac93</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<description>Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.</description>
+<enclosure url="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" medium="image"/>
+</item>
+<item>
+<title>Best Humidifier for Home, Travel &amp; More (2026)</title>
+<link>https://www.wired.com/story/best-humidifiers</link>
+<guid isPermaLink="false">63984da381ace4ede4465de485488e807bc39cf5c0682544d1cff02c8a42e32d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 11:34:00 +0000</pubDate>
+<description>From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.</description>
+<enclosure url="https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg" medium="image"/>
+</item>
+<item>
+<title>Best Portable Blenders of 2027: Ninja, Nutribullet</title>
+<link>https://www.wired.com/story/best-portable-blenders-2027</link>
+<guid isPermaLink="false">ed97c4fcf31851f729b74851c10ed567fbb0dcf2e312a0a134a979e5c0e2b7c6</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 11:09:00 +0000</pubDate>
+<description>We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.</description>
+<enclosure url="https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg" medium="image"/>
+</item>
+<item>
+<title>Secondhand electronics marketplaces boomed in 2026 as device prices soared</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics</link>
+<guid isPermaLink="false">2f5662b0c3b1515ded1bd4babb81e326bcfe776b5f68feaed6ae4f15ffca3f9e</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 11:00:17 +0000</pubDate>
+<description>Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b69560f50b1beaf315d87f1284807e7c" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b69560f50b1beaf315d87f1284807e7c" medium="image"/>
+</item>
+<item>
+<title>The 17 Best EVs Coming in 2027</title>
+<link>https://www.wired.com/story/best-evs-coming-in-2027</link>
+<guid isPermaLink="false">b2a6e4a7eacfe7db7e3b6027d74dc5933629f79352c8bdd69e943ae1b6516d9c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 10:30:00 +0000</pubDate>
+<description>With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.</description>
+<enclosure url="https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg" medium="image"/>
+</item>
+<item>
+<title>How to Start (and Keep) a Healthy Habit (2027)</title>
+<link>https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit</link>
+<guid isPermaLink="false">7b091dbaf06110347804d87012cb40dd655e457531b33771ddb79ab53f5d0063</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
+<description>Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.</description>
+<enclosure url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" medium="image"/>
+</item>
+<item>
+<title>The rise of the alt AI accelerators</title>
+<link>https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280</link>
+<guid isPermaLink="false">79fc99a7d0f1efddd723ca2b8a9aeb43004e4c90fa4fc39c701cee47a71401d7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 09:14:00 +0000</pubDate>
+<description>Nothing like a GPU shortage to focus minds and open pockets</description>
+<enclosure url="https://image.theregister.com/?imageId=5313334&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5313334&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>The iPhone is turning 20: share your memories</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories</link>
+<guid isPermaLink="false">b3b26a58a7c0e1dcc2e3fe33702d57a9dd4694608c6c94dc31f9bd52432e20c4</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 09:00:16 +0000</pubDate>
+<description>To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this. To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f113c3b817487389b1ec9a50acfbce20" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f113c3b817487389b1ec9a50acfbce20" medium="image"/>
+</item>
+<item>
 <title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
 <link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
 <guid isPermaLink="false">d7cba276b8b54524360a9e9fee1c4aeeaab9f58934965411e51eb0ec116eecbf</guid>
@@ -15,24 +246,13 @@
 <media:content url="https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ade4721b9066639d7684aaaad3e8c188" medium="image"/>
 </item>
 <item>
-<title>50% Off DoorDash Promo Code | January 2027</title>
-<link>https://www.wired.com/story/doordash-promo-code</link>
-<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
+<title>Columbia Promo Codes: 15% Off | January 2027</title>
+<link>https://www.wired.com/story/columbia-promo-code</link>
+<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
-<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
-</item>
-<item>
-<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
-<link>https://www.wired.com/story/home-depot-promo-code</link>
-<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
+<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
@@ -46,39 +266,6 @@
 <description>Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.</description>
 <enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
-</item>
-<item>
-<title>TurboTax Full Service Coupons This January 2027</title>
-<link>https://www.wired.com/story/turbotax-coupon</link>
-<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
-</item>
-<item>
-<title>Disney Plus Discount Codes: 52% Off January 2027</title>
-<link>https://www.wired.com/story/disney-plus-discounts</link>
-<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
-<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
-</item>
-<item>
-<title>Columbia Promo Codes: 15% Off | January 2027</title>
-<link>https://www.wired.com/story/columbia-promo-code</link>
-<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
 <item>
 <title>Google Workspace Promo Codes: 14% Off for January 2027</title>
@@ -136,6 +323,50 @@
 <media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
 </item>
 <item>
+<title>50% Off DoorDash Promo Code | January 2027</title>
+<link>https://www.wired.com/story/doordash-promo-code</link>
+<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
+<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
+</item>
+<item>
+<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
+<link>https://www.wired.com/story/home-depot-promo-code</link>
+<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
+</item>
+<item>
+<title>TurboTax Full Service Coupons This January 2027</title>
+<link>https://www.wired.com/story/turbotax-coupon</link>
+<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Disney Plus Discount Codes: 52% Off January 2027</title>
+<link>https://www.wired.com/story/disney-plus-discounts</link>
+<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
+<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
+</item>
+<item>
 <title>30% Off Canon Promo Codes | January 2026</title>
 <link>https://www.wired.com/story/canon-promo-code</link>
 <guid isPermaLink="false">b7b297c4c57110a535ebb7e21ce3aa1ad5547e25ec9499eef52e4ec8f670dea2</guid>
@@ -143,28 +374,6 @@
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
 <description>Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.</description>
-<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
-</item>
-<item>
-<title>eBay Coupons: 20% Off in January 2027</title>
-<link>https://www.wired.com/story/ebay-coupon-code</link>
-<guid isPermaLink="false">c6105ba8f6b8195afed164bff94ab8a590c290c90e6d6ba934659bbc868037a0</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.</description>
-<enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
-</item>
-<item>
-<title>20% Off Samsung Promo Code | January 2027</title>
-<link>https://www.wired.com/story/samsung-promo-codes</link>
-<guid isPermaLink="false">d260f7124d468b6803823d5cfd2974cd36759adfef944bc32e67b55288f97265</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.</description>
 <enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
@@ -187,6 +396,28 @@
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
 <description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
+<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
+</item>
+<item>
+<title>eBay Coupons: 20% Off in January 2027</title>
+<link>https://www.wired.com/story/ebay-coupon-code</link>
+<guid isPermaLink="false">c6105ba8f6b8195afed164bff94ab8a590c290c90e6d6ba934659bbc868037a0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.</description>
+<enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
+</item>
+<item>
+<title>20% Off Samsung Promo Code | January 2027</title>
+<link>https://www.wired.com/story/samsung-promo-codes</link>
+<guid isPermaLink="false">d260f7124d468b6803823d5cfd2974cd36759adfef944bc32e67b55288f97265</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.</description>
 <enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
@@ -266,6 +497,17 @@
 <description>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>End of the payphone? BT to scrap charges at all 10,000 UK phone boxes</title>
+<link>https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes</link>
+<guid isPermaLink="false">4943a2829c97a6f50da48d729c1fbe3c8cdc5590982de0f80dd09bec70b2f981</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 18:09:38 +0000</pubDate>
+<description>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4a28ef3ca72b5ed4a623d1384c0f2a03" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4a28ef3ca72b5ed4a623d1384c0f2a03" medium="image"/>
 </item>
 <item>
 <title>New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators</title>
@@ -499,17 +741,6 @@
 <media:content url="https://image.theregister.com/?imageId=5313873&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Razer Basilisk V4 Pro Review: Excellent for Work and Play</title>
-<link>https://www.wired.com/review/razer-basilisk-v4-pro</link>
-<guid isPermaLink="false">2f2c6ce4a47aa89172aa60614698d7926d3c369c70e98e2df8da38023c21cbdc</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
-<description>Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.</description>
-<enclosure url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" medium="image"/>
-</item>
-<item>
 <title>Best Air Purifier of 2027: Tested Picks for Every Room</title>
 <link>https://www.wired.com/story/best-air-purifiers</link>
 <guid isPermaLink="false">8553fff8ce27430268143d17f23c6a0fe61572c5193af6ab7bac673402ad0553</guid>
@@ -519,6 +750,17 @@
 <description>Protect your home against allergens and more with the best air purifiers, tested firsthand.</description>
 <enclosure url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" medium="image"/>
+</item>
+<item>
+<title>Razer Basilisk V4 Pro Review: Excellent for Work and Play</title>
+<link>https://www.wired.com/review/razer-basilisk-v4-pro</link>
+<guid isPermaLink="false">2f2c6ce4a47aa89172aa60614698d7926d3c369c70e98e2df8da38023c21cbdc</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
+<description>Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.</description>
+<enclosure url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" medium="image"/>
 </item>
 <item>
 <title>Sennheiser Momentum True Wireless 5 Review: Fit and Finish</title>
@@ -640,28 +882,6 @@
 <description>The The Death Bets Act has been signed into law.</description>
 <enclosure url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday</title>
-<link>https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman</link>
-<guid isPermaLink="false">3aeb8d645429a6d917932fdeb3cb2d53fe4debeb98dff9886559fee50e062b7b</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 05:00:44 +0000</pubDate>
-<description>Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched. And he did so the best way he knew how: witty liberal commentary in erudite east coast periodicals and meta-textual podcasts. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36bf1f32415262b2f3cd929b6e6e65c5" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36bf1f32415262b2f3cd929b6e6e65c5" medium="image"/>
-</item>
-<item>
-<title>Monkey see, monkey tee: how internet memes become merch ‘within minutes’</title>
-<link>https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal</link>
-<guid isPermaLink="false">7da6b0ecd14f748f740ec95797caff16844dcb39045fb50d1cbde813a8225a19</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 02:25:54 +0000</pubDate>
-<description>Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story surfaced in most group chats, someone was likely already selling a T-shirt of it. The meme-to-merch pipeline has shortened to “minutes”. Thanks to a combination of print-on-demand services, which allow people to sell designs to consumers before any physical products are made, and generative AI, monetising viral momentum has never been easier, or faster. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" medium="image"/>
 </item>
 <item>
 <title>The TVs from CES 2027 that have been announced so far</title>
@@ -917,28 +1137,6 @@
 <media:content url="https://image.theregister.com/?imageId=1589584&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Google’s Gemini AI code breach is being investigated by the FBI</title>
-<link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-<guid isPermaLink="false">8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
-<description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>SwitchBot’s new AI Art Frame made me rethink color E Ink</title>
-<link>https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on</link>
-<guid isPermaLink="false">ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
-<description>Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Will Face ID ever be available on Mac? (And why it isn't already)</title>
 <link>https://www.engadget.com/2355997/will-face-id-ever-be-on-mac</link>
 <guid isPermaLink="false">3aade5d7a2779bb8a54f9c69072a264e6273937dea5080d09d983dae6b5fbf98</guid>
@@ -983,17 +1181,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp" medium="image"/>
 </item>
 <item>
-<title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-<guid isPermaLink="false">d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-<description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Grado GW200 review: Open-back sound that sizzles, with the usual caveats</title>
 <link>https://www.engadget.com/2359214/grado-gw200-review</link>
 <guid isPermaLink="false">0a2624ab2894024f9218547d95c0452d1944407db74ba2b949dd3c47b7de6640</guid>
@@ -1003,17 +1190,6 @@
 <description>The GW200's open-back design delivers a rare "in the room" feel without wires, as long as you don't mind everyone else hearing it too.</description>
 <enclosure url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" medium="image"/>
-</item>
-<item>
-<title>Gigs, AI and the hellish job hunt in today’s San Francisco</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco</link>
-<guid isPermaLink="false">d0c8f193b4b42c449427a9b99d4ff8f17546755d69425eb0ece0a0bb94f0d987</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 12:00:20 +0000</pubDate>
-<description>The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in 2026. When I left the city and my full-time reporting job for a master’s program in Paris in 2024, I didn’t realize I’d picked one of the most consequential stretches in history to step out of the US job market, and San Francisco. I came back to billboards I can’t decipher , apartment hunters vibe coding AI tools to quickly snag the increasingly limited one-bedrooms, and a median rent 25% higher than last year’s . Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=096e5abf5bbe1e245600cae2450d5bd7" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=096e5abf5bbe1e245600cae2450d5bd7" medium="image"/>
 </item>
 <item>
 <title>Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</title>
@@ -1036,17 +1212,6 @@
 <description>Open source database community takes cues from PostgreSQL as it courts developers</description>
 <enclosure url="https://image.theregister.com/?imageId=5317053&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317053&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman</link>
-<guid isPermaLink="false">5c312da4843bc0b61a35a4e9f225fa57b97c4440659d7964aeba6f17e7017ab3</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:46:55 +0000</pubDate>
-<description>Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executive of Microsoft AI and the co-founder of Deepmind, who has worked in AI for 17 years, said he was feeling “deeply shaken by what we’re seeing” as AI capabilities advanced more rapidly than humans’ ability to contain them. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5414794569f3b2b08c47641bb3ef8f6c" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5414794569f3b2b08c47641bb3ef8f6c" medium="image"/>
 </item>
 <item>
 <title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
@@ -1157,17 +1322,6 @@
 <description>Take a number and put your name on the list – yes, it'll be a long wait</description>
 <enclosure url="https://image.theregister.com/?imageId=5313444&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5313444&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>AI agents could be tasked with running disinformation drives, experts warn</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation</link>
-<guid isPermaLink="false">3a2dc8feb79ff566cb9401b641cb497588d46258387139224ee5fba08f2a5135</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 08:00:16 +0000</pubDate>
-<description>Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine . Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=532d0dc52ed16c4bb687719758a65188" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=532d0dc52ed16c4bb687719758a65188" medium="image"/>
 </item>
 <item>
 <title>Google cries thief as attacker steals code from two AI models</title>
@@ -1335,17 +1489,6 @@
 <media:content url="https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg" medium="image"/>
 </item>
 <item>
-<title>Get Ready for AI in Your Brain</title>
-<link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
-<guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
-</item>
-<item>
 <title>Getting Government Contracts Is the New Government Efficiency</title>
 <link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
 <guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
@@ -1357,6 +1500,17 @@
 <media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
 </item>
 <item>
+<title>Get Ready for AI in Your Brain</title>
+<link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
+<guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
+</item>
+<item>
 <title>AT&amp;T Review: Reliable Service, No Frills</title>
 <link>https://www.wired.com/review/att-wireless</link>
 <guid isPermaLink="false">3536e1d94b0fd68ec056af09c7994762ad79585b5398b93215d8747c0813e115</guid>
@@ -1366,17 +1520,6 @@
 <description>AT&amp;T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.</description>
 <enclosure url="https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg" medium="image"/>
-</item>
-<item>
-<title>UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed</title>
-<link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
-<guid isPermaLink="false">8ae73541b1f508c801419d8f5e0fe44cfc8d323967b0969d150c37a407778141</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 10:09:46 +0000</pubDate>
-<description>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c968be5269221d266fb5981eecc0d17" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c968be5269221d266fb5981eecc0d17" medium="image"/>
 </item>
 <item>
 <title>The Worst Hacks of 2026</title>
@@ -1399,17 +1542,6 @@
 <description>Supply chains and vendors need plentiful standards and flexible access to several technologies</description>
 <enclosure url="https://image.theregister.com/?imageId=5312493&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5312493&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Millions of UK televisions may stop working in 2038 owing to Y2K-style bug</title>
-<link>https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug</link>
-<guid isPermaLink="false">cbb7695def924f4c57c6d333bb7146fcbcc0945ba4114a97a8a63a740682ef93</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 05:00:40 +0000</pubDate>
-<description>Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" medium="image"/>
 </item>
 <item>
 <title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
@@ -1566,17 +1698,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>TV Technica: Our picks for best 2026 shows</title>
-<link>https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows</link>
-<guid isPermaLink="false">7baa2738d71be3d4d1378dbc782aed93af8e048d4fea65a28acb8bc82eeac66c</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 12:00:05 +0000</pubDate>
-<description>Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You</title>
 <link>https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you</link>
 <guid isPermaLink="false">0df7a628648d5229ed067ee49e1d2118544e16ceaf7ebda6a602bc4256cf5a83</guid>
@@ -1588,17 +1709,6 @@
 <media:content url="https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg" medium="image"/>
 </item>
 <item>
-<title>The 6 Best Laptops for Battery Life</title>
-<link>https://www.wired.com/story/best-laptops-for-battery-life</link>
-<guid isPermaLink="false">86d332c27d5b0adbd6037d61a10bcf884bfebbd572279569458b6a904aa5e4fd</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<description>Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options</description>
-<enclosure url="https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg" medium="image"/>
-</item>
-<item>
 <title>Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud</title>
 <link>https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361</link>
 <guid isPermaLink="false">4ed1dfbf386c4b3035089e3df8d7fd1daee44dacf07a7a1db0286350848aba86</guid>
@@ -1608,50 +1718,6 @@
 <description>Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early</description>
 <enclosure url="https://image.theregister.com/?imageId=5274151&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5274151&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers</title>
-<link>https://www.wired.com/review/review-klipsch-the-sevens-ii</link>
-<guid isPermaLink="false">7d4054ddc7e8d4a3d9b377e6cdc49e78db3d4bc4e0bb0bc767815b26f6cb2ffa</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
-<description>Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.</description>
-<enclosure url="https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg" medium="image"/>
-</item>
-<item>
-<title>Math Drama Is Officially the Sexiest Drama</title>
-<link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy</link>
-<guid isPermaLink="false">e63b87731d855f7bb52e95d978a67e18771e2a107b50f5b56f8228ee8b353415</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-<description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
-<enclosure url="https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg" medium="image"/>
-</item>
-<item>
-<title>Carbon Removal’s New Hero? Big Oil</title>
-<link>https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil</link>
-<guid isPermaLink="false">3cbb279a7044e6a2a1bd38a5267fa03becb2de0e4725a60ae68ee859c093ec2a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-<description>Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.</description>
-<enclosure url="https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg" medium="image"/>
-</item>
-<item>
-<title>Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station</title>
-<link>https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station</link>
-<guid isPermaLink="false">23ce5979c165f196887ec9e97aa5b72e656210d21b802e7b6754ceae793a9dc1</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 10:30:00 +0000</pubDate>
-<description>“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”</description>
-<enclosure url="https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg" medium="image"/>
 </item>
 <item>
 <title>What evil lurks in the hearts of LLMs? AI forensics is on the case</title>
@@ -1698,17 +1764,6 @@
 <media:content url="https://image.theregister.com/?imageId=5313346&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor</title>
-<link>https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5</link>
-<guid isPermaLink="false">dbd6ca4bb5eb6aaac4de1c7ea9de47db585cea2434d46dc4873c002ae846d3d0</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 07:00:45 +0000</pubDate>
-<description>We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" medium="image"/>
-</item>
-<item>
 <title>Massive missions and family play-alongs: 15 great games to binge on into next year</title>
 <link>https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions</link>
 <guid isPermaLink="false">7238c56bf860b8ca46d9adf0f0d4ad567da538c38f7bff98d99801dd4e47d303</guid>
@@ -1740,17 +1795,6 @@
 <description>Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind</description>
 <enclosure url="https://image.theregister.com/?imageId=5308699&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5308699&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</title>
-<link>https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to</link>
-<guid isPermaLink="false">8c8fed670f1fcf0d33ab8989a000cb9ba6a8404576c820860ab3bd44aa4367b5</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 25 Dec 2026 11:00:28 +0000</pubDate>
-<description>This holiday season, give the gift of repairability.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026</title>
@@ -1797,17 +1841,6 @@
 <media:content url="https://image.theregister.com/?imageId=254465&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Celebrate nature's wild and wacky creatures with Animal Oddballs</title>
-<link>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs</link>
-<guid isPermaLink="false">c88849d0e935bfcc5390364dbe618d6338b402ca60590ca805f2279e014ce0a5</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 18:44:38 +0000</pubDate>
-<description>Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>South Korean memory giant SK Hynix earmarks $10B for AI expansion</title>
 <link>https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424</link>
 <guid isPermaLink="false">d366fb18c7ed81888a2868cfb70aa9b856052f7c0a3224f60da4153523041473</guid>
@@ -1839,17 +1872,6 @@
 <description>Teenage trundlebot likes a nap or two, but still sending home the science</description>
 <enclosure url="https://image.theregister.com/?imageId=5318414&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318414&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</title>
-<link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets</link>
-<guid isPermaLink="false">dd38114b6061c27e4721dcdfc1fdd9f3df9874b6e7d289b0f27de5f72c8f24b6</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 15:00:23 +0000</pubDate>
-<description>Watching Earth from spacecraft to understand what living planets look like.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" medium="image"/>
 </item>
 <item>
 <title>BSOD calls timeout on basketball machine</title>
@@ -1951,17 +1973,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318338&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Nvidia appoints interim crisis team for the next time something goes Huang</title>
-<link>https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</link>
-<guid isPermaLink="false">d8527a4343fa6bafe89bd3c3c725da684dba78d8a863fc5b61244631039dbf39</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 18:29:19 +0000</pubDate>
-<description>If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running</description>
-<enclosure url="https://image.theregister.com/?imageId=5311670&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5311670&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>Whoop wants its AI agent to talk to your doctor – here’s how</title>
 <link>https://www.zdnet.com/health/whoop-ai-agent-doctor</link>
 <guid isPermaLink="false">fe8d7d5f7f3fbc7b3449c1a93942724d4ac82d586c959d22d0f70ae23e678d67</guid>
@@ -1971,17 +1982,6 @@
 <description>Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" medium="image"/>
-</item>
-<item>
-<title>Train schedule board derails to demand an update</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288</link>
-<guid isPermaLink="false">ef7b3ef5ac84d5e04fff59ead37e143d93867dd6a663a2abc4f777a355387129</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 17:20:09 +0000</pubDate>
-<description>Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?</description>
-<enclosure url="https://image.theregister.com/?imageId=5318291&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318291&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
