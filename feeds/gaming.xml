@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>10 Perfect 'Peanuts' Comics to Help You Ring in the New Year</title>
+<link>https://www.polygon.com/best-peanuts-new-years-day-comics</link>
+<guid isPermaLink="false">216b01594289794243e11fa0a9282dc2f8498dde44fab56b5759292588bc15a6</guid>
+<source>Polygon</source>
+<category>gaming</category>
+<pubDate>Fri, 01 Jan 2027 05:00:22 +0000</pubDate>
+<description>Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.</description>
+<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg" type="image/jpeg"/>
+<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg" medium="image"/>
+</item>
+<item>
 <title>Eye of Sauron and The One Ring location in Fortnite Infinite Season 1</title>
 <link>https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event</link>
 <guid isPermaLink="false">53e0c07489b26b08682223680804ffb9989ba465a2ab1cc0e872dc04b61011bb</guid>
@@ -90,16 +101,5 @@
 <description>A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.</description>
 <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg" type="image/jpeg"/>
 <media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg" medium="image"/>
-</item>
-<item>
-<title>GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch</title>
-<link>https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine</link>
-<guid isPermaLink="false">9a7034635010ce1e599a7058367a907c3ba2a85401f61da52906fbf4517fcbdc</guid>
-<source>Polygon</source>
-<category>gaming</category>
-<pubDate>Thu, 31 Dec 2026 17:14:15 +0000</pubDate>
-<description>GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet</description>
-<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg" type="image/jpeg"/>
-<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg" medium="image"/>
 </item>
 </channel></rss>
