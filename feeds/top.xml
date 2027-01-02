@@ -4,70 +4,466 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>BYU vs. Georgia score, live updates: Bulldogs lead Cougars 17-0 at halftime in College Football Playoff Peach Bowl</title>
+<title>Wild turn it around to beat Penguins: Live updates from Michael Russo and Joe Smith</title>
+<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
+<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:21:33 +0000</pubDate>
+<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_mGofJglwhvkr_1440x1019.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_mGofJglwhvkr_1440x1019.jpg" medium="image"/>
+</item>
+<item>
+<title>New year, another injury, but a Pistons win as Detroit zaps Magic</title>
+<link>https://sports.yahoo.com/nba/articles/another-injury-pistons-win-detroit-031920521.html</link>
+<guid isPermaLink="false">4679bea2bf0d69f0eb5c04bc4cc1b70fb3843a5259879520b22fc4edd433d51a</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:19:20 +0000</pubDate>
+<description>Detroit Pistons score: Paul Reed suffered a head injury in the first half, but Daniss Jenkins turned in 25 points to beat the Orlando Magic on Friday.</description>
+<enclosure url="https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/0ca0e9cf0ae4efdd90d613fecb71ba58.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/0ca0e9cf0ae4efdd90d613fecb71ba58.jpg" medium="image"/>
+</item>
+<item>
+<title>Furious John Hynes, brilliant Quinn Hughes lead Wild comeback in Pittsburgh</title>
+<link>https://www.nytimes.com/athletic/7902789/2027/01/01/wild-penguins-hynes-timeout-hughes</link>
+<guid isPermaLink="false">e418184b9a99731cd147140c69ca2f45501809a62329c69bd2790445cbaa5bcf</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:18:48 +0000</pubDate>
+<description>A second-period timeout with a blistering lecture from the Wild coach helped turn Minnesota's momentum around.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01221607/2027-01-02T001047Z_263103824_MT1USATODAY30699153_RTRMADP_3_NHL-MINNESOTA-WILD-AT-PITTSBURGH-PENGUINS-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01221607/2027-01-02T001047Z_263103824_MT1USATODAY30699153_RTRMADP_3_NHL-MINNESOTA-WILD-AT-PITTSBURGH-PENGUINS-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</title>
+<link>https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat</link>
+<guid isPermaLink="false">76d49dd9b2ac81819c5b714b5406e4aebf1956ad7ee9810cf9014df17d1ec8de</guid>
+<source>Polygon</source>
+<category>gaming</category>
+<pubDate>Sat, 02 Jan 2027 03:17:23 +0000</pubDate>
+<description>Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them.</description>
+<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG" type="image/jpeg"/>
+<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG" medium="image"/>
+</item>
+<item>
+<title>Zelda: Breath of the Wild Officially Saved Nintendo's Franchise</title>
+<link>https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series</link>
+<guid isPermaLink="false">ef90c10a509fec40872039909514fee8c6aa7f13b5be39bd50acc8baead478e9</guid>
+<source>Polygon</source>
+<category>gaming</category>
+<pubDate>Sat, 02 Jan 2027 03:15:20 +0000</pubDate>
+<description>Two former Nintendo marketing leads said that The Legend of Zelda series was in rough shape before Breath of the Wild.</description>
+<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg" type="image/jpeg"/>
+<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg" medium="image"/>
+</item>
+<item>
+<title>NBA season live updates: Warriors introduce new star big man Anthony Davis</title>
+<link>https://www.nytimes.com/athletic/live-blogs/nba-news-live-updates-anthony-davis-draymond-green-trade/DF56Fwa9zsmf</link>
+<guid isPermaLink="false">314f6bd41f861071f8f083a76a5e017cec42badd76cf8cd133b5944ccbd58398</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:14:25 +0000</pubDate>
+<description>Follow along for all the latest as the 2026-27 NBA season continues.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_Q1gQ0m4ooZrm_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_Q1gQ0m4ooZrm_1440x960.jpg" medium="image"/>
+</item>
+<item>
+<title>Detroit Lions Reveal Uniform Combo for NFC North Championship Game</title>
+<link>https://sports.yahoo.com/nfl/articles/detroit-lions-reveal-uniform-combo-030815000.html</link>
+<guid isPermaLink="false">29aa043bd2f7d32dd67366e80ff0df568b2f0159eaaba024279c70ceadcd45b4</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:08:15 +0000</pubDate>
+<description>The Detroit Lions are going with silver pants for the NFC North showdown. Here’s the full uniform matchup for Sunday’s game in Chicago.</description>
+<enclosure url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/d135b4892d2287b7e519dc0129517466" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/detroit_sports_nation_articles_492/d135b4892d2287b7e519dc0129517466" medium="image"/>
+</item>
+<item>
+<title>Mercedes Moné Says She's Now The Highest-Paid Woman In Wrestling History</title>
+<link>https://sports.yahoo.com/wrestling/articles/mercedes-mon-says-shes-now-030618902.html</link>
+<guid isPermaLink="false">0251dcb5775fa3876f81fa118bba2d4310b1ed84bafe6aeff1843175ea159d96</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:06:18 +0000</pubDate>
+<description>Mercedes Moné has signed a new multi-year AEW contract she says makes her wrestling's highest-paid woman ever. See what's known and what it means for Bayley and WWE.</description>
+<enclosure url="https://media.zenfs.com/en/forbes_contributor_845/9df4cc9985ef1919160bd93e277002e2.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/forbes_contributor_845/9df4cc9985ef1919160bd93e277002e2.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Iran live updates: US strikes Iran in launch of 'major combat operations'</title>
+<link>https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063</link>
+<guid isPermaLink="false">82f8b157734aa042bbad725115538a771cbdd96394edd5950ce011edeeaf2d3e</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 02 Jan 2027 03:05:57 +0000</pubDate>
+<description>In part, Trump cited "rapid development of chemical weapons" by Iran.</description>
+<enclosure url="https://s.abcnews.com/images/International/iran-22-ht-gmh-260101_1798852484154_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/iran-22-ht-gmh-260101_1798852484154_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Georgia’s Rasean Dinkins regrets mocking arrest with handcuff celebration after Peach Bowl INT</title>
+<link>https://sports.yahoo.com/college-football/articles/georgia-rasean-dinkins-regrets-mocking-030459296.html</link>
+<guid isPermaLink="false">bf8fff2280da026e89cd3fc0770c984a048361c61607239516e7b7d9f56c9741</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:04:59 +0000</pubDate>
+<description>When the story of the 2027 Chick-fil-A Peach Bowl is written , Georgia Bulldogs defensive back Rasean Dinkins’ name will be featured early in the telling. Taking the field on his home turf in Georgia against BYU, Dinkins dominated on defense for the Bulldogs, recording three tackles, a pass defensed, and an interception on the way to being named […] The post Georgia’s Rasean Dinkins regrets mocking arrest with handcuff celebration after Peach Bowl INT appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/88bd48523695d5d97bc358bbdbb294e0.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/88bd48523695d5d97bc358bbdbb294e0.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>‘I Am Not the GM,’ ‘Mike Dunleavy Is in Charge’ – Stephen Curry Distances Himself From Warriors’ Decision to Trade Draymond Green for Anthony Davis</title>
+<link>https://sports.yahoo.com/nba/articles/am-not-gm-mike-dunleavy-030352758.html</link>
+<guid isPermaLink="false">0677aea72b708ff167086aa7cb7d21dfda505e37fdb1be060b6d4f0dc7915bfb</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:03:52 +0000</pubDate>
+<description>Stephen Curry spent the final days of 2026 watching his 15-year partnership with Draymond Green come to an end. On Friday, he talked about it with reporters for the first time.</description>
+<enclosure url="https://media.zenfs.com/en/pro_football_network_512/8ed8a1a9158df01445890377bea3d08e.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/pro_football_network_512/8ed8a1a9158df01445890377bea3d08e.jpg" medium="image"/>
+</item>
+<item>
+<title>Analysis: BYU acquits itself reasonably well in CFP quarterfinal showdown with No. 1 Georgia, but a loss is a loss</title>
+<link>https://sports.yahoo.com/college-football/articles/analysis-byu-acquits-itself-reasonably-030329923.html</link>
+<guid isPermaLink="false">8cfb53ffa6d9f6ebb22521b05ef486daa22f963b8bae53a4393e2c11364fc829</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:03:29 +0000</pubDate>
+<description>BYU gets a big taste of bully ball from No. 1 Georgia, falls 31-15 to the Bulldogs in CFP quarterfinal game</description>
+<enclosure url="https://media.zenfs.com/en/deseret_news_992/4376e8ef976d9e9bcf7be19147eccdb5.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/deseret_news_992/4376e8ef976d9e9bcf7be19147eccdb5.jpg" medium="image"/>
+</item>
+<item>
+<title>NHLPA files grievance against Lightning in latest twist to Nikita Kucherov suspension</title>
+<link>https://sports.yahoo.com/nhl/articles/nhlpa-files-grievance-against-lightning-030259402.html</link>
+<guid isPermaLink="false">1f4a278dbcd214d64946307a3fc3f5a30e8d505dfabf738e9f93b686fc7c34ee</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:02:59 +0000</pubDate>
+<description>Nikita Kucherov has the backing of his players' union.</description>
+<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/78d0bb43f94d685475a44bfab49689ce.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/78d0bb43f94d685475a44bfab49689ce.jpg" medium="image"/>
+</item>
+<item>
+<title>Georgia’s Kirby Smart, Gunner Stockton have no idea where Peach Bowl outburst came from</title>
+<link>https://sports.yahoo.com/college-football/articles/georgia-kirby-smart-gunner-stockton-030255253.html</link>
+<guid isPermaLink="false">ba2ebcdb550fa378f4e03f3e4daa9abe60af61f4ced2ed229c84f51dec5c2b2c</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:02:55 +0000</pubDate>
+<description>Coach Kirby Smart’s No.1 ranked Georgia Bulldogs are 13-1 on the season after a 31-15 College Football Playoff quarterfinals win over the BYU Cougars that included a strong finish and bad injury news on star defensive lineman Elijah Griffin . The Bulldogs struck first on a wild, touchdown-scoring blocked punt recovery from Ethan Barbour , setting […] The post Georgia’s Kirby Smart, Gunner Stockton have no idea where Peach Bowl outburst came from appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/9bb1cae7ea3bc79cfa04d999b598ebda.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/9bb1cae7ea3bc79cfa04d999b598ebda.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Dolphins Guards Struggle: Proctor’s Run Blocking Fails In Week 16</title>
+<link>https://sports.yahoo.com/nfl/articles/dolphins-guards-struggle-proctor-run-030100707.html</link>
+<guid isPermaLink="false">c5f138c3658637db5871a577dac7f8093cb0ba28d9b6891b5a78d74f571ed6ff</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:01:00 +0000</pubDate>
+<description>Miami Dolphins rookie guards show mixed results in Week 16. Kadyn Proctor shines in pass protection but struggles in the run game. Read the full breakdown.</description>
+<enclosure url="https://media.zenfs.com/en/sportswire_miami_241/b10bc0fd2b70dede96395d8a59f72c91.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sportswire_miami_241/b10bc0fd2b70dede96395d8a59f72c91.jpg" medium="image"/>
+</item>
+<item>
+<title>Pat McAfee, Chris Fowler, and Kirk Herbstreit all had fun with BYU’s dramatic cover vs. Georgia</title>
+<link>https://sports.yahoo.com/betting/articles/pat-mcafee-chris-fowler-kirk-030056921.html</link>
+<guid isPermaLink="false">c166a2a244c31916c03d068fdcc2ccdec050b2cb35cc9c8b7f2a0795f3c069b5</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:00:56 +0000</pubDate>
+<description>After the shocking postponement of the Rose Bowl on Friday night, the Friday afternoon Peach Bowl between No. 1 Georgia and No. 8 BYU was suddenly the main event of one of the biggest days on the college football calendar. Georgia was in control for most of the contest, and in the fourth quarter, the…</description>
+<enclosure url="https://media.zenfs.com/en/awful_announcing_173/b90707395560eaf7cf7b689a631e3a94.png" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/awful_announcing_173/b90707395560eaf7cf7b689a631e3a94.png" medium="image"/>
+</item>
+<item>
+<title>Georgia wasn't at its best against BYU. That's why it's still the national title favorite</title>
+<link>https://www.nytimes.com/athletic/7903100/2027/01/01/georgia-byu-peach-bowl-playoff-title-favorite</link>
+<guid isPermaLink="false">26d98f63d42f1eee31299d1fe6c0251abcede1bf8b5ab66221481b62b592d5d9</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:00:34 +0000</pubDate>
+<description>Kirby Smart's offense sputtered in the Peach Bowl, but the defense and special teams showed why the Bulldogs are the favorite to win it all.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01214858/GettyImages-2312537265-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01214858/GettyImages-2312537265-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>&amp;quot;Lot of Sacrifice&amp;quot;: T.J. Watt Opens Up on Family's Struggles After Pro Bowl Selection as Steelers Risk Missing the Playoffs Under Mike McCarthy</title>
+<link>https://sports.yahoo.com/nfl/articles/lot-sacrifice-t-j-watt-030013958.html</link>
+<guid isPermaLink="false">41212fc570000b0ee0cde4178abc8277cfa40cd81b7f4000431fbe0721c68686</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:00:13 +0000</pubDate>
+<description>The Pittsburgh Steelers offense is in shambles, with Mike McCarthy changing quarterbacks like the weather this year. But the defense is stout, and veteran linebacker T.</description>
+<enclosure url="https://media.zenfs.com/en/essentiallysports_articles_591/51b0b33331c4c922c6de4e21a70c892d.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/essentiallysports_articles_591/51b0b33331c4c922c6de4e21a70c892d.jpg" medium="image"/>
+</item>
+<item>
+<title>Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout</title>
+<link>https://sports.yahoo.com/f1/articles/ex-ferrari-academy-boss-recalls-030003993.html</link>
+<guid isPermaLink="false">c791ddbef5e30acb416ae0e7e364223cca5cfeec8d7f0dfe6971c901e4b61bc1</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 03:00:03 +0000</pubDate>
+<description>Ex-Ferrari Academy boss Massimo Rivola reveals Jules Bianchi's Leclerc tip-off and the 2017 F2 shootout with Fuoco</description>
+<enclosure url="https://media.zenfs.com/en/motorsport_articles_445/c79893d54e764bdeac1cee78b5634997.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/motorsport_articles_445/c79893d54e764bdeac1cee78b5634997.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Bruins Postgame: Sleepy Start Overshadows Swayman’s Return</title>
+<link>https://sports.yahoo.com/nhl/articles/bruins-postgame-sleepy-start-overshadows-025947718.html</link>
+<guid isPermaLink="false">e9fa97eaa7427175d52c906362e5f66eaa2e474fd98c8b200bc95f49859deaea</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:59:47 +0000</pubDate>
+<description>The Boston Bruins got up a little late on New Year’s Day. The Bruins (21-19-1) looked slow at the start […]</description>
+<enclosure url="https://media.zenfs.com/en/boston_hockey_now_articles_731/548fcc9bdc3e515a71e7780f9d6f2b10.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/boston_hockey_now_articles_731/548fcc9bdc3e515a71e7780f9d6f2b10.jpg" medium="image"/>
+</item>
+<item>
+<title>Greg Sankey shades ‘debate’ over No. 1 seed in CFP after Georgia win over BYU</title>
+<link>https://sports.yahoo.com/college-football/articles/greg-sankey-shades-debate-over-025941384.html</link>
+<guid isPermaLink="false">06d8707c660474a65f9a6a8e4cebd03d7a2995ae62a6747dc2dd94fd685d3a53</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:59:41 +0000</pubDate>
+<description>The debate over conference supremacy continues to rage on and the Big Ten has officially been eliminated from this year’s postseason. The SEC, meanwhile, chugs along following a dominant win by Georgia over BYU. Nobody was happier than SEC commissioner Greg Sankey to see Georgia take care of business on Friday afternoon. ESPN’s Pat McAfee […]</description>
+<enclosure url="https://media.zenfs.com/en/on3_football_473/2967a660ad336f4b7542efcb67781019.png_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/on3_football_473/2967a660ad336f4b7542efcb67781019.png_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Penguins Grades: A Problematic Split, Inside a Scrappy Loss</title>
+<link>https://sports.yahoo.com/nhl/articles/penguins-grades-problematic-split-inside-025802864.html</link>
+<guid isPermaLink="false">5083a2438866fd8600fadef26d5c221817b75eaf4c1d92733ee9a965b6eb9a54</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:58:02 +0000</pubDate>
+<description>The grinders carried the stars, but the locker room was still raw. Long faces and scowls were appropriately the Pittsburgh […]</description>
+<enclosure url="https://media.zenfs.com/en/pittsburgh_hockey_now_articles_816/b046b199e1d83940816a0f52479aec4e.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/pittsburgh_hockey_now_articles_816/b046b199e1d83940816a0f52479aec4e.jpg" medium="image"/>
+</item>
+<item>
+<title>'I'm still numb': Stephen Curry, Steve Kerr break silence on Draymond Green trade</title>
+<link>https://sports.yahoo.com/nba/articles/im-still-stephen-curry-steve-025600571.html</link>
+<guid isPermaLink="false">f0f93784c5fcdd30f2cf5e60c6dbf4e1557b16fb2d5546304f72fc3013443ff2</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:56:00 +0000</pubDate>
+<description>The heartbeat of the Warriors' dynasty paid tribute to Draymond Green on Friday with the Anthony Davis trade official.</description>
+<enclosure url="https://media.zenfs.com/en/the_sporting_news_articles_584/72588d895599618805709b68b478d175" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/the_sporting_news_articles_584/72588d895599618805709b68b478d175" medium="image"/>
+</item>
+<item>
+<title>“We Have A Better Team Now”: Steve Kerr Reveals His Conversation With Stephen Curry After Draymond Green Trade</title>
+<link>https://sports.yahoo.com/nba/articles/better-team-now-steve-kerr-025259235.html</link>
+<guid isPermaLink="false">ce64b4051eb99ef0fe04dcc241a2464fdd77ab9cd5bbb325ebd3928975cf4194</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:52:59 +0000</pubDate>
+<description>The Golden State Warriors have moved on from Draymond Green, but the reaction from those who spent years alongside him shows how much the decision still hurts. Stephen Curry paid tribute to his longtime teammate with an emotional farewell, while Steve Kerr acknowledged the importance the 36-year-old had for the franchise.</description>
+<enclosure url="https://media.zenfs.com/en/essentiallysports_articles_591/f4d5dbbdd6ce113eecb85551e691e3ef.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/essentiallysports_articles_591/f4d5dbbdd6ce113eecb85551e691e3ef.jpg" medium="image"/>
+</item>
+<item>
+<title>Georgia star Elijah Griffin suffers possible season-ending injury in major CFP blow</title>
+<link>https://sports.yahoo.com/college-football/articles/georgia-star-elijah-griffin-suffers-025258612.html</link>
+<guid isPermaLink="false">d035e94a096f6518f5a596e7f4be9db7e8d34ef916e129905642ff0e05c2ec34</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:52:58 +0000</pubDate>
+<description>Georgia’s defense suffered a major blow in Friday’s win over BYU.</description>
+<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/3785c56e534ab11cdf9ea1e58f38de53.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/3785c56e534ab11cdf9ea1e58f38de53.jpg" medium="image"/>
+</item>
+<item>
+<title>Sharks Locker Room: Praise for Marchment &amp; Lund, Dealing Better With Slow Starts?</title>
+<link>https://sports.yahoo.com/nhl/articles/sharks-locker-room-praise-marchment-025236897.html</link>
+<guid isPermaLink="false">5d7156cc072a94faad2ee8d50936228d6b1e8f4d08b86a5fd8fda360d546f3d4</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:52:36 +0000</pubDate>
+<description>Are the San Jose Sharks sinking back to bad habits? We’ll find out quickly. On Friday, the Sharks lost their […]</description>
+<enclosure url="https://media.zenfs.com/en/san_jose_hockey_now_articles_128/64074a39aa80e23128c5860daf78ca3b.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/san_jose_hockey_now_articles_128/64074a39aa80e23128c5860daf78ca3b.jpg" medium="image"/>
+</item>
+<item>
+<title>10 offensive players Michigan State should pursue in transfer portal</title>
+<link>https://sports.yahoo.com/college-football/articles/10-offensive-players-michigan-state-025118437.html</link>
+<guid isPermaLink="false">e6089394b0dda81644f1d25a8d4598e79e343b7ce7ac07ba7b09823252d1978f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:51:18 +0000</pubDate>
+<description>Taking a look at the top offensive targets Michigan State could pursue in the transfer portal.</description>
+<enclosure url="https://media.zenfs.com/en/spartans_wire_usa_today_articles_977/4bd6167016ebc7ce241aba77ef40f239.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/spartans_wire_usa_today_articles_977/4bd6167016ebc7ce241aba77ef40f239.jpg" medium="image"/>
+</item>
+<item>
+<title>AmEast Preview: Week 1</title>
+<link>https://sports.yahoo.com/mens-college-basketball/articles/ameast-preview-week-1-024716222.html</link>
+<guid isPermaLink="false">25cc52efeb0553b2b960e2ce3635a23830a57a769554b36c3e898f2cbbd7bfb9</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:47:16 +0000</pubDate>
+<description>Conference play begins with four games Saturday</description>
+<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/6336d021c4b948bd82ebf8611674a1fa.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/6336d021c4b948bd82ebf8611674a1fa.jpg" medium="image"/>
+</item>
+<item>
+<title>BYU played No. 1 Georgia, No. 2 Utah and No. 3 Notre Dame. The Bulldogs are different</title>
+<link>https://www.nytimes.com/athletic/7903077/2027/01/01/byu-georgia-notre-dame-utah-cfp</link>
+<guid isPermaLink="false">7e39eb6736ca307758510e3fd956c555c10d2dc4915b06e84a7741f09f5e7063</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:47:02 +0000</pubDate>
+<description>The Cougars are the only team in the country that has played the first three squads to make this year's CFP semifinals.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01213344/GettyImages-2312535075-scaled-e1798857251843.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01213344/GettyImages-2312535075-scaled-e1798857251843.jpg" medium="image"/>
+</item>
+<item>
+<title>Kalani Sitake keeps it real on how he can keep improving BYU football program</title>
+<link>https://sports.yahoo.com/college-football/articles/kalani-sitake-keeps-real-keep-024450342.html</link>
+<guid isPermaLink="false">2d14015fada211db06de12b112a8f02f9f4d2d134d01bacf05425bc697fc4a85</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:44:50 +0000</pubDate>
+<description>BYU football’s season came to an end on Friday, as the Cougars were defeated 31-15 by Georgia. It was still a memorable season for BYU, who entered the College Football Playoff ranked No. 8 overall and kicked things off with a 31-21 win over No. 9 Indiana . No. 1 Georgia ultimately proved to be too much to handle, but Kalani Sitake’s team still […] The post Kalani Sitake keeps it real on how he can keep improving BYU football program appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/96e13d22864c09c563fe3d8b981e4ae0.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/96e13d22864c09c563fe3d8b981e4ae0.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>NFL Week 17 Saturday Player Props—Parker Washington And Travis Kelce</title>
+<link>https://sports.yahoo.com/betting/articles/nfl-week-17-saturday-player-024422564.html</link>
+<guid isPermaLink="false">ec866b065ea30bfe756384bc901055fd8eadde0d6de59a76bd79b58957655192</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:44:22 +0000</pubDate>
+<description>Find out the two compelling player props from NFL Week 17's Saturday action, featuring the Jaguars hosting the Commanders and the Chargers hosting the Chiefs.</description>
+<enclosure url="https://media.zenfs.com/en/forbes_contributor_845/6ed23f4d8ba3e6461f74312f3bb2fc51.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/forbes_contributor_845/6ed23f4d8ba3e6461f74312f3bb2fc51.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Broncos Get Significant Injury News Ahead of Patriots Showdown</title>
+<link>https://sports.yahoo.com/nfl/articles/broncos-significant-injury-news-ahead-024311567.html</link>
+<guid isPermaLink="false">d54955fb33cf0faa8ede6ad3a9705ac9dbd91460a16e7b8ec2e628b412fa396f</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:43:11 +0000</pubDate>
+<description>The Denver Broncos' path to a crucial Week 17 victory just got a little clearer after the New England Patriots' latest injury announcement. The post Broncos Get Significant Injury News Ahead of Patriots Showdown appeared first on HEAVY.</description>
+<enclosure url="https://media.zenfs.com/en/heavy_214/b1a8c9b98fc9c42db946c39c4edfb864.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/heavy_214/b1a8c9b98fc9c42db946c39c4edfb864.jpg" medium="image"/>
+</item>
+<item>
+<title>Michigan football captain declares for 2027 NFL Draft after six-year career</title>
+<link>https://sports.yahoo.com/college-football/articles/michigan-football-captain-declares-2027-024307515.html</link>
+<guid isPermaLink="false">499be32616ec294f7d8cf1c2979a8d4752738ece91d9d6ebe239ba7ad41c988a</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:43:07 +0000</pubDate>
+<description>The Michigan football team is moving on from former coach Kyle Whittingham after a 6-6 season that included a return from star safety Rod Moore, a safety and hero of the Wolverines’ 2023-2024 national championship season. Moore, a Dayton, Ohio native, had 34 tackles, an interception, and a pass break-up for Whittingham’s team in 2026, his sixth […] The post Michigan football captain declares for 2027 NFL Draft after six-year career appeared first on ClutchPoints.</description>
+<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/1e53057d3724a39ab633330e144b13e0.jpg_up.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/1e53057d3724a39ab633330e144b13e0.jpg_up.jpg" medium="image"/>
+</item>
+<item>
+<title>Orioles Make Key Front Office Addition With Former Pitcher Involved in Contract Dispute</title>
+<link>https://sports.yahoo.com/mlb/articles/orioles-key-front-office-addition-024305996.html</link>
+<guid isPermaLink="false">488a000d3eec43254b081d48dcc9cd9ce35cc327d78c1e4ed73bf430536b6603</guid>
+<source>Yahoo Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 02:43:05 +0000</pubDate>
+<description>A 30-save season once made a reliever his team’s ninth-inning answer. Two years later, two days of service time left him at odds with his club.</description>
+<enclosure url="https://media.zenfs.com/en/essentiallysports_articles_591/002147e15c1f3e7140fe5ea4a7ba346f.jpg" type="image/jpeg"/>
+<media:content url="https://media.zenfs.com/en/essentiallysports_articles_591/002147e15c1f3e7140fe5ea4a7ba346f.jpg" medium="image"/>
+</item>
+<item>
+<title>New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox</title>
+<link>https://www.polygon.com/wolfenstein-3-doom-new-xbox-games</link>
+<guid isPermaLink="false">55b2c39e16e6370a923ebd5aa2cdb8f0bc8c312ed76c5c6e694694cd31610caa</guid>
+<source>Polygon</source>
+<category>gaming</category>
+<pubDate>Sat, 02 Jan 2027 02:30:20 +0000</pubDate>
+<description>id Software and MachineGames are working on new games for Xbox, including a proper Wolfenstein 3.</description>
+<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg" type="image/jpeg"/>
+<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg" medium="image"/>
+</item>
+<item>
+<title>US and Israel launch strikes on Iran</title>
+<link>https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran</link>
+<guid isPermaLink="false">03a6a85f3fd94f360c60d58b7920204eb1cb904b738f69fe036ae975f08bf040</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 02 Jan 2027 02:29:23 +0000</pubDate>
+<description>The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.</description>
+<enclosure url="https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>US and Israel launch strikes on Iran, Tehran responds with missiles</title>
+<link>https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles</link>
+<guid isPermaLink="false">b046ea63802da5fc8a973d3a42bcff646e416aa4609b86682107eaffcda5c641</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 02 Jan 2027 02:04:40 +0000</pubDate>
+<description>The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.</description>
+<enclosure url="https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg" medium="image"/>
+</item>
+<item>
+<title>Pokémon Go Treecko Community Day Classic guide</title>
+<link>https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset</link>
+<guid isPermaLink="false">cd21097fd975fcb236aa81df7ec4e506aa98ef21715eab74930ae4ccdba0b73a</guid>
+<source>Polygon</source>
+<category>gaming</category>
+<pubDate>Sat, 02 Jan 2027 02:01:21 +0000</pubDate>
+<description>Here's everything you need to know about Pokémon Go's Treecko Community Day Classic event, including Sceptile's best moveset and the event bonuses.</description>
+<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_treeckocd.jpg" type="image/jpeg"/>
+<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_treeckocd.jpg" medium="image"/>
+</item>
+<item>
+<title>How Georgia overwhelmed BYU behind dominant defense in College Football Playoff's Peach Bowl</title>
 <link>https://www.nytimes.com/athletic/live-blogs/byu-vs-georgia-live-updates-score-college-football-playoff-peach-bowl-result/HHUzGDJ5Orgz</link>
 <guid isPermaLink="false">ca46ecc0db998f551123bca438fd6d043948f33e1850b70cc5ee7847a063c014</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:42:04 +0000</pubDate>
-<description>Follow our live coverage of tonight's CFP quarterfinal game as BYU takes on Georgia.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_bIVaqU9cTMKp_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_bIVaqU9cTMKp_1440x960.jpg" medium="image"/>
+<pubDate>Sat, 02 Jan 2027 01:50:41 +0000</pubDate>
+<description>The Bulldogs now await the winner of the Rose Bowl matchup between Texas and Wake Forest.</description>
+<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_GTcYXSDASkA0_1440x960.jpg" type="image/jpeg"/>
+<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/HHUzGDJ5Orgz_GTcYXSDASkA0_1440x960.jpg" medium="image"/>
 </item>
 <item>
-<title>'Telling it affects his life': Mohammed Shami keeps Sooryavanshi's batting flaws secret, says career should not suffer</title>
-<link>https://sports.yahoo.com/cricket/articles/telling-affects-life-mohammed-shami-224000694.html</link>
-<guid isPermaLink="false">661d78ddbe503101e98877e8e4deecda18ac39381f25049ffaf5458c7f29c349</guid>
-<source>Yahoo Sports</source>
+<title>Strong start helps Flyers sneak past Sharks for much-needed win</title>
+<link>https://www.nytimes.com/athletic/7903004/2027/01/01/flyers-sharks-first-period-konecny-injury</link>
+<guid isPermaLink="false">2a8cc4bd5a93174a057f23f52a5153a95072d1f350b9ac4397be7118d81c08df</guid>
+<source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:40:00 +0000</pubDate>
-<description>When asked what technical areas of Sooryavanshi's batting could be targeted by bowlers, Shami chose not to share his observations. He said revealing those details could affect the youngster's batting and development.</description>
-<enclosure url="https://media.zenfs.com/en/willow_sports_articles_673/7a322fd4fbe720f691c6d73847c0e84d.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/willow_sports_articles_673/7a322fd4fbe720f691c6d73847c0e84d.jpg" medium="image"/>
+<pubDate>Sat, 02 Jan 2027 01:44:03 +0000</pubDate>
+<description>After back-to-back games with slow starts, the Flyers dominated the first period on the way to a regulation win.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01204015/2027-01-01T195332Z_1992597378_MT1USATODAY30698400_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-SAN-JOSE-SHARKS-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01204015/2027-01-01T195332Z_1992597378_MT1USATODAY30698400_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-SAN-JOSE-SHARKS-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Why the Spurs' Julian Champagnie finally took a night off</title>
-<link>https://sports.yahoo.com/nba/articles/why-spurs-julian-champagnie-finally-223845647.html</link>
-<guid isPermaLink="false">234e4caa910d8ba9d9ace638183f68fc82212901e6bf895e6433d844b47af38b</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:38:45 +0000</pubDate>
-<description>By agreeing to a rest day in Washington, Spurs forward Julian Champagnie saw the end of the NBA's second-longest active games played streak.</description>
-<enclosure url="https://media.zenfs.com/en/san_antonio_express_news_hearst_574/bc967b9bd64f492a5ba3fda7846e68ee.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/san_antonio_express_news_hearst_574/bc967b9bd64f492a5ba3fda7846e68ee.jpg" medium="image"/>
+<title>Snap's $350 million settlement includes increased protections from online predators</title>
+<link>https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators</link>
+<guid isPermaLink="false">241190925c47d99dc447b6afd373c3df04c727f1b348b005183ef77f8c9a32b2</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sat, 02 Jan 2027 01:39:00 +0000</pubDate>
+<description>NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.</description>
+<enclosure url="https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg" medium="image"/>
 </item>
 <item>
-<title>Bruins vs. Blackhawks Score, Live Updates, Highlights From NHL Game</title>
-<link>https://sports.yahoo.com/nhl/articles/bruins-vs-blackhawks-score-live-191000441.html</link>
-<guid isPermaLink="false">8c2a0751b61562ca603a54948e47466e06dc679688462b314220c306169487c9</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:35:00 +0000</pubDate>
-<description>NESN will provide live coverage of Friday's game between the Bruins and Blackhawks.</description>
-<enclosure url="https://media.zenfs.com/en/nesn_articles_905/77643a8d43a04de4c005bb44a562af6b" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/nesn_articles_905/77643a8d43a04de4c005bb44a562af6b" medium="image"/>
-</item>
-<item>
-<title>LIVE UPDATES: No. 1 Georgia leads heading into halftime of Chick-fil-A Peach Bowl</title>
-<link>https://sports.yahoo.com/college-football/articles/no-1-georgia-no-8-192814432.html</link>
-<guid isPermaLink="false">287baf283d5bbfab86f740b95f211470178855c359492f1d6b5188f493ab9af9</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:31:48 +0000</pubDate>
-<description>The No. 1 Georgia Bulldogs are taking on the No. 8 BYU Cougars in the College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl.</description>
-<enclosure url="https://media.zenfs.com/en/wsb_cox_articles_232/952c841cb12cb8e953e20f66bb488955.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/wsb_cox_articles_232/952c841cb12cb8e953e20f66bb488955.jpg" medium="image"/>
-</item>
-<item>
-<title>BYU vs. Georgia: Live updates, stats and score for Peach Bowl</title>
-<link>https://sports.yahoo.com/college-football/articles/byu-vs-georgia-live-updates-203000479.html</link>
-<guid isPermaLink="false">f07c0d8c5d3fcbd83d821ed8ce3a722ab6c7aef6b25fd822d0d1531968415aa3</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:31:42 +0000</pubDate>
-<description>Friday afternoon, the third College Football Playoff quarterfinal will take place in Atlanta. That’s where No. 8 seed BYU and No. 1 seed Georgia will square off in the Peach Bowl at Mercedes-Benz Stadium. BYU advanced to the quarterfinals with a first-round victory over Indiana at LaVell Edwards Stadium on Dec. 18, fueled by a […]</description>
-<enclosure url="https://media.zenfs.com/en/on3_football_473/d9e7c0078bed7317c3b74da226e7ca0e.png_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/on3_football_473/d9e7c0078bed7317c3b74da226e7ca0e.png_up.jpg" medium="image"/>
+<title>JetBlue flight lands with collapsed nose gear, temporarily closing airport</title>
+<link>https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080</link>
+<guid isPermaLink="false">7f8b81aef804888a2acaea4867cb905e24f615bdc4cf966358b9adc15d7437ad</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 02 Jan 2027 01:31:07 +0000</pubDate>
+<description>The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday.</description>
+<enclosure url="https://s.abcnews.com/images/US/plane-jetblue_1798845268246_hpMain_16x9_1600.jpeg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/plane-jetblue_1798845268246_hpMain_16x9_1600.jpeg" medium="image"/>
 </item>
 <item>
 <title>Texas vs Wake Forest live updates as Rose Bowl is postponed: Saturday start time and updated weather forecast</title>
@@ -75,10 +471,208 @@
 <guid isPermaLink="false">490928c83ba7fe2f6be8ef0c32040ed2057c92801d257c69e85bfbf68b70d986</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:30:33 +0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 01:30:28 +0000</pubDate>
 <description>Follow our live coverage of the CFP quarterfinal game between Texas and Wake Forest at the Rose Bowl.</description>
 <enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/FSqZtNj6nlm9_wgIg16OHTEYK_1440x930.jpg" type="image/jpeg"/>
 <media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/FSqZtNj6nlm9_wgIg16OHTEYK_1440x930.jpg" medium="image"/>
+</item>
+<item>
+<title>It's past time for the Blackhawks to free Kevin Korchinski from puck purgatory</title>
+<link>https://www.nytimes.com/athletic/7902857/2027/01/01/blackhawks-kevin-korchinski-play-time-bruins</link>
+<guid isPermaLink="false">9e1326b83dfa9d88f0f7b9d57c6c5e9676dd476a71aa8a08af9e6faf1a1cf396</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 01:21:36 +0000</pubDate>
+<description>With another healthy scratch against the Bruins, Korchinski has played less than five minutes total in over a month.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01201810/GettyImages-2307310973-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01201810/GettyImages-2307310973-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Rose Bowl Game postponed as severe weather pummels Southern California</title>
+<link>https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california</link>
+<guid isPermaLink="false">df62cb051e5874202468806be679e8820034ae80ed20816d7a41c639a26a8cc0</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 02 Jan 2027 01:13:46 +0000</pubDate>
+<description>With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6911x4404+0+0/resize/6911x4404!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F81%2F186434c048e39355b4508886944c%2Fgettyimages-2312518243.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6911x4404+0+0/resize/6911x4404!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F81%2F186434c048e39355b4508886944c%2Fgettyimages-2312518243.jpg" medium="image"/>
+</item>
+<item>
+<title>CFP quarterfinal winners and losers: Mother Nature created a mess for Rose Bowl fans</title>
+<link>https://www.nytimes.com/athletic/7902845/2027/01/01/college-football-playoff-winners-losers-quarterfinals</link>
+<guid isPermaLink="false">0b0be67a9e2634d3acc17bd34f3e52b3423be8733245fda7626fa8274db4e155</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 00:47:04 +0000</pubDate>
+<description>Plus: The Big Ten's very bad year ended with one fake punt too many.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01193538/AP27001788285434-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01193538/AP27001788285434-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>NHLPA files grievance after Nikita Kucherov's Lightning suspension</title>
+<link>https://www.nytimes.com/athletic/7902898/2027/01/01/nhlpa-files-grievance-lightning-nikita-kucherov-suspension</link>
+<guid isPermaLink="false">148d499ab3f6422af54e95c6f64d0a2b99b9c77acb302826c98350c7c4df0674</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 00:46:42 +0000</pubDate>
+<description>The star forward was suspended without pay by the Lightning on Dec. 30. Relationships deteriorated after Kucherov's October trade request.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01190628/GettyImages-2309709892-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01190628/GettyImages-2309709892-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Iowa's loss to Notre Dame wasn't another big-stage blowout. Kirk Ferentz made sure of it</title>
+<link>https://www.nytimes.com/athletic/7902885/2027/01/01/iowa-notre-dame-blowout-kirk-ferentz-cotton-bowl</link>
+<guid isPermaLink="false">32f36c2caa35c5b62218b94e01e333f4f031d47ddd6acf053b4945af50122d89</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 00:32:50 +0000</pubDate>
+<description>Two fake punts, a 2-point try before halftime and a 15-point rally showed Iowa won't play it safe against the best.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01191403/GettyImages-2312519917-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01191403/GettyImages-2312519917-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>CFP semifinals first look: Notre Dame-Utah in Sugar Bowl as Georgia awaits Orange opponent</title>
+<link>https://www.nytimes.com/athletic/7902586/2027/01/01/cfp-bracket-semifinals-schedule-bowls</link>
+<guid isPermaLink="false">41cad473a0841c5890850eff076e35452b020be8b9f5e2cb8e4796e24d3aa444</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 00:30:43 +0000</pubDate>
+<description>The first CFP semifinal is set with Utah taking on Notre Dame. Georgia will face the winner of Texas-Wake Forest. Here's what to know.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01185215/GettyImages-2312527662-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01185215/GettyImages-2312527662-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>CFP front-runner Georgia looks the part in Peach Bowl, ending quarterfinal woes at BYU's expense</title>
+<link>https://www.nytimes.com/athletic/7899650/2027/01/01/georgia-byu-result-score-peach-bowl</link>
+<guid isPermaLink="false">00b840400b829d570d4ed3d352ec1bbe285a972ca42e014b0a76a288a5b7867d</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Sat, 02 Jan 2027 00:20:12 +0000</pubDate>
+<description>Kirby Smart's team is through to the semifinals for the first time since 2022, when it won its second straight national championship.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01185236/GettyImages-2312537297-scaled-e1798847589852.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01185236/GettyImages-2312537297-scaled-e1798847589852.jpg" medium="image"/>
+</item>
+<item>
+<title>The U.S. and Israel have launched new strikes against Iran</title>
+<link>https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran</link>
+<guid isPermaLink="false">32148a5dfc904254952d6de4d8201abeb91c0ebef607df66d912542cd418be40</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Fri, 01 Jan 2027 23:48:46 +0000</pubDate>
+<description>The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5500x3667+0+0/resize/5500x3667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2F36%2F401436c84b4ab808fb07ba07be14%2F2027-01-02t005813z-165502397-rc20kpamv30v-rtrmadp-3-iran-crisis-usa-israel.JPG" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5500x3667+0+0/resize/5500x3667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2F36%2F401436c84b4ab808fb07ba07be14%2F2027-01-02t005813z-165502397-rc20kpamv30v-rtrmadp-3-iran-crisis-usa-israel.JPG" medium="image"/>
+</item>
+<item>
+<title>Nobody inside Notre Dame doubted Adon Shuler. His Cotton Bowl reminded everyone else why</title>
+<link>https://www.nytimes.com/athletic/7902833/2027/01/01/adon-shuler-notre-dame-cotton-bowl</link>
+<guid isPermaLink="false">6cb9e264a757c78f0f1b09a6a4e2d0e64de6c7d5555c222e7654954745eff9a4</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:39:48 +0000</pubDate>
+<description>The heart and soul of Notre Dame's defense had an up-and-down season amid personal tragedy. He found his way back today.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01182657/GettyImages-2312502552-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01182657/GettyImages-2312502552-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Warriors expect to keep Jimmy Butler beyond trade deadline but could eye other moves</title>
+<link>https://www.nytimes.com/athletic/7902817/2027/01/01/jimmy-butler-warriors-trade-deadline-acl-injury-return-update</link>
+<guid isPermaLink="false">9d31c33896a51175417cb49a7847a662ec2a07c4330d54ac9f392a46fa67da79</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:35:08 +0000</pubDate>
+<description>Warriors general manager Mike Dunleavy Jr. says he will be "aggressive" if there are ways to improve the roster.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01180633/2026-12-31T023026Z_379231425_MT1USATODAY30690574_RTRMADP_3_NBA-HOUSTON-ROCKETS-AT-GOLDEN-STATE-WARRIORS-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01180633/2026-12-31T023026Z_379231425_MT1USATODAY30690574_RTRMADP_3_NBA-HOUSTON-ROCKETS-AT-GOLDEN-STATE-WARRIORS-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>PL Predictions: How will your team fare this weekend?</title>
+<link>https://www.skysports.com/football/news/11661/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football</link>
+<guid isPermaLink="false">81b961ed1f39846bb0b87209a2cb276473574c3e8548cd93ae57e760663360b1</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:20:00 +0000</pubDate>
+<description>Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .</description>
+<enclosure url="https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906" medium="image"/>
+</item>
+<item>
+<title>Littler reveals doubts over Premier League Darts participation</title>
+<link>https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals</link>
+<guid isPermaLink="false">c874c9b632444f760569a4231e6ebcabdfe84fbeb32d3cfc769f7f416be13ee1</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:11:00 +0000</pubDate>
+<description>Luke Littler has admitted he is considering joining Gerwyn Price in pulling out of competing in the Premier League next season.</description>
+<enclosure url="https://e0.365dm.com/26/05/1920x1080/skysports-luke-littler-darts_7260734.jpg?20260929122412" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/05/1920x1080/skysports-luke-littler-darts_7260734.jpg?20260929122412" medium="image"/>
+</item>
+<item>
+<title>Why Littler vs Humphries semi-final will be 'absolute belter'</title>
+<link>https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace</link>
+<guid isPermaLink="false">278e8dc7c098473efbec95074a4b758468cc779de9f0013193e7178bf1d368bc</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:01:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/09/1920x1080/skysports-luke-littler-luke-humphries_7354383.jpg?20260917102401" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/09/1920x1080/skysports-luke-littler-luke-humphries_7354383.jpg?20260917102401" medium="image"/>
+</item>
+<item>
+<title>Littler vs Humphries: Who has dominated in past 'battles of the Lukes'?</title>
+<link>https://www.skysports.com/darts/news/12040/13448555/luke-litter-vs-luke-humphries-head-to-head-record-past-darts-matches-in-tv-finals-and-who-has-the-edge-in-darts-battle-for-world-no-1</link>
+<guid isPermaLink="false">01375a009948c406d0d76dc7e430a9a9aff8df528953ec60e2b548da5f6e162d</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 23:00:00 +0000</pubDate>
+<description>Luke Littler and Luke Humphries will do battle once again at the World Darts Championship, with their semi-final clash the latest chapter in a growing rivalry between two of the sport’s biggest talents.</description>
+<enclosure url="https://e0.365dm.com/25/07/1920x1080/skysports-luke-littler-luke-humphries_6976021.jpg?20250920142217" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/25/07/1920x1080/skysports-luke-littler-luke-humphries_6976021.jpg?20250920142217" medium="image"/>
+</item>
+<item>
+<title>Lions LB Jack Campbell says he has 'full movement and mobility in all extremities'</title>
+<link>https://www.nytimes.com/athletic/7902773/2027/01/01/detroit-lions-jack-campbell-update-movement</link>
+<guid isPermaLink="false">97627b80e64c2317ae22fe84baf73d11f98cd3289e902cbe4b047967c06abfcc</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 22:53:54 +0000</pubDate>
+<description>Campbell's news comes exactly two months after he was left motionless in a game against Minnesota and hospitalized with a neck injury.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01172630/GettyImages-2303992240-scaled-e1798842401288.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01172630/GettyImages-2303992240-scaled-e1798842401288.jpg" medium="image"/>
+</item>
+<item>
+<title>How A.I. Coaxes Us to Turn Our Brains Off</title>
+<link>https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html</link>
+<guid isPermaLink="false">70da652c0b73bf4ebdd153d2bbde341069f1e04043d7f5b40916a65a90f9daf0</guid>
+<source>New York Times Science</source>
+<category>science</category>
+<pubDate>Fri, 01 Jan 2027 22:47:56 +0000</pubDate>
+<description>The alarming consequences of offloading our cognitive tasks to machines.</description>
+<enclosure url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg" medium="image"/>
+</item>
+<item>
+<title>Leeds' Dominic Calvert-Lewin says win over Everton was personal - 'My family received death threats'</title>
+<link>https://www.nytimes.com/athletic/7902772/2027/01/01/dominic-calvert-lewin-leeds-everton-death-threats-wife</link>
+<guid isPermaLink="false">f5446d88a7c8819b70ac6beb0a2121586ef210d9e5cf9e237080737add4bf278</guid>
+<source>The Athletic Sports</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 22:44:08 +0000</pubDate>
+<description>"My family received death threats and things like that. For me today, it was more than football," Calvert-Lewin said after a 3-1 Leeds win.</description>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01173735/GettyImages-2311908997-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01173735/GettyImages-2311908997-scaled.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+<link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</link>
+<guid isPermaLink="false">c25e8fdbe08397e0d89ad84ca3426c6e14c04f53311f56aa3452c304280c6ae8</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 22:36:00 +0000</pubDate>
+<description>Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.</description>
+<enclosure url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" medium="image"/>
 </item>
 <item>
 <title>Bukayo Saka in contention to make Arsenal return vs Ipswich - Arteta</title>
@@ -92,17 +686,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/11093033/bukayo-saka-oct-26-scaled-e1796999477732.jpg" medium="image"/>
 </item>
 <item>
-<title>Texas head coach Steve Sarkisian releases statement after Rose Bowl postponement</title>
-<link>https://sports.yahoo.com/college-football/articles/texas-head-coach-steve-sarkisian-223001051.html</link>
-<guid isPermaLink="false">c62cb563ee65e511dca9d6c223eb94c4ef481eae2f4f87b4554405f192e2f0ad</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:30:01 +0000</pubDate>
-<description>Texas head coach Steve Sarkisian supports the Rose Bowl's postponement.</description>
-<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/75f7b8d880e8a55241942083320ce6bb.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/75f7b8d880e8a55241942083320ce6bb.jpg" medium="image"/>
-</item>
-<item>
 <title>Arteta: Saka closing in on Arsenal return against Ipswich</title>
 <link>https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday</link>
 <guid isPermaLink="false">2e9cedcea0e6e410fda869099949730f887662ce5e6614d90d85caa6277a52df</guid>
@@ -112,6 +695,17 @@
 <description>Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.</description>
 <enclosure url="https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440" medium="image"/>
+</item>
+<item>
+<title>Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?</title>
+<link>https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+<guid isPermaLink="false">34a06abbf25bda1086ae4bc71196434737ebc74c8f3328e6099bae254b447bda</guid>
+<source>Sky Sports Football</source>
+<category>sports</category>
+<pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402" medium="image"/>
 </item>
 <item>
 <title>Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta</title>
@@ -125,72 +719,6 @@
 <media:content url="https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959" medium="image"/>
 </item>
 <item>
-<title>Chicago Bears–Detroit Lions: Keys for a Chicago victory</title>
-<link>https://sports.yahoo.com/nfl/articles/chicago-bears-detroit-lions-keys-223000733.html</link>
-<guid isPermaLink="false">5ad7262233054e0286619c98dd08912076c8e285b901a4f6f6722e35cba0b1b3</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
-<description>A Bears-Lions clash will decide the division’s winner. Our guys unlock the keys to victory.</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/03f17f0bca0c17848a069584ffe2df93.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/03f17f0bca0c17848a069584ffe2df93.jpg" medium="image"/>
-</item>
-<item>
-<title>Indiana reportedly hiring Tennessee assistant Andrew Jackson as defensive ends coach</title>
-<link>https://sports.yahoo.com/college-football/articles/indiana-reportedly-hiring-tennessee-assistant-222957402.html</link>
-<guid isPermaLink="false">55ab703b605b0159858c3a6f397b51edfbc1f66321dac31929399018a69a0277</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:29:57 +0000</pubDate>
-<description>The Hoosiers have moved quickly in hiring a replacement for the departing Buddha Williams in Andrew Jackson.</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/1ed9db17faeb44cda9686fee37c2e248.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/1ed9db17faeb44cda9686fee37c2e248.jpg" medium="image"/>
-</item>
-<item>
-<title>Floyd Mayweather Fights Saturday Morning, But When Should You Tune In?</title>
-<link>https://sports.yahoo.com/boxing/articles/floyd-mayweather-fights-saturday-morning-222952197.html</link>
-<guid isPermaLink="false">975eb7dad3314357e1f8d1f55710bc5f081a9179046855f78f3eb75028439d9e</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:29:52 +0000</pubDate>
-<description>Floyd Mayweather vs. Matty Floyd start time, estimated ring walks, fight card, $24.99 pay-per-view price and how to watch the Jan. 2 exhibition from Bangkok in the U.S.</description>
-<enclosure url="https://media.zenfs.com/en/forbes_contributor_845/3559d494ad80b2288dfedb507b8d6d8e.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/forbes_contributor_845/3559d494ad80b2288dfedb507b8d6d8e.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Aaron Ramsey starts Bristol City reign with defeat against in-form West Ham</title>
-<link>https://sports.yahoo.com/college-football/articles/aaron-ramsey-starts-bristol-city-222820127.html</link>
-<guid isPermaLink="false">0ea3530bfaf6890dfbce9baf4b9fb54ddb22c04a2f8203400a53d23f61eb2ffe</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:28:20 +0000</pubDate>
-<description>Bristol City 1-2 West Ham: Ramsey joined the struggling Robins from Oxford but couldn’t get off to a winning start</description>
-<enclosure url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/38f016df53004860a59331e941059aee.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_independent_us_sports_articles_270/38f016df53004860a59331e941059aee.jpg" medium="image"/>
-</item>
-<item>
-<title>Today in White Sox History: January 1</title>
-<link>https://sports.yahoo.com/mlb/articles/today-white-sox-history-january-222759919.html</link>
-<guid isPermaLink="false">d8e2b1c5f5de943e69a62264f6ac694d917fc8a307f4e49c463cf80ef0f14126</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:27:59 +0000</pubDate>
-<description>Good riddance, Brett Myers</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/9da3a93147f38a1d8a1b115b94f7eb26.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/9da3a93147f38a1d8a1b115b94f7eb26.jpg" medium="image"/>
-</item>
-<item>
-<title>“Does She Think She’s the First Woman To Train With NBA Trainers?”: Fans Roast Sophie Cunningham Over NBA vs. WNBA Training Comparison</title>
-<link>https://sports.yahoo.com/wnba/articles/does-she-think-she-first-222705284.html</link>
-<guid isPermaLink="false">bc4fca92a6e81bf127a659e857a046faf698b6c58272bf5bbf8e16edfe7fd845</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:27:05 +0000</pubDate>
-<description>Sophie Cunningham shared her experience working out with NBA trainer Drew Hanlen this offseason. After her one-year, $665,000 contract with the Indiana Fever ended, she is an unrestricted free agent until the franchise decides to renew her deal.</description>
-<enclosure url="https://media.zenfs.com/en/college_football_network_979/1415a21183497901198664ff5dc41946.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/college_football_network_979/1415a21183497901198664ff5dc41946.jpg" medium="image"/>
-</item>
-<item>
 <title>How Notre Dame fended off Iowa in Cotton Bowl, advanced to CFP semifinals</title>
 <link>https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF</link>
 <guid isPermaLink="false">ac28f1ab945f366f52773869a05647e9b094d164561c36a3a8b638851eca010b</guid>
@@ -200,28 +728,6 @@
 <description>CJ Carr threw 3 touchdown passes as Fighting Irish season continues to face Utah next in the Sugar Bowl.</description>
 <enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/GhBIyDwHmyUF_xPH8P0Qhi08a_1440x960.jpg" type="image/jpeg"/>
 <media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/GhBIyDwHmyUF_xPH8P0Qhi08a_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>NBA rumors: Nets insider drops hammer on Domantas Sabonis-Julius Randle trade with Kings</title>
-<link>https://sports.yahoo.com/nba/articles/nba-rumors-nets-insider-drops-222519042.html</link>
-<guid isPermaLink="false">04ff94359f2cadf3ab8c3496ba54b036e3b3f63fb89f883006b1c279d003c3cb</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:25:19 +0000</pubDate>
-<description>While reports have linked Sacramento Kings’ Domantas Sabonis to the Brooklyn Nets amid trade rumors for a potential Julius Randle swap, one source begs to differ. Randle had a positive outlook for the Nets , who lost to the Portland Blazers (132-118) before beating the Kings, 129-105, on Thursday. As for the Nets’ reported interest in trading […] The post NBA rumors: Nets insider drops hammer on Domantas Sabonis-Julius Randle trade with Kings appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/ea23b0567cf63c8cbbab5d7a5dfbfdd7.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/ea23b0567cf63c8cbbab5d7a5dfbfdd7.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Baylor helmet-stomping star transfers hours after viral moment in Texas Bowl</title>
-<link>https://sports.yahoo.com/college-football/articles/baylor-helmet-stomping-star-transfers-222505365.html</link>
-<guid isPermaLink="false">4ae57a54f9c857b3c4020000c16b43efb927409f04d6784033ed60e854d8bd1d</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:25:05 +0000</pubDate>
-<description>Gifford was one of eight players, four from each team, ejected for the melee.</description>
-<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/18cd4ce3b379c18d9b64f2b89a5af52d.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/18cd4ce3b379c18d9b64f2b89a5af52d.jpg" medium="image"/>
 </item>
 <item>
 <title>Littler beats Cross in thriller to set up Humphries showdown</title>
@@ -257,28 +763,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01152008/GettyImages-2311800746-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>Rams’ Myles Garrett gets injury status for Buccaneers matchup</title>
-<link>https://sports.yahoo.com/nfl/articles/rams-myles-garrett-gets-injury-222254556.html</link>
-<guid isPermaLink="false">50bb07c8fabd12795aa54646c7326efa82100696cc3f618bc4b20c8691caffd2</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:22:54 +0000</pubDate>
-<description>The Los Angeles Rams have endured an underwhelming season. They are hoping to end the ’26 campaign strong, but Los Angeles will reportedly be without star defender Myles Garrett on Sunday against the Tampa Bay Buccaneers due to a knee injury. “Rams star Myles Garrett is OUT against the Buccaneers on Sunday. He had swelling in his knee after last […] The post Rams’ Myles Garrett gets injury status for Buccaneers matchup appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/744e1a77475a466ed70faf174cfceeac.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/744e1a77475a466ed70faf174cfceeac.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Cougs receive good news to start 2027, returning four players</title>
-<link>https://sports.yahoo.com/college-football/articles/cougs-receive-good-news-start-222044848.html</link>
-<guid isPermaLink="false">49baca76def8d0d7aec234b046e0a83007ec3ba2229dd7c4d8c6c39acb0102d1</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:20:44 +0000</pubDate>
-<description>The clock striking midnight on December 31st and the 2026 calendar year closing couldn’t come soon enough for Washington State football. After a highly disappointing 3-9 campaign, the Cougars have been looking forward to turning the page and putting 2026 behind them since at least Halloween. Since the season officially ended with a win over […]</description>
-<enclosure url="https://media.zenfs.com/en/sb_nation_articles_115/8fd8643cb39be8097b308a97bb32f713.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sb_nation_articles_115/8fd8643cb39be8097b308a97bb32f713.jpg" medium="image"/>
-</item>
-<item>
 <title>Everton latest: Redknapp concerned after 'abysmal' performance at Leeds</title>
 <link>https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
 <guid isPermaLink="false">8376aaa1fae4542aca1718e5529669122e6a6f059559c6e700d5cd041bd943ff</guid>
@@ -290,81 +774,15 @@
 <media:content url="https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259" medium="image"/>
 </item>
 <item>
-<title>Alcaraz Gets 7.5, Pickford With 6 | Everton Players Rated In Tough Loss Vs Leeds United</title>
-<link>https://sports.yahoo.com/soccer/articles/alcaraz-gets-7-5-pickford-221900928.html</link>
-<guid isPermaLink="false">723845c175400fe0f6a5ab8318cd07afc73cd15baf4fd4f57970473871b7389d</guid>
-<source>Yahoo Sports</source>
+<title>Calvert-Lewin: Scoring against Everton was about more than football</title>
+<link>https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats</link>
+<guid isPermaLink="false">ed3c431d80c6c6c21b5b89e9c840d23d5f51869dc3a2f21180aece7fe41c48f9</guid>
+<source>Sky Sports Football</source>
 <category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:19:00 +0000</pubDate>
-<description>Everton faced off against Leeds United at Elland Road earlier tonight as they looked to secure all three points on the road in the Premier League. The Toffees made a slow start to the game and concede...</description>
-<enclosure url="https://media.zenfs.com/en/the_4th_official_articles_868/ec08d7d0cafc41da6ff0dbcf17489a47.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_4th_official_articles_868/ec08d7d0cafc41da6ff0dbcf17489a47.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthony Davis expected to make Warriors debut Saturday following blockbuster trade</title>
-<link>https://sports.yahoo.com/nba/articles/anthony-davis-expected-warriors-debut-221850598.html</link>
-<guid isPermaLink="false">43fc6c76b91db10a806c0bb6a81987c1ab57205a7d96da66a405c9deeccacadd</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:18:50 +0000</pubDate>
-<description>Golden State's new star acquisition will likely suit up on Saturday</description>
-<enclosure url="https://media.zenfs.com/en/the_big_lead_articles_114/7a5328b8b36926fc531e548c5987afa9.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/the_big_lead_articles_114/7a5328b8b36926fc531e548c5987afa9.jpg" medium="image"/>
-</item>
-<item>
-<title>Frank Lampard eyes Chelsea reunion with Tammy Abraham as Coventry target Aston Villa striker who has been told he can leave</title>
-<link>https://sports.yahoo.com/soccer/articles/frank-lampard-eyes-chelsea-reunion-221845661.html</link>
-<guid isPermaLink="false">571f986fa440b04f7e24a9f23f4e084ad6edac0a26e57b44ecbd25c35fab8cc0</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:18:45 +0000</pubDate>
-<description>Frank Lampard reportedly wants to be reunited with Tammy Abraham at Coventry City, with Aston Villa having told the striker he is free to leave in the January transfer window. The pair enjoyed a fruitful partnership at Chelsea, and the Sky Blues boss will hope Abraham can provide a much-needed boost as his side look to avoid an immediate return to the Championship.</description>
-<enclosure url="https://media.zenfs.com/en/goal_com_505/3a9bad180ac1ae27a96229b8951e91d5.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/goal_com_505/3a9bad180ac1ae27a96229b8951e91d5.jpg" medium="image"/>
-</item>
-<item>
-<title>How expensive are Texas football Rose Bowl tickets after rain-forced postponement?</title>
-<link>https://sports.yahoo.com/college-football/articles/expensive-texas-football-rose-bowl-221800927.html</link>
-<guid isPermaLink="false">cbf68a9249b24947b81a064c294d123015c65b4c6e0cfb40de75006b0760ff07</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:18:00 +0000</pubDate>
-<description>Texas football will now face Wake Forest at the Rose Bowl in Pasadena on Saturday, Jan. 2.</description>
-<enclosure url="https://media.zenfs.com/en/austin_american_statesman_hearst_articles_361/638b49595b462610bad954c6e02d5965.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/austin_american_statesman_hearst_articles_361/638b49595b462610bad954c6e02d5965.jpg" medium="image"/>
-</item>
-<item>
-<title>Miami’s 2027 Success Hinges On Five Young Stars Rising Now</title>
-<link>https://sports.yahoo.com/college-football/articles/miami-2027-success-hinges-five-221800032.html</link>
-<guid isPermaLink="false">40d2bd3e929b53f3a41e7a654978489bfe88502853b2fcd6dbe30d4cb6283852</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:18:00 +0000</pubDate>
-<description>Miami's 2027 season relies on five young players to fill big holes. Javian Mallory leads the way as the Canes look to bounce back from a tough loss.</description>
-<enclosure url="https://media.zenfs.com/en/sportswire_miami_241/9eb5bad7c8b6921f9b9455bb5e167b41.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sportswire_miami_241/9eb5bad7c8b6921f9b9455bb5e167b41.jpg" medium="image"/>
-</item>
-<item>
-<title>Investigation into killing of unarmed woman by police officer turned over to DA</title>
-<link>https://abcnews.com/US/investigation-killing-unarmed-woman-police-officer-turned-das/story?id=139301069</link>
-<guid isPermaLink="false">a7c371e771641303731440d4e7e99fe56370019d61a9f4a7b825c75b71dd94ac</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 01 Jan 2027 22:17:48 +0000</pubDate>
-<description>The investigation has been submitted to the Harney County District Attorney's Office "for review and consideration," Oregon State Police said in a news release.</description>
-<enclosure url="https://s.abcnews.com/images/US/katherine-timmerman--2-ht-jef-261224_1798128125429_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/katherine-timmerman--2-ht-jef-261224_1798128125429_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Alabama receiver Derek Meadows plans to enter the NCAA transfer portal</title>
-<link>https://sports.yahoo.com/college-football/articles/alabama-receiver-derek-meadows-plans-221714638.html</link>
-<guid isPermaLink="false">9b81813dcd8724179321cff35db56ac035d1f1b02d2e6afa145a8dba912026c5</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:17:14 +0000</pubDate>
-<description>Alabama receiver Derek Meadows plans to enter the NCAA transfer portal, according to a report from On3’s Hayes Fawcett and Pete Nakos. Meadows spent two years with the Crimson Tide. Meadows played a considerable number of snaps during his first season at Alabama in 2025. He played in 12 games and even started a contest. […]</description>
-<enclosure url="https://media.zenfs.com/en/on3_transfer_portal_articles_263/a8ca3b48223722dc06e551cf3b1b8ac4.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/on3_transfer_portal_articles_263/a8ca3b48223722dc06e551cf3b1b8ac4.jpg_up.jpg" medium="image"/>
+<pubDate>Fri, 01 Jan 2027 22:17:00 +0000</pubDate>
+<description>Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about "more than football" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.</description>
+<enclosure url="https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511" type="image/jpeg"/>
+<media:content url="https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511" medium="image"/>
 </item>
 <item>
 <title>Anthony Davis trade was a Warriors ‘dream/nightmare’ because of respect for Draymond Green</title>
@@ -389,50 +807,6 @@
 <media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824" medium="image"/>
 </item>
 <item>
-<title>Iowa tricked Notre Dame with penalty to execute beautiful fake punt in CFP</title>
-<link>https://sports.yahoo.com/college-football/articles/iowa-tricked-notre-dame-penalty-221453506.html</link>
-<guid isPermaLink="false">e90485b177d1dcc468de06fd66092d92c134c3fb212f96760da857a1c2094e7b</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:14:53 +0000</pubDate>
-<description>Iowa pulled off a bold fake punt after taking a delay-of-game penalty, but Notre Dame won the Cotton Bowl 34-21 to advance to the CFP semifinals.</description>
-<enclosure url="https://media.zenfs.com/en/ny_post_sports_articles_389/5db0a366532984454a5739cacfb67305.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/ny_post_sports_articles_389/5db0a366532984454a5739cacfb67305.jpg" medium="image"/>
-</item>
-<item>
-<title>Green Bay Packers: Matt LaFleur breaks silence on Kaleb Johnson benching amid Josh Jacobs uncertainty</title>
-<link>https://sports.yahoo.com/nfl/articles/green-bay-packers-matt-lafleur-221432139.html</link>
-<guid isPermaLink="false">d7adec61e400f91715802ea8468e0445970a8e17511efa195c08ee86bcd109eb</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:14:32 +0000</pubDate>
-<description>One could make the serious argument that the Green Bay Packers rushing offense was doomed to fail even before the 2026 NFL season began. When Josh Jacobs was arrested on charges of domestic violence, it was a foregone conclusion that he would miss significant time as a consequence, and he did. Prior to the start [...]</description>
-<enclosure url="https://media.zenfs.com/en/wi_sports_heroics_971/6ecfedf6c2f7769b9186a8b79b5a6abc.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/wi_sports_heroics_971/6ecfedf6c2f7769b9186a8b79b5a6abc.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>Lions rule out 2 key defensive players for crucial Bears matchup</title>
-<link>https://sports.yahoo.com/nfl/articles/lions-rule-2-key-defensive-221408023.html</link>
-<guid isPermaLink="false">def508f591ee22e51e1cc040c2c9e4ace0e1755328f425820f0545354b2c3990</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:14:08 +0000</pubDate>
-<description>The Detroit Lions’ defense started off the 2026-27 season in rough fashion, but has recovered to lead the league in sacks heading into Week 17’s clash in Chicago, prompting defensive coordinator Kelvin Sheppard to call out a Pro Bowl snub . Detroit has gotten star safeties Brian Branch and Kerby Joseph back in recent weeks, but both are expected to […] The post Lions rule out 2 key defensive players for crucial Bears matchup appeared first on ClutchPoints.</description>
-<enclosure url="https://media.zenfs.com/en/clutchpoints_articles_939/1534d34f6c3e6f8c393ef380010f428d.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/clutchpoints_articles_939/1534d34f6c3e6f8c393ef380010f428d.jpg_up.jpg" medium="image"/>
-</item>
-<item>
-<title>AEW Dynamite New Year’s Smash Live Results &amp; Highlights: Kyle Fletcher wins TNT Championship (Jan. 01, 2027)</title>
-<link>https://sports.yahoo.com/wrestling/articles/aew-dynamite-smash-live-results-174500533.html</link>
-<guid isPermaLink="false">045d19ea15430319d95f629fc3fa1533bb2d52168768045de7df5bc5caa82fc6</guid>
-<source>Yahoo Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 22:14:00 +0000</pubDate>
-<description>All Elite Wrestling kickstarts 2027 with AEW Dynamite: New Year’s Smash. The special episode of Dynamite airs live from Gateway […]</description>
-<enclosure url="https://media.zenfs.com/en/sportsnaut_articles_397/8243c3fafb1a4730c3f1e31dfa281b8e.jpg_up.jpg" type="image/jpeg"/>
-<media:content url="https://media.zenfs.com/en/sportsnaut_articles_397/8243c3fafb1a4730c3f1e31dfa281b8e.jpg_up.jpg" medium="image"/>
-</item>
-<item>
 <title>20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More</title>
 <link>https://variety.com/lists/best-movies-streaming-january-2027</link>
 <guid isPermaLink="false">3cdbba5e193daccf551a73111f971281b817d54bb975fcfbe49d42f1939d709a</guid>
@@ -444,7 +818,7 @@
 <media:content url="https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg" medium="image"/>
 </item>
 <item>
-<title>Georgia's Rasean Dinkins appears to celebrate interception with handcuff motion, 1 week after arrest</title>
+<title>Georgia's Rasean Dinkins celebrates interception with handcuff gesture, 1 week after arrest</title>
 <link>https://www.nytimes.com/athletic/7902745/2027/01/01/rasean-dinkins-celebration-georgia-byu-cfp</link>
 <guid isPermaLink="false">7cc7da7f6a39a1e17f4f76bf02d7478d183dd057414d37a7c29ec3032e00b004</guid>
 <source>The Athletic Sports</source>
@@ -565,17 +939,6 @@
 <media:content url="https://cdn.vanguardngr.com/wp-content/uploads/2027/01/Monsignor-Tobias-Alvares-da-Silva-1024x683.jpeg" medium="image"/>
 </item>
 <item>
-<title>NBA season live updates: Warriors introduce new star big man Anthony Davis</title>
-<link>https://www.nytimes.com/athletic/live-blogs/nba-news-live-updates-anthony-davis-draymond-green-trade/DF56Fwa9zsmf</link>
-<guid isPermaLink="false">314f6bd41f861071f8f083a76a5e017cec42badd76cf8cd133b5944ccbd58398</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 21:45:13 +0000</pubDate>
-<description>Follow along for all the latest as the 2026-27 NBA season continues.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_E4iw44DsLOQ8_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/DF56Fwa9zsmf_E4iw44DsLOQ8_1440x960.jpg" medium="image"/>
-</item>
-<item>
 <title>Kevin Stefanski feels 'really comfortable' with Falcons' decision to release James Pearce Jr.</title>
 <link>https://www.nytimes.com/athletic/7902663/2027/01/01/falcons-james-pearce-zadarius-smith-kevin-stefanski</link>
 <guid isPermaLink="false">5124343aa7fc114a002953870bca5ec3ce005a7fa81826547e83a26ffbd3331c</guid>
@@ -638,8 +1001,8 @@
 <category>sports</category>
 <pubDate>Fri, 01 Jan 2027 21:17:03 +0000</pubDate>
 <description>Find out how to watch the Texas Longhorns play the Wake Forest Demon Deacons, with time, TV channel and streaming information.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01161703/YzTCtkg.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01161703/YzTCtkg.jpg" medium="image"/>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01221027/saVaeXJ.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01221027/saVaeXJ.jpg" medium="image"/>
 </item>
 <item>
 <title>Warriors GM says Kristaps Porziņģis left team 'high and dry' with a 'lowbrow move'</title>
@@ -686,17 +1049,6 @@
 <media:content url="https://e2.365dm.com/27/01/1920x1080/skysports-darts-littler-cross_7445950.jpg?20270101211735" medium="image"/>
 </item>
 <item>
-<title>World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!</title>
-<link>https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace</link>
-<guid isPermaLink="false">278e8dc7c098473efbec95074a4b758468cc779de9f0013193e7178bf1d368bc</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 21:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e0.365dm.com/27/01/1920x1080/skysports-luke-littler-darts_7445952.jpg?20270101212502" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/27/01/1920x1080/skysports-luke-littler-darts_7445952.jpg?20270101212502" medium="image"/>
-</item>
-<item>
 <title>Jimoh Ibrahim’s Recall Does Not Mean Automatic Sacking, Says Ex-Envoy</title>
 <link>https://www.channelstv.com/2027/01/01/jimoh-ibrahims-recall-does-not-mean-automatic-sacking-says-ex-envoy</link>
 <guid isPermaLink="false">70906511ab3a3ebc7f92932430a9526e4673323357a4dd5b66afe6cf9b569cac</guid>
@@ -706,17 +1058,6 @@
 <description>The former envoy explained that a recall could be temporary or permanent, depending on the circumstances and the government's eventual decision. The post Jimoh Ibrahim’s Recall Does Not Mean Automatic Sacking, Says Ex-Envoy appeared first on Channels Television .</description>
 <enclosure url="https://www.channelstv.com/wp-content/uploads/2027/01/mqu0a8hl3fa.jpg" type="image/jpeg"/>
 <media:content url="https://www.channelstv.com/wp-content/uploads/2027/01/mqu0a8hl3fa.jpg" medium="image"/>
-</item>
-<item>
-<title>CFP semifinals first look: What to know about Notre Dame vs. Utah in the Sugar Bowl</title>
-<link>https://www.nytimes.com/athletic/7902586/2027/01/01/cfp-bracket-semifinals-schedule-bowls</link>
-<guid isPermaLink="false">41cad473a0841c5890850eff076e35452b020be8b9f5e2cb8e4796e24d3aa444</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 20:53:43 +0000</pubDate>
-<description>The first CFP semifinal is set with Utah taking on Notre Dame on Jan. 15. The Orange Bowl semifinal will be finalized Saturday.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01143841/2026-01-01T211407Z_2109717520_MT1USATODAY27916122_RTRMADP_3_NCAA-FOOTBALL-SUGAR-BOWL-MISSISSIPPI-AT-GEORGIA-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01143841/2026-01-01T211407Z_2109717520_MT1USATODAY27916122_RTRMADP_3_NCAA-FOOTBALL-SUGAR-BOWL-MISSISSIPPI-AT-GEORGIA-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>'Making a Murderer' subject gets life prison sentence commuted</title>
@@ -796,17 +1137,6 @@
 <media:content url="https://cdn.vanguardngr.com/wp-content/uploads/2025/04/United-Kingdom-UK-1024x576.jpg" medium="image"/>
 </item>
 <item>
-<title>US intel officials say Cuba is 'moving forward rapidly' with drone capabilities</title>
-<link>https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504</link>
-<guid isPermaLink="false">90590c1885c6a894920fdd9a918a1346c976d34dd4bb6deb79202bbb52aec1a8</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 01 Jan 2027 20:21:27 +0000</pubDate>
-<description>Top US intel officials told lawmakers Cuba's ability to threaten US interests remains, cited concern over it "moving forward rapidly" with developing drone capabilities.</description>
-<enclosure url="https://s.abcnews.com/images/International/cuba-30-gty-gmh-261228_1798474397384_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/International/cuba-30-gty-gmh-261228_1798474397384_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Plane Crash: Lawal mourns four XEJet crew members</title>
 <link>https://www.vanguardngr.com/2027/01/plane-crash-lawal-mourns-four-xejet-crew-members</link>
 <guid isPermaLink="false">d8ecc75df7f541f7e92e2e26f145221bb85a2b14cc6473ae790f9b72bd8ad914</guid>
@@ -840,15 +1170,15 @@
 <media:content url="https://cdn.vanguardngr.com/wp-content/uploads/2025/01/Nonye-Soludo-1024x610.jpeg" medium="image"/>
 </item>
 <item>
-<title>Warriors introduce Anthony Davis, who is expected to debut Saturday vs. Nets</title>
+<title>Will Warriors give Anthony Davis an extension? AD is not a 'rental,' GM says</title>
 <link>https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy</link>
 <guid isPermaLink="false">55d7b54be4188397201014bbb030acf1bdf5da3d80cc6cd285946e594a38401b</guid>
 <source>The Athletic Sports</source>
 <category>sports</category>
 <pubDate>Fri, 01 Jan 2027 20:08:57 +0000</pubDate>
 <description>Davis, acquired for Draymond Green, Moses Moody and Kristaps Porziņģis, is expected to practice Friday.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01144522/GettyImages-2309272387-scaled-e1798833117994.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01144522/GettyImages-2309272387-scaled-e1798833117994.jpg" medium="image"/>
+<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01194905/AP27001762934717-scaled.jpg" type="image/jpeg"/>
+<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01194905/AP27001762934717-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>Man Utd latest: Would you sell Amad to AC Milan? Have your say!</title>
@@ -871,17 +1201,6 @@
 <description>United Nigeria Airlines has disclosed that it will experience disruptions on some routes after three separate incidents within the past 72 hours. The post INCIDENTS: Passengers face possible disruptions as United Nigeria grounds three aircraft appeared first on Vanguard News .</description>
 <enclosure url="https://cdn.vanguardngr.com/wp-content/uploads/2026/02/United-Nigeria-Airlines-1024x461.jpeg" type="image/jpeg"/>
 <media:content url="https://cdn.vanguardngr.com/wp-content/uploads/2026/02/United-Nigeria-Airlines-1024x461.jpeg" medium="image"/>
-</item>
-<item>
-<title>'He enjoyed that!' - Humphries lands brilliant Big Fish vs Gilding</title>
-<link>https://www.skysports.com/watch/video/13629214/world-darts-championship-luke-humphries-lands-brilliant-big-fish-vs-andrew-gilding</link>
-<guid isPermaLink="false">a46c8ae2fdfdc07726931895298cdaf1135159440a9ac256397e68410b72f007</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 19:56:00 +0000</pubDate>
-<description>A brilliant Big Fish finish from Luke Humphries saw him claim the first leg of the third set against Andrew Gilding.</description>
-<enclosure url="https://e0.365dm.com/27/01/1920x1080/skysports-darts-humphries-gilding_7445908.jpg?20270101201448" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/27/01/1920x1080/skysports-darts-humphries-gilding_7445908.jpg?20270101201448" medium="image"/>
 </item>
 <item>
 <title>Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second</title>
@@ -948,17 +1267,6 @@
 <description>…Commences repair of affected aircraft …. Apologises to passengers for flight disruptions United Nigeria Airlines has revealed that it suffered read more United Nigeria airlines suffers bird strike, foreign object debris, ground incident in 3 days</description>
 <enclosure url="https://cdn.businessday.ng/wp-content/uploads/2026/01/United-Nigeria-Airlines-large.png" type="image/jpeg"/>
 <media:content url="https://cdn.businessday.ng/wp-content/uploads/2026/01/United-Nigeria-Airlines-large.png" medium="image"/>
-</item>
-<item>
-<title>Burnley match 2026 home win total with New Year's Day fightback</title>
-<link>https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788</link>
-<guid isPermaLink="false">ac5136dc16aebf38b3bc1569c427aa594edd12631ccbc10de2cdcff1c8ecd4df</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 19:20:00 +0000</pubDate>
-<description>Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.</description>
-<enclosure url="https://e2.365dm.com/27/01/1920x1080/skysports-burnley-sheffield-united_7445896.jpg?20270101194651" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/27/01/1920x1080/skysports-burnley-sheffield-united_7445896.jpg?20270101194651" medium="image"/>
 </item>
 <item>
 <title>Army denies assaulting pastors in Plateau</title>
@@ -1091,17 +1399,6 @@
 <description></description>
 <enclosure url="https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127" medium="image"/>
-</item>
-<item>
-<title>Leeds up to fourth after sweeping Everton aside LIVE!</title>
-<link>https://www.skysports.com/football/leeds-united-vs-everton/live/559629</link>
-<guid isPermaLink="false">31a88c89d6fdc2de452c103dd4f1ee082e61b0ddb648156f67d7fc5fb5260449</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 18:28:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e2.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445904.jpg?20270101200735" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445904.jpg?20270101200735" medium="image"/>
 </item>
 <item>
 <title>Bears to put Sam Roush on IR after TE played through lacerated kidney in win vs. Packers</title>
@@ -1467,17 +1764,6 @@
 <media:content url="https://variety.com/wp-content/uploads/2026/12/photos.jpg" medium="image"/>
 </item>
 <item>
-<title>UK staff in Iran temporarily withdrawn</title>
-<link>https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110</link>
-<guid isPermaLink="false">db8ff145879a227623f3a8f6e7c9a6ef9d3ca6c31b8aa1878161cec75887a5a1</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Fri, 01 Jan 2027 16:08:00 +0000</pubDate>
-<description>UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-tehran-iran_7428628.jpg?20261209110408" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-tehran-iran_7428628.jpg?20261209110408" medium="image"/>
-</item>
-<item>
 <title>New Year's fireworks from space | Space photo of the day for Jan. 1, 2027</title>
 <link>https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027</link>
 <guid isPermaLink="false">c4d0d57407b086276f7e8b52f726d76aacc95bc8b772543487f1801ae05af376</guid>
@@ -1500,17 +1786,6 @@
 <media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg" medium="image"/>
 </item>
 <item>
-<title>Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027</title>
-<link>https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027</link>
-<guid isPermaLink="false">85c450ac50dc9c4aa57f98d4748055a8ed377546fe899a45aa2f7739111c9992</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Fri, 01 Jan 2027 16:00:00 +0000</pubDate>
-<description>From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>Venus, Mars and Jupiter put on a show this January — here's when to see them</title>
 <link>https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them</link>
 <guid isPermaLink="false">a6c1da204bff0e5be70e5f1b8cd91fff322148f1d5ec0cdd7668e9ace8f1e295</guid>
@@ -1522,7 +1797,18 @@
 <media:content url="https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg" medium="image"/>
 </item>
 <item>
-<title>Smith storms past Anderson to set up semi-final with Joyce</title>
+<title>Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027</title>
+<link>https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027</link>
+<guid isPermaLink="false">85c450ac50dc9c4aa57f98d4748055a8ed377546fe899a45aa2f7739111c9992</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Fri, 01 Jan 2027 16:00:00 +0000</pubDate>
+<description>From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>Smith 'over the moon' to book debut World Championship semi-final</title>
 <link>https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals</link>
 <guid isPermaLink="false">169e49a93fe886e74c9f7e863616c5132af979450b9ab230a0f2fdb088d90256</guid>
 <source>Sky Sports Football</source>
@@ -1533,18 +1819,7 @@
 <media:content url="https://e0.365dm.com/27/01/1920x1080/skysports-darts-ross-smith_7445722.jpg?20270101165914" medium="image"/>
 </item>
 <item>
-<title>Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith</title>
-<link>https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog</link>
-<guid isPermaLink="false">99bfe3c56060869b3225bb2a965355b12f39ca87eb20a3030a1ac786d88e3b21</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 15:51:39 +0000</pubDate>
-<description>Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.</description>
-<enclosure url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_6PbXuxLcnKxU_1440x960.jpg" type="image/jpeg"/>
-<media:content url="https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_6PbXuxLcnKxU_1440x960.jpg" medium="image"/>
-</item>
-<item>
-<title>Teenager Knight scores four as Gloucester rout Bristol after delay</title>
+<title>Teenager Knight scores four as Gloucester rout Bristol after snow delay</title>
 <link>https://www.skysports.com/rugby-union/gloucester-vs-bristol/report/113871</link>
 <guid isPermaLink="false">eaa0d782d2be084b32235ec177a8cb9b84b0c3828bece53ff5910488e9dc01cb</guid>
 <source>Sky Sports Football</source>
@@ -1665,28 +1940,6 @@
 <media:content url="https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0da15a0f20ea381ff0582780841700a3" medium="image"/>
 </item>
 <item>
-<title>2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max</title>
-<link>https://www.polygon.com/onslaught-2026-streaming-release-hbo-max</link>
-<guid isPermaLink="false">9af4319418c722900f80075c41c1e378a804a40b5ac94594257e72a05b3566bb</guid>
-<source>Polygon</source>
-<category>gaming</category>
-<pubDate>Fri, 01 Jan 2027 15:00:21 +0000</pubDate>
-<description>Director Adam Wingard's most recent horror-thriller may still find its footing.</description>
-<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg" type="image/jpeg"/>
-<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg" medium="image"/>
-</item>
-<item>
-<title>FNF Prediction: A slow burner but Leeds to go marching on?</title>
-<link>https://www.skysports.com/football/news/11661/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football</link>
-<guid isPermaLink="false">81b961ed1f39846bb0b87209a2cb276473574c3e8548cd93ae57e760663360b1</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 15:00:00 +0000</pubDate>
-<description>Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .</description>
-<enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508" medium="image"/>
-</item>
-<item>
 <title>How to watch Devils vs. Ducks: TV channel and streaming options for January 1</title>
 <link>https://www.nytimes.com/athletic/7902314/2027/01/01/devils-vs-ducks-stream-how-to-watch-jan-1</link>
 <guid isPermaLink="false">974333bcb9cb064f08222e224f0aaeefabcd07010e5eb77b0285efec75aaf836</guid>
@@ -1753,28 +2006,6 @@
 <media:content url="https://e2.365dm.com/27/01/1920x1080/skysports-filip-hrgovic-boxing_7445647.jpg?20270101144025" medium="image"/>
 </item>
 <item>
-<title>How to Join the Vindictus: Defying Fate Open Beta Test</title>
-<link>https://www.polygon.com/vindictus-defying-fate-open-beta-details</link>
-<guid isPermaLink="false">109900ea725a0895c504c5b473ae53a384f27833bd5ddcb18fd4c8352c702e90</guid>
-<source>Polygon</source>
-<category>gaming</category>
-<pubDate>Fri, 01 Jan 2027 14:30:21 +0000</pubDate>
-<description>PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027.</description>
-<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg" type="image/jpeg"/>
-<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg" medium="image"/>
-</item>
-<item>
-<title>Ipswich latest: Caretaker Aluko has not lost belief in survival bid</title>
-<link>https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
-<guid isPermaLink="false">3cc768a75d5f215fc98461a8ae2694528638edca38f421f64c41e33df8b3494c</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 14:27:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123" medium="image"/>
-</item>
-<item>
 <title>US intelligence did not believe there was imminent threat from Cuban drones before airstrike</title>
 <link>https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086</link>
 <guid isPermaLink="false">ce4e2463d5890ab189a01a91b4d7d765825df238d6eb849f98808d41f7d6dc3e</guid>
@@ -1828,17 +2059,6 @@
 <description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" medium="image"/>
-</item>
-<item>
-<title>BG3's Romances Finally Get a Fan-Demanded Update After 3 Years</title>
-<link>https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits</link>
-<guid isPermaLink="false">ce82d8f50482898ee84692bc540e464abf5b350f70a1f5cd6c3542c90fbe1719</guid>
-<source>Polygon</source>
-<category>gaming</category>
-<pubDate>Fri, 01 Jan 2027 14:00:21 +0000</pubDate>
-<description>Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines.</description>
-<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg" type="image/jpeg"/>
-<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg" medium="image"/>
 </item>
 <item>
 <title>Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs</title>
@@ -1984,28 +2204,6 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01022546/GettyImages-2312454534-scaled-e1798814574563.jpg" medium="image"/>
 </item>
 <item>
-<title>Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)</title>
-<link>https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827</link>
-<guid isPermaLink="false">030d221ddda0146c2e38e0f77d9eea48502fedfe0948b8d4506027e8e2942238</guid>
-<source>Variety</source>
-<category>entertainment</category>
-<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
-<description>Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At Tribeca, the jury gave […]</description>
-<enclosure url="https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg" type="image/jpeg"/>
-<media:content url="https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg" medium="image"/>
-</item>
-<item>
-<title>Full Moon names for 2027 — When to see them and how they got their names</title>
-<link>https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names</link>
-<guid isPermaLink="false">025d3ed1f64121d8752b79ebc3f99e83742da19717fc3008e5badcc4980afae3</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
-<description>From the Wolf Moon to the Cold Moon, discover the origins of each full moon's name and when to see them in 2027.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>Meet the new tech laws of 2027</title>
 <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
 <guid isPermaLink="false">739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4</guid>
@@ -2037,6 +2235,28 @@
 <description>A "relict branch" of the squid family tree bulked up in a new environment.</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)</title>
+<link>https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827</link>
+<guid isPermaLink="false">030d221ddda0146c2e38e0f77d9eea48502fedfe0948b8d4506027e8e2942238</guid>
+<source>Variety</source>
+<category>entertainment</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At Tribeca, the jury gave […]</description>
+<enclosure url="https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg" type="image/jpeg"/>
+<media:content url="https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg" medium="image"/>
+</item>
+<item>
+<title>Full Moon names for 2027 — When to see them and how they got their names</title>
+<link>https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names</link>
+<guid isPermaLink="false">025d3ed1f64121d8752b79ebc3f99e83742da19717fc3008e5badcc4980afae3</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>From the Wolf Moon to the Cold Moon, discover the origins of each full moon's name and when to see them in 2027.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>Teenager in court charged with murder of boy, 17, found stabbed</title>
@@ -2204,15 +2424,15 @@
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31105216/2026-12-27T174048Z_861484545_MT1USATODAY30666173_RTRMADP_3_NEW-ENGLAND-PATRIOTS-QUARTERBACK-TOMMY-DEVITO-16-RUNS-ONTO-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>This Family Started Posting Comedy Videos on TikTok During the Pandemic. Now They Run a Family-Owned, 7-Figure Business.</title>
-<link>https://www.entrepreneur.com/building-a-business/this-family-started-posting-comedy-videos-on-tiktok-during-the-pandemic-now-they-run-a-family-owned-7-figure-business</link>
-<guid isPermaLink="false">e60b0adf06137133f096b5e4a3031253c7d2279872cf23dd5353b0a79a2cc18c</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
-<description>Some say don't work with family. Zoya Garg and her family say otherwise. Here's how they built a seven-figure media company.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/garg-family-.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/garg-family-.jpg" medium="image"/>
+<title>US school group that educates children using AI prepares to open London branch</title>
+<link>https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london</link>
+<guid isPermaLink="false">3a6165930d96738809de39d8f73791b4a305052f1220da7c887d78a1914036bd</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 12:00:19 +0000</pubDate>
+<description>Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e04c62fdbddcccd40170e805f62094" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e04c62fdbddcccd40170e805f62094" medium="image"/>
 </item>
 <item>
 <title>Hyte Y50 Review: A PC Case With Endless Aura</title>
@@ -2224,6 +2444,17 @@
 <description>Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.</description>
 <enclosure url="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" medium="image"/>
+</item>
+<item>
+<title>This Family Started Posting Comedy Videos on TikTok During the Pandemic. Now They Run a Family-Owned, 7-Figure Business.</title>
+<link>https://www.entrepreneur.com/building-a-business/this-family-started-posting-comedy-videos-on-tiktok-during-the-pandemic-now-they-run-a-family-owned-7-figure-business</link>
+<guid isPermaLink="false">e60b0adf06137133f096b5e4a3031253c7d2279872cf23dd5353b0a79a2cc18c</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+<description>Some say don't work with family. Zoya Garg and her family say otherwise. Here's how they built a seven-figure media company.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/garg-family-.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/garg-family-.jpg" medium="image"/>
 </item>
 <item>
 <title>Savion Williams isn’t just a gadget player anymore. That’s great news for the Packers in 2027</title>
@@ -2424,72 +2655,6 @@
 <media:content url="https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg" medium="image"/>
 </item>
 <item>
-<title>NBA highlights of the month: Donovan Mitchell's nutmeg and Victor Wembanyama's slam</title>
-<link>https://www.nytimes.com/athletic/7892969/2027/01/01/nba-highlights-best-plays-donovan-mitchell-victor-wembanyama</link>
-<guid isPermaLink="false">2d5b240c9deb00cf1f938602c126ba0d5216800c2a7643dc3b232a97f6ad7767</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 11:05:31 +0000</pubDate>
-<description>December gave us game winners and monster jams. Let's relive the best of the best.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/27190808/GettyImages-2308933470-1-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/27190808/GettyImages-2308933470-1-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Eagles rookie QB Cole Payton has impressed in practice. Will he get his shot vs. 49ers?</title>
-<link>https://www.nytimes.com/athletic/7901003/2027/01/01/eagles-cole-payton-rookie-quarterback-nick-sirianni</link>
-<guid isPermaLink="false">e394616b2f1fac2fbe63cf6879b76c09c3da251bdb57cf4aae5285915b82a482</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 11:00:53 +0000</pubDate>
-<description>The fifth-round pick has earned a reputation as a playmaker on the scout team. With two games left, could he make his NFL debut?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31215823/GettyImages-2311808521-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31215823/GettyImages-2311808521-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Are these Dan Quinn's last days in Washington? It's not as cut-and-dried as it seems</title>
-<link>https://www.nytimes.com/athletic/7896142/2027/01/01/dan-quinn-washington-commanders-future-decision</link>
-<guid isPermaLink="false">298b3220ba5d9317580e36a6dd31f9cda18f1e45f729c8c98c1444863f1e3b55</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 11:00:51 +0000</pubDate>
-<description>Quinn's team, warts and all, is still in the fight and still has a chance.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31162445/GettyImages-2306586814-scaled-e1798752354698.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31162445/GettyImages-2306586814-scaled-e1798752354698.jpg" medium="image"/>
-</item>
-<item>
-<title>Meet the man who earned Pat Riley's trust and built the Heat into a global brand</title>
-<link>https://www.nytimes.com/athletic/7806321/2027/01/01/miami-heat-mccullough-pat-riley-vice-city</link>
-<guid isPermaLink="false">fe6f35c5665e76f54ef2ff9e8be1fce8fd0eb8e4b1f5833ec26836eaa19ef43a</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 11:00:40 +0000</pubDate>
-<description>Michael McCullough had 20 pages of ideas to turn the Heat into Florida's team. He's spent the past 30 years making his dream a reality.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/11/23105058/IMG_0285-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/11/23105058/IMG_0285-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>How much should Josh Allen, Bills starters play vs. Dolphins with No. 1 seed in reach?</title>
-<link>https://www.nytimes.com/athletic/7901260/2027/01/01/bills-dolphins-josh-allen-starters-afc-no-1-seed-prediction</link>
-<guid isPermaLink="false">b919231df9f61c2e4b421d2c43d4a2e23281d79427ae36d0c422b15b11459023</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 11:00:32 +0000</pubDate>
-<description>The Bills could clinch the AFC's top seed before kickoff Sunday. How would that change Joe Brady's approach against Miami?</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31195653/GettyImages-2310745567-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31195653/GettyImages-2310745567-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>The 50 Most Anticipated Games of 2027</title>
-<link>https://www.polygon.com/most-anticipated-games-2027</link>
-<guid isPermaLink="false">c56b0dc1be638a6a963c47d7ec0879db8dd4ef7e4a32f83f9d9f547a4f766e20</guid>
-<source>Polygon</source>
-<category>gaming</category>
-<pubDate>Fri, 01 Jan 2027 11:00:21 +0000</pubDate>
-<description>The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.</description>
-<enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg" type="image/jpeg"/>
-<media:content url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg" medium="image"/>
-</item>
-<item>
 <title>Secondhand electronics marketplaces boomed in 2026 as device prices soared</title>
 <link>https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics</link>
 <guid isPermaLink="false">2f5662b0c3b1515ded1bd4babb81e326bcfe776b5f68feaed6ae4f15ffca3f9e</guid>
@@ -2501,17 +2666,6 @@
 <media:content url="https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b69560f50b1beaf315d87f1284807e7c" medium="image"/>
 </item>
 <item>
-<title>Behind the scenes of the Bengals' cigar smoke-filled AFC North title celebration</title>
-<link>https://www.nytimes.com/athletic/7902150/2027/01/01/bengals-afc-north-champs-ravens-playoffs</link>
-<guid isPermaLink="false">23ea63caf2626f7e50193cbbda25f80bba9aa5c9c4136368d3fc17d242970b9e</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 10:55:59 +0000</pubDate>
-<description>The game was tighter than the Bengals would have liked, but the result was the sweet end to a three-year playoff drought.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01040455/2027-01-01T054552Z_695170265_MT1USATODAY30695682_RTRMADP_3_CINCINNATI-BENGALS-QUARTERBACK-JOE-BURROW-9-PUMPS-UP-THE-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01040455/2027-01-01T054552Z_695170265_MT1USATODAY30695682_RTRMADP_3_CINCINNATI-BENGALS-QUARTERBACK-JOE-BURROW-9-PUMPS-UP-THE-scaled.jpg" medium="image"/>
-</item>
-<item>
 <title>England to host Ireland, France and Italy ahead of 2027 Rugby World Cup</title>
 <link>https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup</link>
 <guid isPermaLink="false">b37e2422458acac042dc7d21a7fa4c5bee9f05eb3e608be717772495f4134b59</guid>
@@ -2521,28 +2675,6 @@
 <description>England will play three home fixtures against Ireland, France and Italy at the Allianz Stadium later this year as part of their preparations for the 2027 Men's Rugby World Cup in Australia.</description>
 <enclosure url="https://e0.365dm.com/27/01/1920x1080/skysports-maro-itoje-england_7445571.jpg?20270101155347" type="image/jpeg"/>
 <media:content url="https://e0.365dm.com/27/01/1920x1080/skysports-maro-itoje-england_7445571.jpg?20270101155347" medium="image"/>
-</item>
-<item>
-<title>Rangers are interested in Nikita Kucherov, but it might make more sense to wait</title>
-<link>https://www.nytimes.com/athletic/7901990/2027/01/01/rangers-nikita-kucherov-trade-free-agent-lightning</link>
-<guid isPermaLink="false">5cb1ce50cf52c535237d01cea4d8ca4e1d3ccdba9796b0a25931092808f5b7f9</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 10:45:58 +0000</pubDate>
-<description>The rising Rangers know they might be better served to target a star wing in free agency.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01013701/GettyImages-2298327591-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2027/01/01013701/GettyImages-2298327591-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Lions look to overcome injuries vs. Bears with NFC North title on the line</title>
-<link>https://www.nytimes.com/athletic/7901327/2027/01/01/lions-bears-week-17-preview-injuries-nfc-north-title</link>
-<guid isPermaLink="false">1de248e650da56c1e205c7c0a3c48e784acee1b6daecc4526c06352e8a57571a</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 10:45:54 +0000</pubDate>
-<description>A banged-up Lions roster will likely need an MVP-level effort from Jahmyr Gibbs to win Sunday's pivotal divisional matchup.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31192741/GettyImages-2307026197-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31192741/GettyImages-2307026197-scaled.jpg" medium="image"/>
 </item>
 <item>
 <title>The 17 Best EVs Coming in 2027</title>
@@ -2600,15 +2732,15 @@
 <media:content url="https://static01.nyt.com/images/2026/01/01/multimedia/01cli-disaster-aid-flbp/01cli-disaster-aid-flbp-mediumSquareAt3X.jpg" medium="image"/>
 </item>
 <item>
-<title>How A.I. Coaxes Us to Turn Our Brains Off</title>
-<link>https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html</link>
-<guid isPermaLink="false">70da652c0b73bf4ebdd153d2bbde341069f1e04043d7f5b40916a65a90f9daf0</guid>
-<source>New York Times Science</source>
-<category>science</category>
-<pubDate>Fri, 01 Jan 2027 10:00:25 +0000</pubDate>
-<description>The alarming consequences of offloading our cognitive tasks to machines.</description>
-<enclosure url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg" medium="image"/>
+<title>How to Start (and Keep) a Healthy Habit (2027)</title>
+<link>https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit</link>
+<guid isPermaLink="false">7b091dbaf06110347804d87012cb40dd655e457531b33771ddb79ab53f5d0063</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
+<description>Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.</description>
+<enclosure url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" medium="image"/>
 </item>
 <item>
 <title>Why the 2027 total solar eclipse will be especially spectacular</title>
@@ -2620,17 +2752,6 @@
 <description>Millions of people across Spain, North Africa and the Arabian peninsula will look to the sky on 2 August 2027 for what is expected to be a truly exceptional total solar eclipse</description>
 <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322774106.jpg" type="image/jpeg"/>
 <media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322774106.jpg" medium="image"/>
-</item>
-<item>
-<title>How to Start (and Keep) a Healthy Habit (2027)</title>
-<link>https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit</link>
-<guid isPermaLink="false">7b091dbaf06110347804d87012cb40dd655e457531b33771ddb79ab53f5d0063</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
-<description>Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.</description>
-<enclosure url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: New York rings in the New Year with ball drop and fireworks</title>
@@ -2765,17 +2886,6 @@
 <media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI323627044.jpg" medium="image"/>
 </item>
 <item>
-<title>Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit</title>
-<link>https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave</link>
-<guid isPermaLink="false">bb301bf88a10be2da986bbacae41f125e01defc0866a3d8e461d3275cd8ad737</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 01 Jan 2027 08:45:27 +0000</pubDate>
-<description>Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could "overcome all obstacles" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Iran earlier denied US claims that it sent attack drones and military advisers to Cuba.</description>
-<enclosure url="https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg" medium="image"/>
-</item>
-<item>
 <title>Trump reignites trade war by raising tariffs on Canadian cars and auto parts</title>
 <link>https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038</link>
 <guid isPermaLink="false">946baedcd0294954141e44482a6f717ebd0234ea9dfa67b5486eacafa1f2c201</guid>
@@ -2785,17 +2895,6 @@
 <description>US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.</description>
 <enclosure url="https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535" medium="image"/>
-</item>
-<item>
-<title>Bengals clinch AFC North title as Chase dominates the Ravens</title>
-<link>https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens</link>
-<guid isPermaLink="false">b65d31caaea4fb6534c2c7ec391b4589e518dfec1812fa4e9a28707af6ebf39d</guid>
-<source>Sky Sports Football</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 07:12:00 +0000</pubDate>
-<description>The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touchdown passes.</description>
-<enclosure url="https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750" type="image/jpeg"/>
-<media:content url="https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750" medium="image"/>
 </item>
 <item>
 <title>When are F1 teams launching 2027 cars and liveries?</title>
@@ -3073,17 +3172,6 @@
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&amp;h=1813&amp;fit=clip" medium="image"/>
 </item>
 <item>
-<title>Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset?</title>
-<link>https://www.nytimes.com/athletic/7899650/2027/01/01/georgia-byu-result-score-peach-bowl</link>
-<guid isPermaLink="false">00b840400b829d570d4ed3d352ec1bbe285a972ca42e014b0a76a288a5b7867d</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Fri, 01 Jan 2027 05:03:12 +0000</pubDate>
-<description>Top-seeded Georgia is a 17.5-point favorite, but BYU shouldn’t be in awe when it takes the field in Atlanta.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31114934/GettyImages-2308450645-1-scaled-e1798735812822.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31114934/GettyImages-2308450645-1-scaled-e1798735812822.jpg" medium="image"/>
-</item>
-<item>
 <title>Texas vs. Wake Forest expert predictions: Why two of our three experts are picking an upset</title>
 <link>https://www.nytimes.com/athletic/7901080/2027/01/01/texas-wake-forest-result-score-rose-bowl</link>
 <guid isPermaLink="false">5f7de73368725ee97a0638d6b2fd06392624567a1105b065a712d1669e7e00dc</guid>
@@ -3115,17 +3203,6 @@
 <description>Welcome to Connections: Sports Edition Coach — a spot to gather clues and discuss (and share) scores.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31224914/01012027_ConnectionsCoach830-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31224914/01012027_ConnectionsCoach830-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>The year ahead: What the world can expect in 2027</title>
-<link>https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027</link>
-<guid isPermaLink="false">7ecc4af3fe66f2497bf373146e79670b18928735df15d6196215a5a825e0b81a</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
-<description>2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg" medium="image"/>
 </item>
 <item>
 <title>2027 and Still Counting</title>
@@ -3324,17 +3401,6 @@
 <description>The Seattle defensive lineman said he was "pissed off" when he learned he had not made the NFC's Pro Bowl team.</description>
 <enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31165425/GettyImages-2311716502-scaled.jpg" type="image/jpeg"/>
 <media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31165425/GettyImages-2311716502-scaled.jpg" medium="image"/>
-</item>
-<item>
-<title>Federal panel approves Trump's D.C. golf course plans and advances other pet projects</title>
-<link>https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval</link>
-<guid isPermaLink="false">6317cb3f661d5258d180e08c9cbf6a879cee3b03c10496576d7903f1731412e5</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Thu, 31 Dec 2026 23:16:36 +0000</pubDate>
-<description>A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg" medium="image"/>
 </item>
 <item>
 <title>Maple Leafs GM John Chayka takes responsibility in letter to season-ticket holders</title>
@@ -3568,28 +3634,6 @@
 <media:content url="https://s.abcnews.com/images/US/wirestory_59aaebb9d685e8430e868fcea552f87e_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Everton given permission to hold talks with Espanyol's Roberto Fernandez</title>
-<link>https://www.nytimes.com/athletic/7897024/2026/12/31/everton-roberto-fernandez-transfer-talks-release-clause</link>
-<guid isPermaLink="false">7bdb8dface17f722d4967ca562814f3ad9296b90f3b849ad01fa8a322430cbd8</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 18:44:16 +0000</pubDate>
-<description>Everton have matched the forward's release clause but Fernandez has interest from other clubs and must make a decision on his future.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/29174407/GettyImages-2298647780-scaled-e1798584296469.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/29174407/GettyImages-2298647780-scaled-e1798584296469.jpg" medium="image"/>
-</item>
-<item>
-<title>Lakers sale to Kushner group advances as Jeanie Buss agrees to drop suit against family</title>
-<link>https://www.nytimes.com/athletic/7900780/2026/12/31/los-angeles-lakers-sale-agreement-kushner-buss-family</link>
-<guid isPermaLink="false">864a274f5ae4525fe3fc4aac45816dbc0a4ab8866a0b2bb145b244f4c2c6a9ff</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 18:29:33 +0000</pubDate>
-<description>Josh Kushner, according to sources, will replace Buss as governor once the the NBA’s Board of Governors approves the deal.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31123306/GettyImages-2306153163-scaled.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/31123306/GettyImages-2306153163-scaled.jpg" medium="image"/>
-</item>
-<item>
 <title>End of the payphone? BT to scrap charges at all 10,000 UK phone boxes</title>
 <link>https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes</link>
 <guid isPermaLink="false">4943a2829c97a6f50da48d729c1fbe3c8cdc5590982de0f80dd09bec70b2f981</guid>
@@ -3612,17 +3656,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg" medium="image"/>
 </item>
 <item>
-<title>Jerry Jones says Cowboys coach Brian Schottenheimer has 'done an outstanding job'</title>
-<link>https://www.nytimes.com/athletic/7901010/2026/12/31/dallas-cowboys-jerry-jones-brian-schottenheimer-future</link>
-<guid isPermaLink="false">b3aac9cb609c9f6c61c15303318875573934d4310d833f6a3e14bba3eae7e5fe</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 18:00:11 +0000</pubDate>
-<description>Brian Schottenheimer has a 12-19-1 overall record as Cowboys coach.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20192745/GettyImages-2310922316.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/20192745/GettyImages-2310922316.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: How to build healthy habits in 2027</title>
 <link>https://abcnews.com/video/139284294</link>
 <guid isPermaLink="false">f18f272ef96f6b076ea043dc08ad1f4df4a0eb70085694b5a24a21e520765a5e</guid>
@@ -3632,17 +3665,6 @@
 <description>Author and clinical neuroscientist Dr. Caroline Leaf shares tips on how to get motivated to build a healthier you in the new year.</description>
 <enclosure url="https://s.abcnews.com/images/US/261231_abcnl_12p_leaf_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/261231_abcnl_12p_leaf_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Real Madrid's Endrick facing up to five months out with foot injury</title>
-<link>https://www.nytimes.com/athletic/7901013/2026/12/31/endrick-injury-real-madrid-five-months</link>
-<guid isPermaLink="false">7df1e7567b284a29c12900ff62af168f895c47c5dc4b34febfd20ea926a51302</guid>
-<source>The Athletic Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 17:47:58 +0000</pubDate>
-<description>The Brazilian is set to be sidelined for between three and five months with a fractured metatarsal, sources said.</description>
-<enclosure url="https://static01.nyt.com/athletic/uploads/wp/2026/12/03085632/GettyImages-2303333659-scaled-e1796306218219.jpg" type="image/jpeg"/>
-<media:content url="https://static01.nyt.com/athletic/uploads/wp/2026/12/03085632/GettyImages-2303333659-scaled-e1796306218219.jpg" medium="image"/>
 </item>
 <item>
 <title>5 free diagnostic apps any PC owner can use</title>
@@ -3964,17 +3986,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'</title>
-<link>https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century</link>
-<guid isPermaLink="false">700de177cb5abb217ee0c45c7db8d1439f59bf99d1333ea95dbb656c99762c03</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
-<description>Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>2026: a year in art on The Verge</title>
 <link>https://www.theverge.com/tech/1063368/art-2026-best</link>
 <guid isPermaLink="false">168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603</guid>
@@ -3995,6 +4006,17 @@
 <description>The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.</description>
 <enclosure url="https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg" medium="image"/>
+</item>
+<item>
+<title>15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'</title>
+<link>https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century</link>
+<guid isPermaLink="false">700de177cb5abb217ee0c45c7db8d1439f59bf99d1333ea95dbb656c99762c03</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<description>Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>Ruby 4.1.0 addresses the RAMpocalypse</title>
@@ -4063,39 +4085,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Fulham latest: 'We have enough to beat drop', says Arbeloa</title>
-<link>https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
-<guid isPermaLink="false">0bbb106cf200acad9a044839935aeacac0b049b21a23f05d4ba267368ed69d5b</guid>
-<source>Sky Sports Premier League</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855" type="image/jpeg"/>
-<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855" medium="image"/>
-</item>
-<item>
-<title>How Pochettino has reawakened Man Utd's difference-makers</title>
-<link>https://news.sky.com/story/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears-13628859</link>
-<guid isPermaLink="false">b9af92413419e66d842205597721e06a5e19c267051990ce796566de92842efe</guid>
-<source>Sky News Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
-<description>Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451" medium="image"/>
-</item>
-<item>
-<title>Dowman signs first professional Arsenal contract after turning 17</title>
-<link>https://news.sky.com/story/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17-13628835</link>
-<guid isPermaLink="false">4bf2498f6efc3b89cde0c25dc9b54cae531ef66183b3726600aae5caaf61b3c3</guid>
-<source>Sky News Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
-<description>Max Dowman has signed a long-term professional contract with Arsenal after turning 17.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424" medium="image"/>
-</item>
-<item>
 <title>2026’s biggest power play</title>
 <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
 <guid isPermaLink="false">f1ae40b8f953705dd003e95f19dd7923a3d6189b43100148be6ebc69bfb1417e</guid>
@@ -4116,6 +4105,28 @@
 <description>At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Fulham latest: 'We have enough to beat drop', says Arbeloa</title>
+<link>https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights</link>
+<guid isPermaLink="false">0bbb106cf200acad9a044839935aeacac0b049b21a23f05d4ba267368ed69d5b</guid>
+<source>Sky Sports Premier League</source>
+<category>sports</category>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855" type="image/jpeg"/>
+<media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855" medium="image"/>
+</item>
+<item>
+<title>How Pochettino has reawakened Man Utd's difference-makers</title>
+<link>https://news.sky.com/story/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears-13628859</link>
+<guid isPermaLink="false">b9af92413419e66d842205597721e06a5e19c267051990ce796566de92842efe</guid>
+<source>Sky News Sports</source>
+<category>sports</category>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description>Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451" medium="image"/>
 </item>
 <item>
 <title>Why Dubai’s World Sports Summit Could Be a Defining Event for Global Sports</title>
@@ -4206,17 +4217,6 @@
 <media:content url="https://www.bellanaija.com/wp-content/uploads/2026/11/1000252721-e1795673571420.jpg" medium="image"/>
 </item>
 <item>
-<title>Travel through cosmic time with the best astronomy images of 2026</title>
-<link>https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026</link>
-<guid isPermaLink="false">d198291de5c919bbef66f233c1da2cca9a5a0919fbc8fdc06222088748c38bec</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
-<description>Let's take a cosmic walk down memory lane.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’</title>
 <link>https://www.wired.com/story/expired-tired-wired-prediction-markets-perps</link>
 <guid isPermaLink="false">284f3e0319de3f70d73e00cc813eae005f5d753bd43d03e821112b1948670436</guid>
@@ -4237,6 +4237,17 @@
 <description>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.</description>
 <enclosure url="https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg" medium="image"/>
+</item>
+<item>
+<title>Travel through cosmic time with the best astronomy images of 2026</title>
+<link>https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026</link>
+<guid isPermaLink="false">d198291de5c919bbef66f233c1da2cca9a5a0919fbc8fdc06222088748c38bec</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+<description>Let's take a cosmic walk down memory lane.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>US lists which cybersecurity standards are most at risk from AI cracking</title>
@@ -4327,6 +4338,17 @@
 <media:content url="https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50ad58a1357df84c8909c13174c8ce3d" medium="image"/>
 </item>
 <item>
+<title>Mary Bell, who killed two young boys when she was aged 10, dies</title>
+<link>https://news.sky.com/story/child-killer-mary-bell-dies-13628851</link>
+<guid isPermaLink="false">fac91f5aa81c7d9d41b2a86d5f2f1d8478d9e19730f41ac7ad1b83124b3f1330</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Thu, 31 Dec 2026 09:44:00 +0000</pubDate>
+<description>Child killer Mary Bell has died, Sky News understands.</description>
+<enclosure url="https://e3.365dm.com/24/09/1920x1080/skynews-mary-bell-murder_6696236.jpg?20261231200651" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/24/09/1920x1080/skynews-mary-bell-murder_6696236.jpg?20261231200651" medium="image"/>
+</item>
+<item>
 <title>From Lagos to Abuja, Celebrating Italian Wines, Cocktails and the Art of Aperitivo in Nigeria</title>
 <link>https://www.bellanaija.com/2026/12/italian-wines-aperitivo</link>
 <guid isPermaLink="false">71e8b00d89a5a60ee010e70d39a00906284ae1ef0a17586b42cdca92c46a63ef</guid>
@@ -4347,17 +4369,6 @@
 <description>Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028</description>
 <enclosure url="https://image.theregister.com/?imageId=5316470&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316470&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>'Not acceptable' - Carra critical of Liverpool despite comeback at Villa</title>
-<link>https://news.sky.com/story/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side-13628842</link>
-<guid isPermaLink="false">e743c23b0e1f66ee35628ef8dc293cf48bf351ef30181c55529f1c0bc70df1a0</guid>
-<source>Sky News Sports</source>
-<category>sports</category>
-<pubDate>Thu, 31 Dec 2026 09:10:00 +0000</pubDate>
-<description>Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156" medium="image"/>
 </item>
 <item>
 <title>The best new science-fiction books of January 2027</title>
@@ -4666,17 +4677,6 @@
 <description>Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?</description>
 <enclosure url="https://image.theregister.com/?imageId=5318640&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318640&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments</link>
-<guid isPermaLink="false">8a03f3365657102c4f3af4259fe83690b3f5a81aed53ced3012770b325607edb</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 19:53:28 +0000</pubDate>
-<description>Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d842c3fbfc798d3e0fce0320081aa9ba" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d842c3fbfc798d3e0fce0320081aa9ba" medium="image"/>
 </item>
 <item>
 <title>NASA’s Artemis III Short Stack Tanking Test Countdown Explained</title>
@@ -5064,17 +5064,6 @@
 <media:content url="https://image.theregister.com/?imageId=1683874&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>If Congress wants to take on tech in 2027, it has plenty of homework to copy</title>
-<link>https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy</link>
-<guid isPermaLink="false">483eb7ba874e632ee56d8a7226fb3826a4d40df4f18282c5bace13797044d632</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:00:53 +0000</pubDate>
-<description>There's no shame in borrowing Europe's legislative roadmap.</description>
-<enclosure url="https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg" medium="image"/>
-</item>
-<item>
 <title>Customers paid the price for smart gadget companies’ growing pains in 2026</title>
 <link>https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026</link>
 <guid isPermaLink="false">555d7c049c588a558ae80501a077ee3ba4f6b691c564d21802addf6710598359</guid>
@@ -5095,17 +5084,6 @@
 <description>Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/kEwH8YDfCYSq7PGBQ6YgmF-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/kEwH8YDfCYSq7PGBQ6YgmF-1920-80.jpg" medium="image"/>
-</item>
-<item>
-<title>Grado GW200 review: Open-back sound that sizzles, with the usual caveats</title>
-<link>https://www.engadget.com/2359214/grado-gw200-review</link>
-<guid isPermaLink="false">0a2624ab2894024f9218547d95c0452d1944407db74ba2b949dd3c47b7de6640</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-<description>The GW200's open-back design delivers a rare "in the room" feel without wires, as long as you don't mind everyone else hearing it too.</description>
-<enclosure url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" medium="image"/>
 </item>
 <item>
 <title>England to consider batting Root at No 3 in third Test</title>
@@ -5196,28 +5174,6 @@
 <media:content url="https://www.bellanaija.com/wp-content/uploads/2026/11/IMG_1335-scaled.jpeg" medium="image"/>
 </item>
 <item>
-<title>From Hubble to Roman to Webb, 2026 was the year of the space telescope</title>
-<link>https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope</link>
-<guid isPermaLink="false">8d4120c29105958d8ade755c919836d654500fbd0cbf7764f9984c28ea24c406</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-<description>The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png" medium="image"/>
-</item>
-<item>
-<title>England floored by 'punch in the nose' and must get back up in Cape Town</title>
-<link>https://www.skysports.com/cricket/news/12123/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider</link>
-<guid isPermaLink="false">6d977a5fb0a8ef770701b73e687be3efdbc6d011e7c722726711c54f612caf75</guid>
-<source>Sky Sports Cricket</source>
-<category>sports</category>
-<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-<description>"We haven't been punched in the nose yet, so everything is fun."</description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-dan-lawrence-england-test-cricket_7444259.jpg?20261230092440" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-dan-lawrence-england-test-cricket_7444259.jpg?20261230092440" medium="image"/>
-</item>
-<item>
 <title>Focal Diva Mezza Utopia Review: A Class of One</title>
 <link>https://www.wired.com/review/focal-diva-mezza-utopia</link>
 <guid isPermaLink="false">95d7298a51e52ba61d96b65b4f85fbc076d89cc681c601b9b9e1726bc31672dd</guid>
@@ -5249,6 +5205,28 @@
 <description>Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>From Hubble to Roman to Webb, 2026 was the year of the space telescope</title>
+<link>https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope</link>
+<guid isPermaLink="false">8d4120c29105958d8ade755c919836d654500fbd0cbf7764f9984c28ea24c406</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+<description>The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png" medium="image"/>
+</item>
+<item>
+<title>England floored by 'punch in the nose' and must get back up in Cape Town</title>
+<link>https://www.skysports.com/cricket/news/12123/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider</link>
+<guid isPermaLink="false">6d977a5fb0a8ef770701b73e687be3efdbc6d011e7c722726711c54f612caf75</guid>
+<source>Sky Sports Cricket</source>
+<category>sports</category>
+<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+<description>"We haven't been punched in the nose yet, so everything is fun."</description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-dan-lawrence-england-test-cricket_7444259.jpg?20261230092440" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-dan-lawrence-england-test-cricket_7444259.jpg?20261230092440" medium="image"/>
 </item>
 <item>
 <title>Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee</title>
@@ -5370,6 +5348,17 @@
 <description>Great Britain's Emma Raducanu says she is not putting too much pressure on herself as she looks towards 2027 following an injury-hit year that saw her miss Wimbledon in the summer.</description>
 <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-emma-raducanu-tennis_7444225.jpg?20261230072503" type="image/jpeg"/>
 <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-emma-raducanu-tennis_7444225.jpg?20261230072503" medium="image"/>
+</item>
+<item>
+<title>Resident suspected of causing deliberate blast in fatal building collapse</title>
+<link>https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576</link>
+<guid isPermaLink="false">a78a125a784d59276587631ba90e8a2c49ec2fcd2b489ed8617443be2ec5a4cb</guid>
+<source>Sky News World</source>
+<category>world</category>
+<pubDate>Wed, 30 Dec 2026 07:04:00 +0000</pubDate>
+<description>German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-germany-explosion_7444210.jpg?20261230070734" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-germany-explosion_7444210.jpg?20261230070734" medium="image"/>
 </item>
 <item>
 <title>AI super-hackers will make masses of small attacks possible in 2027</title>
@@ -5779,28 +5768,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>The first in-body CRISPR treatment is expected to be approved soon</title>
-<link>https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon</link>
-<guid isPermaLink="false">e8d581287e578d6f50d507ee6b910fe232303433c66753bcb0a9c096276f923f</guid>
-<source>New Scientist</source>
-<category>science</category>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-<description>Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way</description>
-<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg" type="image/jpeg"/>
-<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg" medium="image"/>
-</item>
-<item>
-<title>Key Red Bull duo sign long-term contract extensions</title>
-<link>https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts</link>
-<guid isPermaLink="false">2bb762da5b5752d5c0c0b78eef857760a9702e5f48081c585613933c09830ed0</guid>
-<source>Sky Sports Formula 1</source>
-<category>sports</category>
-<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-<description></description>
-<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302" type="image/jpeg"/>
-<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302" medium="image"/>
-</item>
-<item>
 <title>Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared</title>
 <link>https://www.wired.com/story/dell-xps-13-vs-surface-laptop</link>
 <guid isPermaLink="false">af09af86f6c6c52081279ebdd2085ca82cc9ac7986cbac0a3c66540e8559589b</guid>
@@ -5821,6 +5788,28 @@
 <description>The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.</description>
 <enclosure url="https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg" medium="image"/>
+</item>
+<item>
+<title>The first in-body CRISPR treatment is expected to be approved soon</title>
+<link>https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon</link>
+<guid isPermaLink="false">e8d581287e578d6f50d507ee6b910fe232303433c66753bcb0a9c096276f923f</guid>
+<source>New Scientist</source>
+<category>science</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description>Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way</description>
+<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg" type="image/jpeg"/>
+<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg" medium="image"/>
+</item>
+<item>
+<title>Key Red Bull duo sign long-term contract extensions</title>
+<link>https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts</link>
+<guid isPermaLink="false">2bb762da5b5752d5c0c0b78eef857760a9702e5f48081c585613933c09830ed0</guid>
+<source>Sky Sports Formula 1</source>
+<category>sports</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description></description>
+<enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302" type="image/jpeg"/>
+<media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302" medium="image"/>
 </item>
 <item>
 <title>Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks</title>
@@ -5856,28 +5845,6 @@
 <media:content url="https://www.bellanaija.com/wp-content/uploads/2026/11/IMG-20260928-WA8121.jpg" medium="image"/>
 </item>
 <item>
-<title>Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks</title>
-<link>https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today</link>
-<guid isPermaLink="false">15f472d9f0ca8cf3cf08c1b255ebb75584fad327f64c030c19fae59e74fb56a4</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg" medium="image"/>
-</item>
-<item>
-<title>The top 10 astronomical discoveries of 2026</title>
-<link>https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026</link>
-<guid isPermaLink="false">a5d484aecca9d0664bdc314d4a2e637f0ea3ed4f8a89a27c784c454af73e694c</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" medium="image"/>
-</item>
-<item>
 <title>Get Ready for AI in Your Brain</title>
 <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
 <guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
@@ -5898,6 +5865,28 @@
 <description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
 <enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
+</item>
+<item>
+<title>The top 10 astronomical discoveries of 2026</title>
+<link>https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026</link>
+<guid isPermaLink="false">a5d484aecca9d0664bdc314d4a2e637f0ea3ed4f8a89a27c784c454af73e694c</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks</title>
+<link>https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today</link>
+<guid isPermaLink="false">15f472d9f0ca8cf3cf08c1b255ebb75584fad327f64c030c19fae59e74fb56a4</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg" medium="image"/>
 </item>
 <item>
 <title>AT&amp;T Review: Reliable Service, No Frills</title>
@@ -6318,17 +6307,6 @@
 <media:content url="https://www.bellanaija.com/wp-content/uploads/2026/11/IMG_9680-scaled.jpg" medium="image"/>
 </item>
 <item>
-<title>2026: The year of the James Webb Space Telescope's Little Red Dots</title>
-<link>https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots</link>
-<guid isPermaLink="false">cb34f2e9859445973b3de263ea2e28bf3741b33ddbc3ec39e5eee5c17a81534a</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-<description>Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png" medium="image"/>
-</item>
-<item>
 <title>NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test</title>
 <link>https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live</link>
 <guid isPermaLink="false">0e6ef98953919b8ca5eac5ebfc03711b4ff10b108355ea4f168e9b96b9d96e8c</guid>
@@ -6338,6 +6316,17 @@
 <description>NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>2026: The year of the James Webb Space Telescope's Little Red Dots</title>
+<link>https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots</link>
+<guid isPermaLink="false">cb34f2e9859445973b3de263ea2e28bf3741b33ddbc3ec39e5eee5c17a81534a</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<description>Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png" medium="image"/>
 </item>
 <item>
 <title>Queensland Pitch Drop Experiment Reaches Its 100th Anniversary</title>
